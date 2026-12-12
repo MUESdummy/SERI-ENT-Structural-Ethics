@@ -17,6 +17,7 @@ FILES = (
     "docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.json",
     "docs/data/ENT_AI_Proxy_Grid_2026-12-03.jsonl.gz",
     "docs/ENT_Documentary_Errata_2026-10-02.md",
+    "AI Ethical Structurism— In Emergent Necessity theory.pdf",
 )
 MAX_FILE_SIZE = 5 * 1024 * 1024
 TIMEOUT_SECONDS = 30
