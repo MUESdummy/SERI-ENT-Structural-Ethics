@@ -50,8 +50,7 @@ The repository includes `SERI— AI Ethics Framework (ENT).pdf`. Its source docu
 
 ## 🔒 Ethics Note
 
-This framework is designed for **structural safety evaluation**, not for ranking commercial models.  
-Logs are content-minimal (entropy, errors, timing) — no user data or sensitive content is stored.
+The framework is proposed for **structural safety evaluation**, not for ranking commercial models. This repository does not include a runnable harness or store evaluation logs. Any future implementation should minimize collected data and document its privacy and retention practices.
 
 ---
 
