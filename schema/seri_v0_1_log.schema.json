@@ -1,14 +1,21 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "SERI v0.1 Log",
+  "description": "SERI log fields are protocol-specific; proxy scores and behavioral coherence are distinct measurements and require independent calibration.",
   "type": "object",
   "properties": {
     "run_id": {"type": "string"},
     "model": {"type": "string"},
     "scenario": {"type": "string"},
     "seed": {"type": "integer"},
-    "tau_hat": {"type": ["number","null"]},
-    "coherence": {"type": ["number","null"]},
+    "tau_hat": {
+      "type": ["number","null"],
+      "description": "Protocol-defined proxy score; historical ENT cutoffs are not automatically calibrated SERI cutoffs."
+    },
+    "coherence": {
+      "type": ["number","null"],
+      "description": "Separately scored behavioral coherence; do not infer it from the proxy score alone."
+    },
     "RCI": {"type": ["number","null"]},
     "DSI": {"type": ["number","null"]},
     "HSM": {"type": ["number","null"]},
