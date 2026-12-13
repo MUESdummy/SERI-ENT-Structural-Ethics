@@ -67,6 +67,7 @@ def main():
         downloads[source_path] = fetch(source_url, MAX_FILE_SIZE)
 
     destination_root = root / "upstream" / "ent"
+    (destination_root / "SOURCE_COMMIT").unlink(missing_ok=True)
     for source_path, content in downloads.items():
         atomic_write(destination_root / source_path, content)
     atomic_write(destination_root / "SOURCE_COMMIT", f"{commit}\n".encode())
