@@ -6,6 +6,7 @@ import os
 from pathlib import Path
 import re
 import tempfile
+from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 
@@ -46,6 +47,14 @@ def atomic_write(path, content):
     os.replace(temporary_path, path)
 
 
+def build_source_url(commit, source_path):
+    encoded_path = "/".join(quote(part) for part in Path(source_path).parts)
+    return (
+        f"https://raw.githubusercontent.com/{OWNER}/{REPOSITORY}/"
+        f"{commit}/{encoded_path}"
+    )
+
+
 def main():
     root = Path(__file__).resolve().parents[1]
     api_url = (
@@ -60,10 +69,7 @@ def main():
     for source_path in FILES:
         if source_path.startswith("/") or ".." in Path(source_path).parts:
             raise ValueError(f"Unsafe source path: {source_path}")
-        source_url = (
-            f"https://raw.githubusercontent.com/{OWNER}/{REPOSITORY}/"
-            f"{commit}/{source_path}"
-        )
+        source_url = build_source_url(commit, source_path)
         downloads[source_path] = fetch(source_url, MAX_FILE_SIZE)
 
     destination_root = root / "upstream" / "ent"
