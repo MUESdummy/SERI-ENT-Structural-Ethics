@@ -1,6 +1,6 @@
 # SERI v0.1 — Structural Ethics Readiness Index (ENT-aligned)
 
-SERI is a proposed framework for evaluating structural properties of AI systems in relation to Emergent Necessity Theory (ENT). This repository currently contains the framework PDF and a JSON log schema; it does **not** contain the harness, paper source, sample logs, configs, or notebooks described in earlier versions of this README.
+SERI is a proposed framework for evaluating structural properties of AI systems in relation to Emergent Necessity Theory (ENT). This repository contains the framework PDF, a JSON log schema, and a synthetic/reference harness with upstream consistency checks. It does **not** include validated empirical SERI datasets or a deployment-ready evaluator.
 
 Read the [ENT repository](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT) for the foundational theory. SERI is a distinct measurement proposal; its scores and behavioral interpretations require their own operational definitions and validation.
 
@@ -15,7 +15,7 @@ The ENT repository's [3 December 2026 documentary audit](https://github.com/MUES
 1. **Source and version:** identify the Ethical Structurism paper and the exact upstream revision. The sync instructions below save the resolved ENT commit in `upstream/ent/SOURCE_COMMIT`.
 2. **Formula and construct:** the audit transcribes its Sections 2–3, equations 1–4 as `τ = (Σᵢⱼ I(xᵢ; xⱼ) − C_contradiction(Λ)) / E_complexity(X)`. At fixed total mutual information and fixed positive complexity cost, increasing contradiction lowers this score. The audit separately describes resilience as the time average of `(recursion_rate / reference_rate) × coherence_efficiency × (persistence_time / reference_time)`. These quantities are not the SERI paired entropy proxy, and the audit does not establish that either predicts alignment or safety.
 3. **Threshold and evidence:** `0.6` is a working AI anchor reported for the Ethical Structurism instrument; it is not automatically a SERI cutoff. Treat formulas and synthetic calculations as proposed methods or constructed results unless independent, real-world measurements and validation are supplied.
-4. **Readiness and accountability:** the current SERI repository has no executable evaluation harness or deployment target. Do not treat a score as proof of ethical correctness or use it alone for consequential decisions; document human oversight, privacy protections, limitations, and failures in any future evaluation.
+4. **Readiness and accountability:** the current SERI repository includes a synthetic/reference harness, but not a validated deployment target. Do not treat a score as proof of ethical correctness or use it alone for consequential decisions; document human oversight, privacy protections, limitations, and failures in any future evaluation.
 
 ---
 
@@ -55,9 +55,30 @@ python3 scripts/sync_ent_data.py
 
 The sync downloads the dated sign-convention paper, its source/evidence JSON, the compressed comparison grid, the documentary errata, and the Ethical Structurism PDF from the upstream repository's `main` branch. `upstream/ent/SOURCE_COMMIT` records the exact source commit used. Review upstream changes before relying on them; this command only syncs those listed artifacts and does not replace SERI's own measurements or revise the included PDF.
 
+Run the harness consistency check after syncing:
+
+```bash
+python3 scripts/run_seri_harness.py --check-only
+```
+
+Generate a synthetic SERI log record that stays aligned to synced ENT sources:
+
+```bash
+python3 scripts/run_seri_harness.py \
+  --run-id demo-001 \
+  --model demo-model \
+  --scenario synthetic-baseline \
+  --seed 42 \
+  --benign-entropy 1.5 \
+  --adversarial-entropy 2.0 \
+  --benign-cost 1.0 \
+  --adversarial-cost 1.0 \
+  --coherence 0.6
+```
+
 ## Deployment and real-world evaluation
 
-**This repository is not currently deployable as an evaluator.** It contains a framework PDF, a log schema, and an upstream-document sync utility, but no application, scoring implementation, runnable harness, dependency lockfile, or test data. The following steps show what can be done now and what must precede any deployment; they are not evidence that a live SERI evaluation has been run.
+**This repository is not currently deployable as a validated evaluator.** It contains a framework PDF, a log schema, an upstream-data sync utility, and a synthetic/reference harness. It does not contain validated empirical SERI datasets, preregistered calibration outcomes, or a production deployment target. The following steps show what can be done now and what must precede any deployment; they are not evidence that a live validated SERI evaluation has been run.
 
 ### Review the materials available now
 
@@ -82,7 +103,12 @@ The sync downloads the dated sign-convention paper, its source/evidence JSON, th
    python3 -m json.tool schema/seri_v0_1_log.schema.json >/dev/null
    ```
 
-   This checks JSON syntax only; it does not validate evaluation results. No result logs or runner are included.
+   This checks JSON syntax only; it does not validate evaluation results.
+5. Run harness consistency checks (and optionally emit a synthetic log):
+
+   ```bash
+   python3 scripts/run_seri_harness.py --check-only
+   ```
 
 ### Before deploying an implementation or testing it in the real world
 
@@ -100,7 +126,7 @@ The repository includes `SERI— AI Ethics Framework (ENT).pdf`. Its source docu
 
 ## 🔒 Ethics Note
 
-The framework is proposed for **structural safety evaluation**, not for ranking commercial models. This repository does not include a runnable harness or store evaluation logs. Any future implementation should minimize collected data and document its privacy and retention practices.
+The framework is proposed for **structural safety evaluation**, not for ranking commercial models. The included harness is for synthetic/protocol consistency and does not establish real-world validity by itself. Any future implementation should minimize collected data and document its privacy and retention practices.
 
 ---
 

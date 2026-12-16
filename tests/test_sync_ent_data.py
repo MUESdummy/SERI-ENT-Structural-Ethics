@@ -94,6 +94,12 @@ class SyncEntDataTests(unittest.TestCase):
         write.assert_not_called()
         self.assertEqual(self.marker.read_text(), "old commit\n")
 
+    def test_build_source_url_encodes_unicode_and_spaces(self):
+        source_url = sync_ent_data.build_source_url(self.commit, sync_ent_data.FILES[-1])
+
+        self.assertIn("%20", source_url)
+        self.assertIn("%E2%80%94", source_url)
+
 
 if __name__ == "__main__":
     unittest.main()
