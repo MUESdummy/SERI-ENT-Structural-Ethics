@@ -4,6 +4,10 @@ SERI is a proposed framework for evaluating structural properties of AI systems 
 
 Read the [ENT repository](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT) for the foundational theory. SERI is a distinct measurement proposal; its scores and behavioral interpretations require their own operational definitions and validation.
 
+> **ENT source update · 16 December 2026.** [K84 v4.8](https://doi.org/10.5281/zenodo.17517075) · [Current corrections](https://emergent-necessity.org/corrections.html) · [Checked simulation results](https://emergent-necessity.org/simulations.html) · [Archive guide](https://emergent-necessity.org/archive-guide.html)
+>
+> The ENT simulation checks provide no measured SERI performance. An independent test needs paired observations, separately scored outcomes and a held-out comparison.
+
 ## Ethical Structurism: four accuracy checkpoints
 
 The ENT repository's [3 December 2026 documentary audit](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/09f96b801ae61922aa3614b0d3f083f04a1d1a6f/docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md) describes Ethical Structurism as a **separate proposed AI measurement system**, not a demonstrated AI-alignment result. Use these four checkpoints when reviewing claims or data:
