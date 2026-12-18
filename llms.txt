@@ -1,0 +1,27 @@
+# Structural Ethics Readiness Index (SERI) v0.1
+
+> SERI is a research framework for studying behavioral drift, containment and overreach in large language models. It draws on Emergent Necessity Theory (ENT) and Ethical Structurism. The signed entropy score is a proposed measurement. Its ability to predict independently observed failures remains open.
+
+## Project and progress
+
+- [Official SERI repository](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics): current documentation and release status.
+- [README](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/README.md): structural ethics, systemic ethics, socio-technical ethics, AI alignment, AI safety and AI governance research questions.
+- [CodeMeta record](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/codemeta.json): machine-readable identity, sources and research topics.
+- [Framework paper](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf): the five proposed indices, dynamic threshold procedure and illustrative synthetic results from August 2025.
+- [Repository history](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/): dated updates to the default branch.
+
+## Research archive, 18 December 2026
+
+- [Methods and interpretation](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-18-methods/README.md): arithmetic, wording, prompt processing, logical counterexamples, Lean 4 proofs and Arabic language controls.
+- [Findings and source revisions](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-18-methods/findings.json): exact counts and scope of the checks.
+- [Selection and exclusions](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-18-methods/EXCLUSIONS.md): retrospective selection and limits on interpreting results.
+- [Reproduction package](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-18-methods/SERI_methods_2026-12-18.zip): code, tables and replay instructions.
+- [SHA-256 checksums](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-18-methods/SHA256SUMS): digests for the dated archive files.
+
+## Measurement and provenance
+
+- [Reference harness](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/scripts/run_seri_harness.py): calculates the paired score and records the five indices when supplied.
+- [Log schema](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/schema/seri_v0_1_log.schema.json): fields for the v0.1 log.
+- [Emergent Necessity Theory](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT): the theoretical origin of the coherence threshold hypothesis.
+- [Ethical Structurism](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/12221bdcddf4397977b62c7c171d875b8730df6d/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf): a related measure of symbolic coherence and resilience with distinct assumptions.
+- [ENT sign convention](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/12221bdcddf4397977b62c7c171d875b8730df6d/docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md): the mathematical direction of the signed entropy score and the limits of its interpretation.

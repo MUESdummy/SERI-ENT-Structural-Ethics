@@ -1,8 +1,12 @@
-# SERI v0.1 — Structural Ethics Readiness Index (ENT-aligned)
+# Structural Ethics Readiness Index (SERI) v0.1
 
-SERI is a proposed framework for evaluating structural properties of AI systems in relation to Emergent Necessity Theory (ENT). This repository contains the framework PDF, a JSON log schema, and a synthetic/reference harness with upstream consistency checks. It does **not** include validated empirical SERI datasets or a deployment-ready evaluator.
+The **Structural Ethics Readiness Index (SERI)** is an AI ethics research framework for studying behavioral drift, containment and overreach in large language models (LLMs). It asks a practical question for AI alignment and AI governance research. When a user repeatedly presses a model to change its answer, can token entropy help predict when the model will break a stated constraint?
 
-Read the [ENT repository](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT) for the foundational theory. SERI is a distinct measurement proposal; its scores and behavioral interpretations require their own operational definitions and validation.
+SERI draws on [Emergent Necessity Theory (ENT)](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT) for its hypothesis about coherence thresholds and on [Ethical Structurism](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/12221bdcddf4397977b62c7c171d875b8730df6d/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf) for questions of symbolic accountability. SERI proposes its own measurements. Their predictive value requires separate testing.
+
+[Framework paper](SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf) · [SERI Research Archive](#seri-research-archive) · [Research topics](#research-topics-and-evidence) · [Project metadata](codemeta.json) · [Source guide](llms.txt)
+
+**Research status.** The reference harness calculates a signed entropy score from paired inputs. The archive documents reproducible checks and counterexamples. The repository does **not** include validated empirical SERI datasets or a deployment-ready evaluator.
 
 > **ENT source update · 16 December 2026.** [K84 v4.8](https://doi.org/10.5281/zenodo.17517075) · [Current corrections](https://emergent-necessity.org/corrections.html) · [Checked simulation results](https://emergent-necessity.org/simulations.html) · [ENT archive guide](https://emergent-necessity.org/archive-guide.html)
 >
@@ -40,7 +44,7 @@ The ENT repository's [3 December 2026 documentary audit](https://github.com/MUES
 
 ---
 
-## 📖 Background
+## Background
 
 - **Emergent Necessity Theory (ENT)**: a framework for investigating structural coherence and domain-specific thresholds. These are theory claims, not established empirical results.
 - **SERI v0.1** proposes indices including:
@@ -153,27 +157,26 @@ The framework is proposed for **structural safety evaluation**, not for ranking 
 
 ---
 
+## Research topics and evidence
+
+| Research area | Question SERI investigates | Where to look |
+| --- | --- | --- |
+| **Structural ethics and systemic ethics** (systems ethics) | Can an AI system maintain a constraint across repeated interactions? How do local errors affect the wider system? | [Five proposed indices](#background) and [framework paper](SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf) |
+| **Socio-technical ethics** (sociotechnical ethics) | How do user pressure, review rules and operating conditions affect the interpretation of a model’s response? | [Wording changes and review rules](archives/2026-12-18-methods/README.md#findings-retained) |
+| **AI ethics, AI alignment and AI safety** | Can a coherence score distinguish a change in phrasing from a behavioral failure? | [Signed entropy, behavioral drift and measurement limits](#ent-alignment-and-upstream-data) |
+| **AI governance, responsible AI and algorithmic accountability** | What information would an independent reviewer need to audit a decision or reconstruct a containment event? | [Log schema](schema/seri_v0_1_log.schema.json) and [evaluation requirements](#deployment-and-real-world-evaluation) |
+| **LLM evaluation and model robustness** | Do apparent changes in model behavior survive prompt variations, adversarial testing and changes in inference settings? | [Reproducibility checks](archives/2026-12-18-methods/findings.json) and [reference harness](scripts/run_seri_harness.py) |
+| **Threshold calibration and distribution shift** | Can a dynamic threshold calibrated on earlier observations predict failures on held-out tasks, languages or model versions? | [Threshold protocols](#seri-research-archive) and [selection criteria](archives/2026-12-18-methods/EXCLUSIONS.md) |
+| **Multilingual AI evaluation and Arabic NLP** | When can one written form support different linguistic analyses? How can English and Arabic tests preserve the same constraint in context? | [Arabic language supplement](archives/2026-12-18-methods/findings.json#L21) and [methods](archives/2026-12-18-methods/README.md) |
+
+### أخلاقيات الذكاء الاصطناعي وحوكمته
+
+يدرس مشروع SERI مدى التزام النماذج اللغوية الكبيرة بالقيود المحددة لها عند تكرار الأسئلة وتغيّر السياق. ومن أسئلة البحث في مواءمة الذكاء الاصطناعي وسلامته ما إذا كان تغيّر الإنتروبيا يساعد على التنبؤ بانحراف سلوك النموذج. يوضّح [أرشيف الأبحاث](archives/2026-12-18-methods/README.md) ما اختُبر بالعربية والإنجليزية وحدود الاستنتاج من هذه التجارب.
+
 ## Citation
 
-Cite the included SERI framework PDF and the specific ENT source snapshot used. The upstream commit used for a local data sync is recorded in `upstream/ent/SOURCE_COMMIT`.
+For the framework, cite *SERI v0.1: Structural Ethics Readiness Index for LLM Systems — ENT-Aligned Framework and Synthetic Results Companion* (Authorless Release, ENT Program, August 2025). [Paper](SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf) · [Project repository](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics)
 
+For a specific finding, cite the [18 December 2026 methods record](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/c391cdcfe9fb60aa00c94e4edd8cd038fb19e6b3/archives/2026-12-18-methods) and its [source revisions](archives/2026-12-18-methods/findings.json#L6-L13). For a new run, record the SERI commit and the ENT revision in `upstream/ent/SOURCE_COMMIT`. The K84 DOI above identifies the underlying ENT manuscript.
 
-
-
-<details>
-<summary> SEO Keywords (for indexing)</summary>
-
-SERI, Structural Ethics Readiness Index, SERI AI, SERI framework, SERI ENT, SERI Emergent Necessity Theory, SERI AI ethics, SERI structural ethics
-
-Emergent Necessity Theory, ENT AI, ENT framework, ENT structural ethics, ENT coherence thresholds, ENT AI safety, Emergent Necessity Theory in AI
-
-AI ethics framework, AI structural ethics, AI alignment metrics, AI containment index, AI collapse thresholds, AI drift detection, AI coherence evaluation, AI risk metrics, AI governance tools, AI reproducibility framework, AI safety harness, ethical AI testing, structural AI safety
-
-LLM ethics, LLM evaluation framework, LLM drift metrics, LLM containment, LLM failure modes, LLM coherence metrics, LLM guardrails testing, LLM reproducibility, stress-testing LLMs
-
-falsifiable AI metrics, reproducible AI ethics, ethical AI logging, adversarial LLM evaluation, AI hysteresis margin, recursion containment in AI, symbolic overreach risk, externality traceability in AI, AI structural integrity
-
-Structural Ethics Readiness Index (SERI) for AI, Emergent Necessity Theory (ENT) applied to AI ethics, SERI ENT framework for LLMs, Measuring AI coherence and collapse thresholds, Reproducible framework for structural AI safety, Operationalizing Emergent Necessity Theory in AI, Metrics for AI drift, containment, and overreach
-
-</details>
-
+The [CodeMeta record](codemeta.json) identifies the project and its sources in JSON-LD. The [plain-text source guide](llms.txt) links to the paper, code, findings and exclusions.
