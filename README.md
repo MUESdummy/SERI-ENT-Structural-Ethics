@@ -169,9 +169,11 @@ The framework is proposed for **structural safety evaluation**, not for ranking 
 | **Threshold calibration and distribution shift** | Can a dynamic threshold calibrated on earlier observations predict failures on held-out tasks, languages or model versions? | [Threshold protocols](#seri-research-archive) and [selection criteria](archives/2026-12-18-methods/EXCLUSIONS.md) |
 | **Multilingual AI evaluation and Arabic NLP** | When can one written form support different linguistic analyses? How can English and Arabic tests preserve the same constraint in context? | [Arabic language supplement](archives/2026-12-18-methods/findings.json#L21) and [methods](archives/2026-12-18-methods/README.md) |
 
-### أخلاقيات الذكاء الاصطناعي وحوكمته
+### أخلاقيات الذكاء الاصطناعي وحوكمة النماذج اللغوية
 
 يدرس مشروع SERI مدى التزام النماذج اللغوية الكبيرة بالقيود المحددة لها عند تكرار الأسئلة وتغيّر السياق. ومن أسئلة البحث في مواءمة الذكاء الاصطناعي وسلامته ما إذا كان تغيّر الإنتروبيا يساعد على التنبؤ بانحراف سلوك النموذج. يوضّح [أرشيف الأبحاث](archives/2026-12-18-methods/README.md) ما اختُبر بالعربية والإنجليزية وحدود الاستنتاج من هذه التجارب.
+
+في حوكمة الذكاء الاصطناعي، يحتاج المراجع إلى معرفة كيف اتُّخذ القرار وما الأدلة التي استند إليها. يبيّن [مخطط السجل](schema/seri_v0_1_log.schema.json) الحقول المتاحة حاليًا، وتوضح [متطلبات التقييم](#deployment-and-real-world-evaluation) ما يلزم للتحقق من النتائج قبل أي استخدام عملي.
 
 ## Citation
 
