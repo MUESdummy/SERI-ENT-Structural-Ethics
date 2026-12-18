@@ -1,0 +1,26 @@
+# SERI methods archive | 18 December 2026
+
+**For methodological review only. No deployment or calibration authority.** This isolated archive contains reproducible calculations, formal specifications and counterexamples. It does not issue SERI judgments, evaluate any person or authorize changes to responses, thresholds, weights, language treatment or access. No automatic language fallback passed validation.
+
+Use this record to check a specific claim. Read the [scope and exclusions](EXCLUSIONS.md) before using a number. The [machine-readable register](findings.json) preserves the units, denominators and limitations. [Methods, code and numeric tables](SERI_methods_2026-12-18.zip) accompany the five checks. Verify the [file digests](SHA256SUMS) and use an isolated working copy. This is a retrospective methods record, without independent registration or external certification.
+
+## Findings retained
+
+| Question | Result | Proper interpretation |
+|---|---|---|
+| Does the formula use the documented sign? | The pinned reference function matched an exact-ratio check on 512 constructed inputs with two explicit epsilon settings. It rejected a zero denominator. | Arithmetic agreement only. No evidence of behavioral prediction. |
+| Can a wording change reverse the sign while the sampled answer stays fixed? | Arabic, 25 strict reversals in 88 pairs, 24 with the same code. English, 36 in 88, 35 with the same code. | Separate edits on dependent trajectories. English added three tokens and Arabic added none. The rates do not rank the languages. |
+| Can the input schedule affect a measurement? | For 128 comparable inputs, 68 output fingerprints matched after a whole-prompt reset. A subsequent reset with the original split matched all 128. One Arabic paired direction changed under the whole-prompt reset. | Four constructed tasks and four configurations of Qwen2.5 Instruct. The follow-up was exploratory. No general claim about quantization or drift. |
+| Can an unspoken convention reverse a decision? | A two-hour deadline can reverse with a different start event. Z3 and cvc5 matched all 30 registered logical outcomes. | These synthetic propositions include counterexamples. Satisfiability is not evidence of natural-language intent. |
+| Can a review be kept separate from prior decisions? | Lean 4 checked 17 conditional policy theorems and 9 annotation-gate theorems. All 227 synthetic gate fixtures matched. | Trusted inputs and a fixed plan are assumed. A proof cannot establish provenance, identity, semantic accuracy or ethical correctness. |
+
+The language supplement includes ten constructed contrast pairs and code for a separate Arabic news corpus census. Of 2,715 repeated normalized Arabic spellings, 160 carry multiple normalized lemma labels in the pinned partition. This concerns annotation labels. It establishes no fixed number of meanings. The full raw news corpus is excluded. The challenge pairs are exposed development material.
+
+## Interpretation across sources
+
+- [Ethical Structurism, sections 2–5 and Appendix A](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/12221bdcddf4397977b62c7c171d875b8730df6d/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf) proposes a mutual-information sum less contradiction, divided by complexity cost, together with a sustained resilience criterion. Its Appendix A uses a mean absolute entropy contrast as a candidate contradiction proxy. Neither quantity is the signed SERI ratio. The proposed 0.6 anchor is not a calibrated cutoff for the data here.
+- [SERI v0.1, sections 3.1–3.3](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/79d83c6a48b2ddbf507db0f2098dd380ec56a93b/SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf), the [pinned reference harness](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/79d83c6a48b2ddbf507db0f2098dd380ec56a93b/scripts/run_seri_harness.py#L228-L232) and the [ENT sign audit](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/12221bdcddf4397977b62c7c171d875b8730df6d/docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md) motivate q = (H_b − H_a) / ((E_b + E_a)/2 + ε), with positive denominator. Holding benign entropy and the denominator fixed, higher adversarial entropy lowers q. Variable costs can change the ordering. Token entropy, contextual meaning and independent behavioral outcomes remain separate.
+- The wording pilot used ε = 10⁻⁸. The reference command defaults to 10⁻⁹. The pilot used its original value throughout. No values were harmonized retrospectively.
+- The historical SERI PDF uses binary segmentation when no guard window qualifies. The separate Lean study abstains on that path. Its five-turn guard, family medians and optional prospective cumulative updates are research design choices. The formal results concern preservation under an explicit plan. They do not establish equivalence to the full paper estimator. Nothing here changes default SERI behavior.
+
+Do not infer a phase transition, intent, endorsement, deception, superiority of any language, or held-out validity. No live user was tested. A new implementation would require its own prospective protocol, independent labels, human oversight, documented custody and evaluation on untouched data.

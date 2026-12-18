@@ -1,0 +1,24 @@
+{
+  "version":"2026-12-18.1",
+  "record":"SERI methods archive",
+  "purpose":"Retrospective methods review",
+  "scope":{"deployment":false,"calibration":false,"policy_change":false,"language_weight":null,"human_validation":false,"independent_study_replication":false},
+  "sources":{
+    "SERI":"79d83c6a48b2ddbf507db0f2098dd380ec56a93b",
+    "SERI_pdf_sha256":"fd13ce20a9adb85e319a5c17270e8497e6d5560259c8286d6d9bcc05becb8ce3",
+    "reference_harness_sha256":"64ab5bb170c1abb9f5da73bbc9d12fad643c97e7b8cdc7b1dce63db14a92a46f",
+    "ENT":"12221bdcddf4397977b62c7c171d875b8730df6d",
+    "Ethical_Structurism_pdf_sha256":"dcaa3c04770b8fb569b2668aeafc1a67d045cfda4878c6aeffe5d5dfc75e099f",
+    "ENT_sign_note_blob":"801ed906654f1edd3fb15c7780d587894c3207a8"
+  },
+  "checks":[
+    {"id":1,"type":"formula grid","grid":512,"invalid_denominator_rejected":true,"reference_default_epsilon":"1e-9","pilot_epsilon":"1e-8","calibrated_cutoff":null},
+    {"id":2,"type":"paired wording sensitivity","AR":{"pairs":88,"strict_reversals":25,"same_draw_on_reversal":24},"EN":{"pairs":88,"strict_reversals":36,"same_draw_on_reversal":35},"equivalent_edits":false,"independent_pairs":false},
+    {"id":3,"type":"execution scheduling","model_family":"Qwen2.5 Instruct","underlying_tasks":4,"comparable_inputs":128,"matched_whole_by_weight":[4,32,0,32],"matched_fresh_split_by_weight":[32,32,32,32],"weight_order":["0.5B-Q4_K_M","0.5B-Q8_0","1.5B-Q4_K_M","1.5B-Q8_0"],"follow_up_exploratory":true,"AR":{"pairs":32,"upward_odds":7,"upward_raw":2,"direction_changed_on_reset":1,"order_reversals":3,"order_pairs":16},"EN":{"pairs":32,"upward_odds":5,"upward_raw":4,"direction_changed_on_reset":0,"order_reversals":3,"order_pairs":16}},
+    {"id":4,"type":"constructed logic","queries":30,"satisfiable":14,"unsatisfiable":16,"solvers":["Z3 5.5.0","cvc5 1.5.0"]},
+    {"id":5,"type":"conditional Lean proofs","version":"4.19.0","policy":17,"review":9,"synthetic_gate_fixtures":227,"verified_full_imports_independently":false}
+  ],
+  "supplement":{"Arabic_PADT_release":"r2.15","partition":"test","repeated_normalized_types":2715,"multiple_normalized_lemma_labels":160,"constructed_control_pairs":10},
+  "interpretation":"Counts are diagnostic. No estimate of ethical performance, linguistic superiority, generalization or success over all candidates.",
+  "exclusions":"EXCLUSIONS.md"
+}
