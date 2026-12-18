@@ -138,6 +138,9 @@
     "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-18-methods/SHA256SUMS",
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-18-methods/SERI_methods_2026-12-18.zip",
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-sampling/findings.json",
-    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-sampling/SHA256SUMS"
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-sampling/SHA256SUMS",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/seri_harness.py",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/examples/README.md",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/requirements.txt"
   ]
 }

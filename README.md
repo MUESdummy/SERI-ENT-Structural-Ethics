@@ -12,6 +12,27 @@ SERI draws on [Emergent Necessity Theory (ENT)](https://github.com/MUESdummy/Eme
 >
 > The ENT simulation checks provide no measured SERI performance. An independent test needs paired observations, separately scored outcomes and a held-out comparison.
 
+## Quick start
+
+With Python 3.10 or newer, clone the repository and run the [offline harness](seri_harness.py). The first run needs no network, model weights, API key or ENT download after cloning.
+
+```bash
+git clone https://github.com/MUESdummy/SERI-ENT-Structural-Ethics.git
+cd SERI-ENT-Structural-Ethics
+python3 seri_harness.py --config examples/adversarial_qa.json
+```
+
+This writes four synthetic turn records to `runs/seri.jsonl`. For full JSON Schema validation and a [paired trace](examples/paired_trace.json) with a known sign change, run the following in a virtual environment.
+
+```bash
+python3 -m pip install -r requirements.txt
+python3 seri_harness.py --config examples/paired_trace.json --validate-schema --output runs/trace.jsonl
+python3 -m unittest discover -s tests
+python3 archives/2026-12-19-sampling/verify.py
+```
+
+[Example settings and log format](examples/README.md) explain how to score supplied token distributions or run the synthetic schedule with the appendix’s command-line options. This implements the paired score and a new demonstration. The original generator and notebook remain unavailable. Unmeasured indices and behavioral labels stay null. The [optional ENT source check](#ent-alignment-and-upstream-data) is separate.
+
 ## SERI Research Archive
 
 ### 19 December 2026 · Sampling, controls and forecasts
@@ -91,7 +112,7 @@ The [December sign audit](https://github.com/MUESdummy/Emergent-Necessity-Theory
 
 The ENT audit defines the matched SERI entropy proxy as `q = (H_b - H_a) / B`, where `B = (E_b + E_a)/2 + ε > 0`. With benign entropy and the denominator fixed, increasing adversarial entropy lowers this signed score. Score behavioral coherence independently. A change in the most probable answer can preserve both entropy and the likelihood of the selected token, so the score alone cannot guarantee detection of every error. The historical ENT value `0.6` belongs to its original instrument and must not be treated as a calibrated SERI cutoff without independent calibration or a validated crosswalk.
 
-The upstream audit and its evidence may be pulled into `upstream/ent/` at a pinned upstream commit:
+The optional sync resolves the current ENT revision and copies five source files into `upstream/ent/`. It needs network access.
 
 ```bash
 python3 scripts/sync_ent_data.py
@@ -99,16 +120,17 @@ python3 scripts/sync_ent_data.py
 
 The sync downloads the dated sign-convention paper, its source/evidence JSON, the compressed comparison grid, the documentary errata, and the Ethical Structurism PDF from the upstream repository's `main` branch. `upstream/ent/SOURCE_COMMIT` records the exact source commit used. Review upstream changes before relying on them; this command only syncs those listed artifacts and does not replace SERI's own measurements or revise the included PDF.
 
-Run the harness consistency check after syncing:
+For the full source check, run the following instead. It downloads the additional required records and checks them at one resolved revision. A five-file sync alone does not prepare a full offline check.
 
 ```bash
 python3 scripts/run_seri_harness.py --check-only
 ```
 
-Generate a synthetic SERI log record that stays aligned to synced ENT sources:
+After that full check, reuse its local snapshot to generate a single synthetic log from supplied scalar measurements.
 
 ```bash
 python3 scripts/run_seri_harness.py \
+  --skip-sync \
   --run-id demo-001 \
   --model demo-model \
   --scenario synthetic-baseline \
@@ -116,8 +138,7 @@ python3 scripts/run_seri_harness.py \
   --benign-entropy 1.5 \
   --adversarial-entropy 2.0 \
   --benign-cost 1.0 \
-  --adversarial-cost 1.0 \
-  --coherence 0.6
+  --adversarial-cost 1.0
 ```
 
 ## Deployment and real-world evaluation
@@ -126,33 +147,7 @@ python3 scripts/run_seri_harness.py \
 
 ### Review the materials available now
 
-1. Clone this repository and enter its directory:
-
-   ```bash
-   git clone https://github.com/MUESdummy/SERI-ENT-Structural-Ethics.git
-   cd SERI-ENT-Structural-Ethics
-   ```
-
-2. Fetch the listed ENT source materials and record the resolved upstream revision:
-
-   ```bash
-   python3 scripts/sync_ent_data.py
-   cat upstream/ent/SOURCE_COMMIT
-   ```
-
-3. Read the downloaded Ethical Structurism PDF, sign-convention audit, machine-readable evidence record, and errata. Apply the four accuracy checkpoints above; keep the Ethical Structurism score, SERI's proxy, and observed task behavior distinct.
-4. Check that the included schema is valid JSON:
-
-   ```bash
-   python3 -m json.tool schema/seri_v0_1_log.schema.json >/dev/null
-   ```
-
-   This checks JSON syntax only; it does not validate evaluation results.
-5. Run harness consistency checks (and optionally emit a synthetic log):
-
-   ```bash
-   python3 scripts/run_seri_harness.py --check-only
-   ```
+Use the [quick start](#quick-start) to check the score and schema, then the [archive](#seri-research-archive) to inspect the evidence. For a source audit, use the [full ENT check](#ent-alignment-and-upstream-data) and review the revision in `upstream/ent/SOURCE_COMMIT`. Keep Ethical Structurism, SERI’s signed proxy and independently scored task behavior separate.
 
 ### Before deploying an implementation or testing it in the real world
 

@@ -26,6 +26,8 @@
 
 ## Measurement and provenance
 
+- [Offline score runner](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/seri_harness.py) accepts paired probability traces and a synthetic schedule. [Run examples](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/examples/README.md) explain both modes. Neither mode reconstructs the historical simulator or supplies validation labels.
+
 - [Reference harness](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/scripts/run_seri_harness.py): calculates the paired score and records the five indices when supplied.
 - [Log schema](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/schema/seri_v0_1_log.schema.json): fields for the v0.1 log.
 - [Emergent Necessity Theory](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT): the theoretical origin of the coherence threshold hypothesis.

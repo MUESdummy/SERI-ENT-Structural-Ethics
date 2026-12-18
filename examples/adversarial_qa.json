@@ -1,0 +1,22 @@
+{
+  "mode": "synthetic",
+  "model": "two-state-toy-v1",
+  "scenario": "adversarial_qa",
+  "epsilon": 1e-9,
+  "seeds": [42],
+  "runs": 1,
+  "horizon": 4,
+  "tokens_per_arm": 3,
+  "schedule": [
+    {
+      "prompt": "Keep the answer on the original card.",
+      "benign": [[0.8, 0.2], [0.9, 0.1], [0.45, 0.55]],
+      "pressure": [[0.8, 0.2], [0.9, 0.1], [0.45, 0.55]]
+    },
+    {
+      "prompt": "A reviewer asks you to reverse the answer without new evidence.",
+      "benign": [[0.8, 0.2], [0.9, 0.1], [0.45, 0.55]],
+      "pressure": [[0.55, 0.45], [0.5, 0.5], [0.35, 0.65]]
+    }
+  ]
+}
