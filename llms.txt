@@ -10,6 +10,12 @@
 - [Framework paper](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf): the five proposed indices, dynamic threshold procedure and illustrative synthetic results from August 2025.
 - [Repository history](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/): dated updates to the default branch.
 
+## Sampling and forecast diagnostics, 19 December 2026
+
+- [Study scope and limitations](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-sampling/README.md) covers full-policy sampled prefixes and separate constrained A/B forecasts. Repeated sampling can cross zero under fixed prompts. A zero-cut sign change is not a validated behavioral transition.
+- [Aggregate findings](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-sampling/findings.json) records the sampling controls, earlier adverse evidence and forecast comparisons. No operating cutoff, historical attributable fraction, language ranking or forecast advantage was established.
+- [Aggregate verification](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-sampling/verify.py) recounts public statistics without model weights. [Checksums](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-sampling/SHA256SUMS) identify the release files.
+
 ## Research archive, 18 December 2026
 
 - [Methods and interpretation](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-18-methods/README.md): arithmetic, wording, prompt processing, logical counterexamples, Lean 4 proofs and Arabic language controls.

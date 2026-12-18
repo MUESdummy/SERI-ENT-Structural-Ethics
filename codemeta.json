@@ -124,12 +124,20 @@
       "@type": "schema:CreativeWork",
       "name": "Selection and exclusions",
       "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-18-methods/EXCLUSIONS.md"
+    },
+    {
+      "@type": "schema:CreativeWork",
+      "name": "Sampling and forecast diagnostics, 19 December 2026",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-19-sampling",
+      "description": "Aggregate development measurements, reset controls and unresolved forecasting tests. No validated operating cutoff."
     }
   ],
   "relatedLink": [
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/llms.txt",
     "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/",
     "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-18-methods/SHA256SUMS",
-    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-18-methods/SERI_methods_2026-12-18.zip"
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-18-methods/SERI_methods_2026-12-18.zip",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-sampling/findings.json",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-sampling/SHA256SUMS"
   ]
 }

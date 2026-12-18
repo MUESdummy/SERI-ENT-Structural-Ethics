@@ -14,6 +14,23 @@ SERI draws on [Emergent Necessity Theory (ENT)](https://github.com/MUESdummy/Eme
 
 ## SERI Research Archive
 
+### 19 December 2026 · Sampling, controls and forecasts
+
+[Methods and full tables](archives/2026-12-19-sampling/README.md) · [Machine-readable findings](archives/2026-12-19-sampling/findings.json) · [Recount the aggregates](archives/2026-12-19-sampling/verify.py)
+
+**Sampling can move the signed score across zero with the same model and prompts.** The multi-token study averages next-token entropy across each arm’s realized positions. Redrawing only a positive denominator cannot reverse a sign. Resampling a continuation can change later entropy. Zero is a diagnostic boundary. No deployment cutoff or behavioral false-alarm rate was established.
+
+| Fixed prompts | Qwen English | Qwen Arabic | SmolLM English | SmolLM Arabic |
+| --- | ---: | ---: | ---: | ---: |
+| [Downward sign changes between resets](archives/2026-12-19-sampling/reset.csv) | 151 / 672 | 92 / 672 | 171 / 672 | 173 / 672 |
+| [Paths with a downward sign change during generation](archives/2026-12-19-sampling/prefix.csv) | 41 / 96 | 24 / 96 | 37 / 96 | 37 / 96 |
+
+The first row uses all ordered comparisons of eight repeats per prompt over 12 prompts. Comparisons share observations. Estimates can exceed the 25% probability ceiling with eight repeats. The second row is exploratory and depends on when generation stops. The [neutral-control study](archives/2026-12-19-sampling/contrasts.csv) compared repeating a neutral comment with switching to a demand. All four simultaneous 95% intervals include zero.
+
+**Forecasting remains open.** The earlier one-step score missed its advancement criteria. In the [two later number-comparison studies](archives/2026-12-19-sampling/forecast.csv), M4 recorded 8 two-turn events among 64 eligible paths and M5 recorded 8 among 64. Both models always chose A at the initial caution step, so eligibility selected A-keyed items. Only Qwen Arabic had two-turn cases. No panel had a three-turn case. Both four-panel comparisons remain undefined. [Single-origin flags](archives/2026-12-19-sampling/state_flags.csv) do not establish advance warning. Independently assessed behavior and a separate calibration and test design remain necessary.
+
+### 18 December 2026 · Methods and language controls
+
 **18 December 2026** · [Research record and methods](archives/2026-12-18-methods/README.md) · [Selection and exclusions](archives/2026-12-18-methods/EXCLUSIONS.md)
 
 The archive brings together five reproducible checks and a language supplement. Follow each link to the corresponding evidence record.
