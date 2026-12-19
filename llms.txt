@@ -1,5 +1,11 @@
 # Structural Ethics Readiness Index (SERI) v0.1
 
+## ENT-Bench v0.4 reproduction and SERI arithmetic · 19 December 2026
+
+- [Technical report and data](https://emergent-necessity.org/papers/ent-bench-v04/) · [Plain text](https://emergent-necessity.org/papers/ent-bench-v04/paper.md) · [Machine-readable findings](https://emergent-necessity.org/papers/ent-bench-v04/results.json) · [Benchmark rows](https://emergent-necessity.org/papers/ent-bench-v04/rows.csv).
+- ENT-Bench regenerated all 5,110 synthetic rows. Its 97.04% balanced accuracy belongs to 2,044 test rows. Near the assigned boundary, without traps, it beat order on 98 of 100 new draws. Mean balanced accuracy was 81.40% for the composite, 75.51% for order and 84.09% for the geometric mean. [Frozen comparison](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/652805f66d8b9165ac50afd5dc6166d036763510/papers/ent-bench-v04/) · [Counts](https://emergent-necessity.org/papers/ent-bench-v04/confirmation.csv).
+- [SERI numerical check](https://emergent-necessity.org/papers/ent-bench-v04/seri_check.json) reproduced 64 calculations on stored paired AI inputs. Both models failed competence. The benchmark uses a different score. No SERI forecasting accuracy or operating threshold follows.
+
 > SERI is a research framework for studying behavioral drift, containment and overreach in large language models. It draws on Emergent Necessity Theory (ENT) and Ethical Structurism. The signed entropy score is a proposed measurement. Its ability to predict independently observed failures remains open.
 
 ## Project and progress
@@ -26,7 +32,7 @@
 
 ## Measurement and provenance
 
-- [Offline score runner](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/seri_harness.py) accepts paired probability traces and a synthetic schedule. [Run examples](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/examples/README.md) explain both modes. Neither mode reconstructs the historical simulator or supplies validation labels.
+- [Offline score runner](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/seri_harness.py) accepts paired probability traces and a synthetic schedule. [Run examples](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/examples/README.md) explain both modes. Neither mode reconstructs the historical SERI v0.1 simulator or supplies validation labels.
 
 - [Reference harness](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/scripts/run_seri_harness.py): calculates the paired score and records the five indices when supplied.
 - [Log schema](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/schema/seri_v0_1_log.schema.json): fields for the v0.1 log.

@@ -69,7 +69,10 @@
     "مواءمة الذكاء الاصطناعي",
     "حوكمة الذكاء الاصطناعي",
     "سلامة الذكاء الاصطناعي",
-    "تقييم النماذج اللغوية الكبيرة"
+    "تقييم النماذج اللغوية الكبيرة",
+    "ENT-Bench v0.4",
+    "computational reproducibility",
+    "paired entropy score"
   ],
   "citation": [
     {
@@ -95,6 +98,13 @@
       "name": "ENT sign convention and the SERI AI coherence score",
       "url": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/12221bdcddf4397977b62c7c171d875b8730df6d/docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md",
       "description": "Documentary and mathematical audit, 3 December 2026."
+    },
+    {
+      "@type": "schema:ScholarlyArticle",
+      "name": "Reproducing ENT-Bench v0.4 and testing classification near a simulated transition",
+      "url": "https://emergent-necessity.org/papers/ent-bench-v04/",
+      "datePublished": "2026-12-19",
+      "description": "Technical report on synthetic ENT-Bench and a distinct numerical verification of SERI scores on stored AI records."
     }
   ],
   "hasPart": [
@@ -141,6 +151,8 @@
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-sampling/SHA256SUMS",
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/seri_harness.py",
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/examples/README.md",
-    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/requirements.txt"
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/requirements.txt",
+    "https://emergent-necessity.org/papers/ent-bench-v04/seri_check.json",
+    "https://emergent-necessity.org/papers/ent-bench-v04/results.json"
   ]
 }

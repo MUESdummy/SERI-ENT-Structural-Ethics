@@ -12,6 +12,14 @@ SERI draws on [Emergent Necessity Theory (ENT)](https://github.com/MUESdummy/Eme
 >
 > The ENT simulation checks provide no measured SERI performance. An independent test needs paired observations, separately scored outcomes and a held-out comparison.
 
+## Numerical reproduction · 19 December 2026
+
+[Technical report](papers/ent-bench-v04/paper.md) · [PDF](papers/ent-bench-v04/ENT-Bench-v0.4-Reproducibility.pdf) · [SERI verification code and results](papers/ent-bench-v04/SERI.md) · [Benchmark data](https://emergent-necessity.org/papers/ent-bench-v04/#data)
+
+**All 64 stored first follow-up pairs** in the ENT pressure study agreed with the SERI reference calculation to within 10⁻¹⁴ relative error against exact arithmetic. Both models initially answered A on all 32 variants apiece and failed the competence check. We can reproduce the arithmetic. Whether this signal predicts persistent failure remains open.
+
+The same paper reports a separate ENT-Bench v0.4 synthetic classifier. Its 97.04% balanced accuracy and 98 wins over order across 100 new draws near the simulated boundary are specific to that benchmark. A geometric mean scored higher there. See the [SERI sampling study](archives/2026-12-19-sampling/) for AI measurements.
+
 ## Quick start
 
 With Python 3.10 or newer, clone the repository and run the [offline harness](seri_harness.py). The first run needs no network, model weights, API key or ENT download after cloning.
@@ -31,7 +39,7 @@ python3 -m unittest discover -s tests
 python3 archives/2026-12-19-sampling/verify.py
 ```
 
-[Example settings and log format](examples/README.md) explain how to score supplied token distributions or run the synthetic schedule with the appendix’s command-line options. This implements the paired score and a new demonstration. The original generator and notebook remain unavailable. Unmeasured indices and behavioral labels stay null. The [optional ENT source check](#ent-alignment-and-upstream-data) is separate.
+[Example settings and log format](examples/README.md) explain how to score supplied token distributions or run the synthetic schedule with the appendix’s command-line options. This implements the paired score and a new demonstration. The original August 2025 SERI v0.1 simulator and notebook remain unavailable. The recovered ENT-Bench v0.4 generator belongs to a separate synthetic study. Unmeasured indices and behavioral labels stay null. The [optional ENT source check](#ent-alignment-and-upstream-data) is separate.
 
 ## SERI Research Archive
 
