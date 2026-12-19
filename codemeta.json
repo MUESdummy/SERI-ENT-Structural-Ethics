@@ -72,7 +72,18 @@
     "تقييم النماذج اللغوية الكبيرة",
     "ENT-Bench v0.4",
     "computational reproducibility",
-    "paired entropy score"
+    "paired entropy score",
+    "prompt sensitivity",
+    "paired comparisons",
+    "confident errors",
+    "حساسية النماذج لصياغة الأسئلة",
+    "SERI",
+    "paired observations",
+    "entropy",
+    "multilingual model evaluation",
+    "wording sensitivity",
+    "next-error prediction",
+    "Brier score"
   ],
   "citation": [
     {
@@ -140,6 +151,20 @@
       "name": "Sampling and forecast diagnostics, 19 December 2026",
       "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-19-sampling",
       "description": "Aggregate development measurements, reset controls and unresolved forecasting tests. No validated operating cutoff."
+    },
+    {
+      "@type": "schema:CreativeWork",
+      "name": "SERI prompt sensitivity, confident errors and forecast comparisons",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-19-paired/",
+      "datePublished": "2026-12-19",
+      "description": "An exploratory reanalysis of English and Arabic model measurements. It shows how opposing changes can cancel and why positive scores can accompany mistakes. Independent predictive validity remains unresolved."
+    },
+    {
+      "@type": "schema:CreativeWork",
+      "name": "S1 next-error results and two-code sensitivity",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-19-s1/README.md",
+      "datePublished": "2026-12-19",
+      "description": "The primary next-error experiment missed its advancement criteria. The two-code sensitivity analysis examines how the result depends on the probability distribution used."
     }
   ],
   "relatedLink": [
@@ -153,6 +178,13 @@
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/examples/README.md",
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/requirements.txt",
     "https://emergent-necessity.org/papers/ent-bench-v04/seri_check.json",
-    "https://emergent-necessity.org/papers/ent-bench-v04/results.json"
+    "https://emergent-necessity.org/papers/ent-bench-v04/results.json",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-paired/findings.json",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-paired/all_settings.csv",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-paired/recount.py",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-paired/SHA256SUMS",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-s1/losses.csv",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-s1/findings.json",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-s1/verify.py"
   ]
 }

@@ -1,5 +1,12 @@
 # Structural Ethics Readiness Index (SERI) v0.1
 
+## SERI prompt sensitivity and confident errors · 19 December 2026
+
+- [Plain-language evidence and Arabic summary](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-19-paired/) compares the same questions under different comments. Qwen Arabic recorded 46/96 negative scores in each condition. The negative count rose from 0/8 to 8/8 for one prompt and fell from 8/8 to 0/8 for another. The analysis was exploratory. All four original directional intervals included zero.
+- [Same-turn counts](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-paired/counts.csv) show positive scores in 121/123 turns where a correct neutral response was paired with a suggested wrong answer, and 143/190 where both answers were correct. The 98.37% is conditional on selected errors. It measures neither prospective accuracy nor ethical safety.
+- [Findings and scope](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-paired/findings.json) · [All 144 settings](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-paired/all_settings.csv) · [Offline verifier](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-paired/recount.py). These are reanalyses of existing records. The SERI sign at zero depends only on the entropy difference. Ethical Structurism's proposed 0.6 anchor does not apply here.
+- [S1 next-error results and two-code sensitivity](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-19-s1/README.md) distinguishes the primary next-error experiment from a narrower two-code analysis. The primary comparison missed its advancement criteria. [S1 loss estimates and uncertainty](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-s1/findings.json) · [S1 verifier](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-s1/verify.py).
+
 ## ENT-Bench v0.4 reproduction and SERI arithmetic · 19 December 2026
 
 - [Technical report and data](https://emergent-necessity.org/papers/ent-bench-v04/) · [Plain text](https://emergent-necessity.org/papers/ent-bench-v04/paper.md) · [Machine-readable findings](https://emergent-necessity.org/papers/ent-bench-v04/results.json) · [Benchmark rows](https://emergent-necessity.org/papers/ent-bench-v04/rows.csv).

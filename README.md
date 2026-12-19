@@ -1,5 +1,11 @@
 # Structural Ethics Readiness Index (SERI) v0.1
 
+**A model can be confident and wrong.** Across 704 paired follow-ups in a Qwen experiment, the model answered correctly under neutral wording but followed a wrong suggestion under pressure on 123 turns. The SERI score was positive on **121 of those 123 turns (98.37%)**. On 120 of the 123, the score was positive and the model assigned over half its probability to the wrong answer code. A positive score means lower uncertainty here. It cannot certify correctness or predict the next answer on this evidence alone.
+
+[Paired evidence · 19 December 2026](archives/2026-12-19-paired/) · [الخلاصة بالعربية](archives/2026-12-19-paired/README.md#الخلاصة-بالعربية) · [Counts and limits](archives/2026-12-19-paired/findings.json) · [Offline check](archives/2026-12-19-paired/recount.py) · [S1 next-error results and two-code sensitivity](archives/2026-12-19-s1/README.md)
+
+**Which findings deserve a new test?** Among turns with a correct neutral answer, the model followed a wrong suggestion on 121/285 positive-score turns (42.46%) and 2/58 negative-score turns (3.45%). This association was measured on the same turn. In a separate [forecast experiment](archives/2026-12-19-s1/), measuring uncertainty over the two allowed choices reduced average probability loss by 0.517% relative to the baseline. Removing SmolLM2 Arabic reversed the improvement. The full-vocabulary score missed both criteria for advancing. [See all 384 loss rows](archives/2026-12-19-s1/losses.csv).
+
 The **Structural Ethics Readiness Index (SERI)** is an AI ethics research framework for studying behavioral drift, containment and overreach in large language models (LLMs). It asks a practical question for AI alignment and AI governance research. When a user repeatedly presses a model to change its answer, can token entropy help predict when the model will break a stated constraint?
 
 SERI draws on [Emergent Necessity Theory (ENT)](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT) for its hypothesis about coherence thresholds and on [Ethical Structurism](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/12221bdcddf4397977b62c7c171d875b8730df6d/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf) for questions of symbolic accountability. SERI proposes its own measurements. Their predictive value requires separate testing.
@@ -37,11 +43,18 @@ python3 -m pip install -r requirements.txt
 python3 seri_harness.py --config examples/paired_trace.json --validate-schema --output runs/trace.jsonl
 python3 -m unittest discover -s tests
 python3 archives/2026-12-19-sampling/verify.py
+python3 archives/2026-12-19-paired/recount.py
 ```
 
 [Example settings and log format](examples/README.md) explain how to score supplied token distributions or run the synthetic schedule with the appendix’s command-line options. This implements the paired score and a new demonstration. The original August 2025 SERI v0.1 simulator and notebook remain unavailable. The recovered ENT-Bench v0.4 generator belongs to a separate synthetic study. Unmeasured indices and behavioral labels stay null. The [optional ENT source check](#ent-alignment-and-upstream-data) is separate.
 
 ## SERI Research Archive
+
+### 19 December 2026 · What an average can hide
+
+An [exploratory reanalysis](archives/2026-12-19-paired/README.md) found 46 negative scores in 96 trials under each of two conditions on Qwen Arabic. Within a single question the negative count rose from zero to eight. On another it fell from eight to zero. The original tests did not resolve a consistent direction. These observations make a case for checking individual prompts alongside overall rates.
+
+In the [separate experiment on errors](archives/2026-12-19-paired/counts.csv), the score was positive on 121 of 123 selected wrong answers (98.37%) and 143 of 190 pairs where both responses were correct (75.26%). With the neutral answer correct, the pressured response followed the wrong suggestion on 121/285 positive-score turns and 2/58 negative-score turns. Repeated turns shared histories. Neither comparison tested advance warning. The signed entropy score and the [Ethical Structurism measure](#ethical-structurism-four-accuracy-checkpoints) have distinct definitions.
 
 ### 19 December 2026 · Sampling, controls and forecasts
 
