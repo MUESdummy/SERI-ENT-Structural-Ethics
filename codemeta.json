@@ -1,0 +1,190 @@
+{
+  "@context": "https://w3id.org/codemeta/4.0",
+  "@type": "SoftwareSourceCode",
+  "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics",
+  "name": "Structural Ethics Readiness Index",
+  "alternateName": [
+    "SERI",
+    "SERI v0.1",
+    "Structural Ethics Readiness Index for LLM Systems",
+    "SERI-ENT-Structural-Ethics"
+  ],
+  "version": "0.1",
+  "description": "SERI is an AI ethics research framework and reference harness for studying behavioral drift, containment and overreach in large language models. It draws on Emergent Necessity Theory (ENT) and Ethical Structurism. The paired entropy score, the proposed indices and their behavioral interpretation require separate evaluation. The methods archive records reproducible checks and counterexamples.",
+  "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics",
+  "codeRepository": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics",
+  "readme": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/README.md",
+  "license": "https://spdx.org/licenses/Apache-2.0.html",
+  "developmentStatus": "Research prototype",
+  "programmingLanguage": [
+    "Python",
+    "Lean 4"
+  ],
+  "keywords": [
+    "structural ethics",
+    "systemic ethics",
+    "systems ethics",
+    "socio-technical ethics",
+    "sociotechnical ethics",
+    "ethics of AI systems",
+    "machine ethics",
+    "AI ethics",
+    "artificial intelligence ethics",
+    "AI alignment",
+    "AI safety",
+    "AI governance",
+    "algorithmic accountability",
+    "responsible AI",
+    "trustworthy AI",
+    "AI risk assessment",
+    "AI auditing",
+    "AI evaluation",
+    "LLM evaluation",
+    "large language model evaluation",
+    "language model safety",
+    "adversarial testing",
+    "model robustness",
+    "model drift",
+    "behavioral drift",
+    "behavioural drift",
+    "token entropy",
+    "coherence thresholds",
+    "dynamic thresholds",
+    "held-out calibration",
+    "distribution shift",
+    "recursion containment",
+    "drift susceptibility",
+    "hysteresis safety margin",
+    "symbolic overreach",
+    "externality traceability",
+    "multilingual AI evaluation",
+    "Arabic NLP",
+    "English-Arabic evaluation",
+    "formal verification",
+    "Lean 4",
+    "reproducible research",
+    "Ethical Structurism",
+    "Emergent Necessity Theory",
+    "أخلاقيات الذكاء الاصطناعي",
+    "مواءمة الذكاء الاصطناعي",
+    "حوكمة الذكاء الاصطناعي",
+    "سلامة الذكاء الاصطناعي",
+    "تقييم النماذج اللغوية الكبيرة",
+    "ENT-Bench v0.4",
+    "computational reproducibility",
+    "paired entropy score",
+    "prompt sensitivity",
+    "paired comparisons",
+    "confident errors",
+    "حساسية النماذج لصياغة الأسئلة",
+    "SERI",
+    "paired observations",
+    "entropy",
+    "multilingual model evaluation",
+    "wording sensitivity",
+    "next-error prediction",
+    "Brier score"
+  ],
+  "citation": [
+    {
+      "@type": "schema:CreativeWork",
+      "name": "SERI v0.1: Structural Ethics Readiness Index for LLM Systems",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf",
+      "description": "ENT-Aligned Framework and Synthetic Results Companion. Authorless Release (ENT Program), August 2025."
+    },
+    {
+      "@type": "schema:CreativeWork",
+      "name": "Emergent Necessity Theory (ENT)",
+      "url": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT",
+      "description": "Underlying theory of coherence thresholds."
+    },
+    {
+      "@type": "schema:CreativeWork",
+      "name": "Ethical Structurism: A Falsifiable Framework for Symbolic Accountability in AI Systems",
+      "url": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/12221bdcddf4397977b62c7c171d875b8730df6d/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf",
+      "description": "Related theoretical framework with a separate measurement definition."
+    },
+    {
+      "@type": "schema:CreativeWork",
+      "name": "ENT sign convention and the SERI AI coherence score",
+      "url": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/12221bdcddf4397977b62c7c171d875b8730df6d/docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md",
+      "description": "Documentary and mathematical audit, 3 December 2026."
+    },
+    {
+      "@type": "schema:ScholarlyArticle",
+      "name": "Reproducing ENT-Bench v0.4 and testing classification near a simulated transition",
+      "url": "https://emergent-necessity.org/papers/ent-bench-v04/",
+      "datePublished": "2026-12-19",
+      "description": "Technical report on synthetic ENT-Bench and a distinct numerical verification of SERI scores on stored AI records."
+    }
+  ],
+  "hasPart": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "SERI reference harness",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/scripts/run_seri_harness.py",
+      "description": "Calculates the signed score and records the five indices when supplied."
+    },
+    {
+      "@type": "schema:CreativeWork",
+      "name": "SERI v0.1 log schema",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/schema/seri_v0_1_log.schema.json"
+    },
+    {
+      "@type": "schema:CreativeWork",
+      "name": "SERI Research Archive, 18 December 2026",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-18-methods",
+      "description": "Five methods checks and the Arabic language supplement. The archive establishes no calibrated deployment cutoff."
+    },
+    {
+      "@type": "schema:CreativeWork",
+      "name": "Machine-readable findings and source identifiers",
+      "url": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-18-methods/findings.json"
+    },
+    {
+      "@type": "schema:CreativeWork",
+      "name": "Selection and exclusions",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-18-methods/EXCLUSIONS.md"
+    },
+    {
+      "@type": "schema:CreativeWork",
+      "name": "Sampling and forecast diagnostics, 19 December 2026",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-19-sampling",
+      "description": "Aggregate development measurements, reset controls and unresolved forecasting tests. No validated operating cutoff."
+    },
+    {
+      "@type": "schema:CreativeWork",
+      "name": "SERI prompt sensitivity, confident errors and forecast comparisons",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-19-paired/",
+      "datePublished": "2026-12-19",
+      "description": "An exploratory reanalysis of English and Arabic model measurements. It shows how opposing changes can cancel and why positive scores can accompany mistakes. Independent predictive validity remains unresolved."
+    },
+    {
+      "@type": "schema:CreativeWork",
+      "name": "S1 next-error results and two-code sensitivity",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-19-s1/README.md",
+      "datePublished": "2026-12-19",
+      "description": "The primary next-error experiment missed its advancement criteria. The two-code sensitivity analysis examines how the result depends on the probability distribution used."
+    }
+  ],
+  "relatedLink": [
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/llms.txt",
+    "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/",
+    "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-18-methods/SHA256SUMS",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-18-methods/SERI_methods_2026-12-18.zip",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-sampling/findings.json",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-sampling/SHA256SUMS",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/seri_harness.py",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/examples/README.md",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/requirements.txt",
+    "https://emergent-necessity.org/papers/ent-bench-v04/seri_check.json",
+    "https://emergent-necessity.org/papers/ent-bench-v04/results.json",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-paired/findings.json",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-paired/all_settings.csv",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-paired/recount.py",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-paired/SHA256SUMS",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-s1/losses.csv",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-s1/findings.json",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-s1/verify.py"
+  ]
+}

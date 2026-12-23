@@ -1,0 +1,6 @@
+# Local runs may contain sensitive traces. Keep synced snapshots reproducible from their source.
+/runs/
+/upstream/ent/
+.venv/
+__pycache__/
+*.py[cod]

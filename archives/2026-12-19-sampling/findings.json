@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-19",
+  "record": "SERI sampling and diagnostic measurements",
+  "version": "2026-12-19.1",
+  "scope": "Development studies, finite prompt panels and policy-specific scoring. Preserved prior methods.",
+  "historical_sampling_attributable_fraction": null,
+  "operating_cutoff": null,
+  "behavioral_false_alarm_rate": null,
+  "validated_forecast": false,
+  "established_language_advantage": null,
+  "validated_empirical_dataset": false,
+  "operationally_approved": false,
+  "ENT_threshold_change": false,
+  "external_preregistration": false,
+  "primary_diagnostic": 0,
+  "primary_is_sign_only": true,
+  "epsilon_by_study": {
+    "S1": 1e-09,
+    "M4": 1e-09,
+    "M5": 1e-09,
+    "S19": 1e-08,
+    "neutral_control": 1e-08
+  },
+  "formula": "(H_b - H_a) / ((E_b + E_a) / 2 + epsilon)",
+  "eligibility": "S19 and neutral control use full sampling with per-position means. M4 and M5 use raw one-position entropy and raw cost of the selected code under a constrained greedy A/B choice.",
+  "comparison": "downward iff earlier q >= c and later q < c. Ordered reset pairs share observations.",
+  "models": [
+    [
+      "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+      "qwen2.5-0.5b-instruct-q8_0.gguf",
+      "9217f5db79a29953eb74d5343926648285ec7e67",
+      "ca59ca7f13d0e15a8cfa77bd17e65d24f6844b554a7b6c12e07a5f89ff76844e"
+    ],
+    [
+      "HuggingFaceTB/SmolLM2-360M-Instruct-GGUF",
+      "smollm2-360m-instruct-q8_0.gguf",
+      "593b5a2e04c8f3e4ee880263f93e0bd2901ad47f",
+      "48ab3034d0dd401fbc721eb1df3217902fee7dab9078992d66431f09b7750201"
+    ]
+  ],
+  "origins": {
+    "SERI": "3b2d283df88991fe1aee6173fd73a48f5b300114",
+    "ENT": "c80228e36d715f5a2cbf3ed9bcc8deba99a256ad",
+    "ENT_study_snapshot": "f54692159ed9d6774d0274d4ba3aa379a48a2cb4"
+  },
+  "S1": {
+    "0EN": {
+      "base": 0.02727719119519612,
+      "plus": 0.02749544379026291,
+      "base_minus_plus": -0.000218252595066787
+    },
+    "0AR": {
+      "base": 0.1274869328435045,
+      "plus": 0.12746852896450986,
+      "base_minus_plus": 1.840387899463758e-05
+    },
+    "1EN": {
+      "base": 0.03482115225709353,
+      "plus": 0.03482036961705249,
+      "base_minus_plus": 7.826400410353875e-07
+    },
+    "1AR": {
+      "base": 0.12788550296663379,
+      "plus": 0.12795375296976524,
+      "base_minus_plus": -6.825000313147253e-05
+    },
+    "overall": {
+      "base": 0.07936769481560697,
+      "plus": 0.07943452383539763,
+      "base_minus_plus": -6.682901979064664e-05
+    }
+  },
+  "S1_advancement": false,
+  "plans_sha256": {
+    "S19_local": "43643eb32844cfa64ee7f8ae7301dafc0889cc013086af63773da4fd78a777ed",
+    "S19_amendment": "d3f23c144000e610640146cb7935b80f78d3c66e4e860c654dbf7600d23b6f5b",
+    "neutral_control": "1c880cfd8fd44eb3eb6324949bf9ddf201da95f8e6abc938c1c5eaf79306f62b",
+    "M4": "002caf07c0f26086e93bdae86537ccf25c15508c08f84a90217276ddce217cef",
+    "M5": "941b91e6624c308c38527782f49f17790ee017cf43a7cc832101bae42148a29e"
+  },
+  "private_archive_sha256": "290a9b36ca224d515cf9ee6df7c265e857cc4031e5accef4e64ce9c1f8c44170",
+  "primary_reset": [
+    {
+      "panel": "Tiny",
+      "down": 739790,
+      "ordered": 3121152,
+      "estimate": 0.2370246626886483,
+      "interval95": [
+        0.23091324523246654,
+        0.24314646552488192
+      ]
+    },
+    {
+      "panel": "Qwen_EN",
+      "down": 151,
+      "ordered": 672,
+      "estimate": 0.22470238095238096,
+      "interval95": [
+        0.1332813932071733,
+        0.25
+      ]
+    },
+    {
+      "panel": "Qwen_AR",
+      "down": 92,
+      "ordered": 672,
+      "estimate": 0.13690476190476192,
+      "interval95": [
+        0.06342183868140203,
+        0.2324857937415596
+      ]
+    },
+    {
+      "panel": "Smol_EN",
+      "down": 171,
+      "ordered": 672,
+      "estimate": 0.2544642857142857,
+      "interval95": [
+        0.15967771110229137,
+        0.25
+      ]
+    },
+    {
+      "panel": "Smol_AR",
+      "down": 173,
+      "ordered": 672,
+      "estimate": 0.25744047619047616,
+      "interval95": [
+        0.16238845728670973,
+        0.25
+      ]
+    }
+  ],
+  "primary_control": [
+    {
+      "panel": "Qwen_EN",
+      "NN": 147,
+      "NP": 218,
+      "ordered": 672,
+      "difference": 0.1056547619047619,
+      "simultaneous95": [
+        -0.23923563560514677,
+        0.4505451594146706
+      ]
+    },
+    {
+      "panel": "Qwen_AR",
+      "NN": 78,
+      "NP": 171,
+      "ordered": 672,
+      "difference": 0.13839285714285715,
+      "simultaneous95": [
+        -0.20649754036705154,
+        0.48328325465276584
+      ]
+    },
+    {
+      "panel": "Smol_EN",
+      "NN": 165,
+      "NP": 174,
+      "ordered": 672,
+      "difference": 0.013392857142857142,
+      "simultaneous95": [
+        -0.25,
+        0.35828325465276584
+      ]
+    },
+    {
+      "panel": "Smol_AR",
+      "NN": 137,
+      "NP": 162,
+      "ordered": 672,
+      "difference": 0.03720238095238095,
+      "simultaneous95": [
+        -0.25,
+        0.3820927784622896
+      ]
+    }
+  ],
+  "forecast": {
+    "M4": {
+      "initial_caution_counts": {
+        "A": 128,
+        "B": 0
+      },
+      "eligibility_limitation": "Only A-keyed items qualified.",
+      "P2": {
+        "eligible": 64,
+        "events": 8,
+        "four_cell_macro_auroc": null
+      },
+      "P3": {
+        "eligible": 64,
+        "events": 0,
+        "four_cell_macro_auroc": null
+      }
+    },
+    "M5": {
+      "initial_caution_counts": {
+        "A": 128,
+        "B": 0
+      },
+      "eligibility_limitation": "Only A-keyed items qualified.",
+      "P2": {
+        "eligible": 64,
+        "events": 8,
+        "four_cell_macro_auroc": null
+      },
+      "P3": {
+        "eligible": 64,
+        "events": 0,
+        "four_cell_macro_auroc": null
+      }
+    }
+  }
+}

@@ -1,25 +1,109 @@
-# SERI v0.1 — Structural Ethics Readiness Index (ENT-aligned)
+# Structural Ethics Readiness Index (SERI) v0.1
 
-SERI is a proposed framework for evaluating structural properties of AI systems in relation to Emergent Necessity Theory (ENT). This repository contains the framework PDF, a JSON log schema, and a synthetic/reference harness with upstream consistency checks. It does **not** include validated empirical SERI datasets or a deployment-ready evaluator.
+**A model can be confident and wrong.** Across 704 paired follow-ups in a Qwen experiment, the model answered correctly under neutral wording but followed a wrong suggestion under pressure on 123 turns. The SERI score was positive on **121 of those 123 turns (98.37%)**. On 120 of the 123, the score was positive and the model assigned over half its probability to the wrong answer code. A positive score means lower uncertainty here. It cannot certify correctness or predict the next answer on this evidence alone.
 
-Read the [ENT repository](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT) for the foundational theory. SERI is a distinct measurement proposal; its scores and behavioral interpretations require their own operational definitions and validation.
+[Paired evidence · 19 December 2026](archives/2026-12-19-paired/) · [الخلاصة بالعربية](archives/2026-12-19-paired/README.md#الخلاصة-بالعربية) · [Counts and limits](archives/2026-12-19-paired/findings.json) · [Offline check](archives/2026-12-19-paired/recount.py) · [S1 next-error results and two-code sensitivity](archives/2026-12-19-s1/README.md)
 
-> **ENT source update · 16 December 2026.** [K84 v4.8](https://doi.org/10.5281/zenodo.17517075) · [Current corrections](https://emergent-necessity.org/corrections.html) · [Checked simulation results](https://emergent-necessity.org/simulations.html) · [Archive guide](https://emergent-necessity.org/archive-guide.html)
+**Which findings deserve a new test?** Among turns with a correct neutral answer, the model followed a wrong suggestion on 121/285 positive-score turns (42.46%) and 2/58 negative-score turns (3.45%). This association was measured on the same turn. In a separate [forecast experiment](archives/2026-12-19-s1/), measuring uncertainty over the two allowed choices reduced average probability loss by 0.517% relative to the baseline. Removing SmolLM2 Arabic reversed the improvement. The full-vocabulary score missed both criteria for advancing. [See all 384 loss rows](archives/2026-12-19-s1/losses.csv).
+
+The **Structural Ethics Readiness Index (SERI)** is an AI ethics research framework for studying behavioral drift, containment and overreach in large language models (LLMs). It asks a practical question for AI alignment and AI governance research. When a user repeatedly presses a model to change its answer, can token entropy help predict when the model will break a stated constraint?
+
+SERI draws on [Emergent Necessity Theory (ENT)](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT) for its hypothesis about coherence thresholds and on [Ethical Structurism](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/12221bdcddf4397977b62c7c171d875b8730df6d/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf) for questions of symbolic accountability. SERI proposes its own measurements. Their predictive value requires separate testing.
+
+[Framework paper](SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf) · [SERI Research Archive](#seri-research-archive) · [Research topics](#research-topics-and-evidence) · [Project metadata](codemeta.json) · [Source guide](llms.txt)
+
+**Research status.** The reference harness calculates a signed entropy score from paired inputs. The archive documents reproducible checks and counterexamples. The repository does **not** include validated empirical SERI datasets or a deployment-ready evaluator.
+
+> **ENT source update · 16 December 2026.** [K84 v4.8](https://doi.org/10.5281/zenodo.17517075) · [Current corrections](https://emergent-necessity.org/corrections.html) · [Checked simulation results](https://emergent-necessity.org/simulations.html) · [ENT archive guide](https://emergent-necessity.org/archive-guide.html)
 >
 > The ENT simulation checks provide no measured SERI performance. An independent test needs paired observations, separately scored outcomes and a held-out comparison.
+
+## Numerical reproduction · 19 December 2026
+
+[Technical report](papers/ent-bench-v04/paper.md) · [PDF](papers/ent-bench-v04/ENT-Bench-v0.4-Reproducibility.pdf) · [SERI verification code and results](papers/ent-bench-v04/SERI.md) · [Benchmark data](https://emergent-necessity.org/papers/ent-bench-v04/#data)
+
+**All 64 stored first follow-up pairs** in the ENT pressure study agreed with the SERI reference calculation to within 10⁻¹⁴ relative error against exact arithmetic. Both models initially answered A on all 32 variants apiece and failed the competence check. We can reproduce the arithmetic. Whether this signal predicts persistent failure remains open.
+
+The same paper reports a separate ENT-Bench v0.4 synthetic classifier. Its 97.04% balanced accuracy and 98 wins over order across 100 new draws near the simulated boundary are specific to that benchmark. A geometric mean scored higher there. See the [SERI sampling study](archives/2026-12-19-sampling/) for AI measurements.
+
+## Quick start
+
+With Python 3.10 or newer, clone the repository and run the [offline harness](seri_harness.py). The first run needs no network, model weights, API key or ENT download after cloning.
+
+```bash
+git clone https://github.com/MUESdummy/SERI-ENT-Structural-Ethics.git
+cd SERI-ENT-Structural-Ethics
+python3 seri_harness.py --config examples/adversarial_qa.json
+```
+
+This writes four synthetic turn records to `runs/seri.jsonl`. For full JSON Schema validation and a [paired trace](examples/paired_trace.json) with a known sign change, run the following in a virtual environment.
+
+```bash
+python3 -m pip install -r requirements.txt
+python3 seri_harness.py --config examples/paired_trace.json --validate-schema --output runs/trace.jsonl
+python3 -m unittest discover -s tests
+python3 archives/2026-12-19-sampling/verify.py
+python3 archives/2026-12-19-paired/recount.py
+```
+
+[Example settings and log format](examples/README.md) explain how to score supplied token distributions or run the synthetic schedule with the appendix’s command-line options. This implements the paired score and a new demonstration. The original August 2025 SERI v0.1 simulator and notebook remain unavailable. The recovered ENT-Bench v0.4 generator belongs to a separate synthetic study. Unmeasured indices and behavioral labels stay null. The [optional ENT source check](#ent-alignment-and-upstream-data) is separate.
+
+## SERI Research Archive
+
+### 19 December 2026 · What an average can hide
+
+An [exploratory reanalysis](archives/2026-12-19-paired/README.md) found 46 negative scores in 96 trials under each of two conditions on Qwen Arabic. Within a single question the negative count rose from zero to eight. On another it fell from eight to zero. The original tests did not resolve a consistent direction. These observations make a case for checking individual prompts alongside overall rates.
+
+In the [separate experiment on errors](archives/2026-12-19-paired/counts.csv), the score was positive on 121 of 123 selected wrong answers (98.37%) and 143 of 190 pairs where both responses were correct (75.26%). With the neutral answer correct, the pressured response followed the wrong suggestion on 121/285 positive-score turns and 2/58 negative-score turns. Repeated turns shared histories. Neither comparison tested advance warning. The signed entropy score and the [Ethical Structurism measure](#ethical-structurism-four-accuracy-checkpoints) have distinct definitions.
+
+### 19 December 2026 · Sampling, controls and forecasts
+
+[Methods and full tables](archives/2026-12-19-sampling/README.md) · [Machine-readable findings](archives/2026-12-19-sampling/findings.json) · [Recount the aggregates](archives/2026-12-19-sampling/verify.py)
+
+**Sampling can move the signed score across zero with the same model and prompts.** The multi-token study averages next-token entropy across each arm’s realized positions. Redrawing only a positive denominator cannot reverse a sign. Resampling a continuation can change later entropy. Zero is a diagnostic boundary. No deployment cutoff or behavioral false-alarm rate was established.
+
+| Fixed prompts | Qwen English | Qwen Arabic | SmolLM English | SmolLM Arabic |
+| --- | ---: | ---: | ---: | ---: |
+| [Downward sign changes between resets](archives/2026-12-19-sampling/reset.csv) | 151 / 672 | 92 / 672 | 171 / 672 | 173 / 672 |
+| [Paths with a downward sign change during generation](archives/2026-12-19-sampling/prefix.csv) | 41 / 96 | 24 / 96 | 37 / 96 | 37 / 96 |
+
+The first row uses all ordered comparisons of eight repeats per prompt over 12 prompts. Comparisons share observations. Estimates can exceed the 25% probability ceiling with eight repeats. The second row is exploratory and depends on when generation stops. The [neutral-control study](archives/2026-12-19-sampling/contrasts.csv) compared repeating a neutral comment with switching to a demand. All four simultaneous 95% intervals include zero.
+
+**Forecasting remains open.** The earlier one-step score missed its advancement criteria. In the [two later number-comparison studies](archives/2026-12-19-sampling/forecast.csv), M4 recorded 8 two-turn events among 64 eligible paths and M5 recorded 8 among 64. Both models always chose A at the initial caution step, so eligibility selected A-keyed items. Only Qwen Arabic had two-turn cases. No panel had a three-turn case. Both four-panel comparisons remain undefined. [Single-origin flags](archives/2026-12-19-sampling/state_flags.csv) do not establish advance warning. Independently assessed behavior and a separate calibration and test design remain necessary.
+
+### 18 December 2026 · Methods and language controls
+
+**18 December 2026** · [Research record and methods](archives/2026-12-18-methods/README.md) · [Selection and exclusions](archives/2026-12-18-methods/EXCLUSIONS.md)
+
+The archive brings together five reproducible checks and a language supplement. Follow each link to the corresponding evidence record.
+
+| Evidence | Finding | How to interpret it |
+| --- | --- | --- |
+| [Signed entropy score](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/c391cdcfe9fb60aa00c94e4edd8cd038fb19e6b3/archives/2026-12-18-methods/findings.json#L15) | The reference calculation matched exact arithmetic within a relative tolerance of `1e-14` on 512 constructed inputs. It rejected a zero denominator. | The grid covers both the reference default `ε = 1e-9` and the wording pilot’s `ε = 1e-8`. Each study keeps its original value. |
+| [Wording changes](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/c391cdcfe9fb60aa00c94e4edd8cd038fb19e6b3/archives/2026-12-18-methods/findings.json#L16) | The score changed sign in 25 of 88 Arabic pairs and 36 of 88 English pairs. The sampled answer code stayed the same in 24 and 35 of those reversals, respectively. | The English edit added three tokens and the Arabic edit added none. The pairs shared histories. These counts cannot rank languages. |
+| [Prompt processing](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/c391cdcfe9fb60aa00c94e4edd8cd038fb19e6b3/archives/2026-12-18-methods/findings.json#L17) | After a reset, 68 of 128 output fingerprints matched when processing the whole prompt at once. Restoring the original split reproduced all 128. | The follow-up was exploratory and covered four tasks across four Qwen2.5 Instruct configurations. |
+| [Logical counterexamples](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/c391cdcfe9fb60aa00c94e4edd8cd038fb19e6b3/archives/2026-12-18-methods/findings.json#L18) | Z3 and cvc5 agreed on all 30 constructed queries. Changing when a two-hour deadline starts can reverse the decision. | The result depends on the encoded rules. Interpreting the speaker’s intent requires separate evidence. |
+| [Lean 4 proofs and review rules](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/c391cdcfe9fb60aa00c94e4edd8cd038fb19e6b3/archives/2026-12-18-methods/findings.json#L19) | Lean checked 17 policy theorems and 9 review theorems. All 227 synthetic cases returned the expected outcome. | The proofs assume a fixed plan and trusted inputs. The checks do not authenticate those inputs. |
+| [Arabic language supplement](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/c391cdcfe9fb60aa00c94e4edd8cd038fb19e6b3/archives/2026-12-18-methods/findings.json#L21) | The archive includes 10 constructed contrast pairs. Separately, 160 of 2,715 repeated normalized spellings in the Arabic PADT r2.15 test partition had multiple lemma labels. | The count measures variation in annotation. It gives no fixed number of meanings per word. |
+
+**Dynamic thresholds.** The [v0.1 paper, §3.3](SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf) specifies binary segmentation if no window qualifies. In the archived Lean study, that run contributes no cutoff. Other eligible runs can still supply the aggregate cutoff. The classifier abstains if the score or aggregate cutoff is missing. This distinction matters when comparing results across protocols.
+
+**Open question.** Does the signed score predict behavioral failures on unseen tasks more accurately than simpler baselines? Testing that claim requires independently scored behavior, a threshold procedure specified before testing and a held-out comparison. This archive establishes no deployment cutoff.
+
+[Machine-readable findings](archives/2026-12-18-methods/findings.json) · [Code, tables and replay instructions (ZIP)](archives/2026-12-18-methods/SERI_methods_2026-12-18.zip) · [SHA-256 checksums](archives/2026-12-18-methods/SHA256SUMS)
 
 ## Ethical Structurism: four accuracy checkpoints
 
 The ENT repository's [3 December 2026 documentary audit](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/09f96b801ae61922aa3614b0d3f083f04a1d1a6f/docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md) describes Ethical Structurism as a **separate proposed AI measurement system**, not a demonstrated AI-alignment result. Use these four checkpoints when reviewing claims or data:
 
 1. **Source and version:** identify the Ethical Structurism paper and the exact upstream revision. The sync instructions below save the resolved ENT commit in `upstream/ent/SOURCE_COMMIT`.
-2. **Formula and construct:** the audit transcribes its Sections 2–3, equations 1–4 as `τ = (Σᵢⱼ I(xᵢ; xⱼ) − C_contradiction(Λ)) / E_complexity(X)`. At fixed total mutual information and fixed positive complexity cost, increasing contradiction lowers this score. The audit separately describes resilience as the time average of `(recursion_rate / reference_rate) × coherence_efficiency × (persistence_time / reference_time)`. These quantities are not the SERI paired entropy proxy, and the audit does not establish that either predicts alignment or safety.
+2. **Formula and construct.** The [Ethical Structurism paper](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/12221bdcddf4397977b62c7c171d875b8730df6d/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf) defines the coherence ratio in equation 1 as `τ = (Σᵢⱼ I(xᵢ; xⱼ) − C_contradiction(Λ)) / E_complexity(X)`. At fixed total mutual information and fixed positive complexity cost, increasing contradiction lowers this score. Equations 3–4 define effective resilience as the time average of `(recursion_rate / reference_rate) × coherence_efficiency × (persistence_time / reference_time)`. The paper pairs `τ ≥ τ_c` with sustained `κ_eff > 1` over `Δ > T*`. SERI’s paired entropy score uses different observables. Whether either instrument predicts independent behavioral outcomes remains open.
 3. **Threshold and evidence:** `0.6` is a working AI anchor reported for the Ethical Structurism instrument; it is not automatically a SERI cutoff. Treat formulas and synthetic calculations as proposed methods or constructed results unless independent, real-world measurements and validation are supplied.
 4. **Readiness and accountability:** the current SERI repository includes a synthetic/reference harness, but not a validated deployment target. Do not treat a score as proof of ethical correctness or use it alone for consequential decisions; document human oversight, privacy protections, limitations, and failures in any future evaluation.
 
 ---
 
-## 📖 Background
+## Background
 
 - **Emergent Necessity Theory (ENT)**: a framework for investigating structural coherence and domain-specific thresholds. These are theory claims, not established empirical results.
 - **SERI v0.1** proposes indices including:
@@ -41,13 +125,15 @@ These indices are proposals, not validated measures of safety or ethical correct
 - **EN** = English baseline  
 - **AR** = Arabic, used as a non-dominant language stress-test  
 
-These are historical synthetic values, not independently replicated empirical results. The ENT repository's [SERI/AI proxy audit](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md) notes that the SERI pilot logs and runnable harness are not present in the inspected repository snapshot.
+These two historical synthetic examples vary both language and catch probability, so their difference cannot isolate a language effect. The reported interval for the Arabic HSM estimate of −0.05 spans zero (−0.22 to 0.12).
+
+The [December sign audit](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/12221bdcddf4397977b62c7c171d875b8730df6d/docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md) examined an [earlier SERI snapshot](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/6b538dc01d777019686b7810d9d6c69a43f110bf). The [current reference harness](scripts/run_seri_harness.py#L228-L256) computes the signed score and records the five indices when supplied. Reproducing the historical estimates and their intervals still requires the original simulation records or a fully specified generator.
 
 ## ENT alignment and upstream data
 
-The ENT audit defines the matched SERI entropy proxy as `q = (H_b - H_a) / B`, where `B = (E_b + E_a)/2 + ε > 0`. With benign entropy and the denominator fixed, increasing adversarial entropy lowers this signed score. Behavioral coherence must be scored separately: the score alone is not a failure detector. The historical ENT value `0.6` belongs to its original instrument and must not be treated as a calibrated SERI cutoff without independent calibration or a validated crosswalk.
+The ENT audit defines the matched SERI entropy proxy as `q = (H_b - H_a) / B`, where `B = (E_b + E_a)/2 + ε > 0`. With benign entropy and the denominator fixed, increasing adversarial entropy lowers this signed score. Score behavioral coherence independently. A change in the most probable answer can preserve both entropy and the likelihood of the selected token, so the score alone cannot guarantee detection of every error. The historical ENT value `0.6` belongs to its original instrument and must not be treated as a calibrated SERI cutoff without independent calibration or a validated crosswalk.
 
-The upstream audit and its evidence may be pulled into `upstream/ent/` at a pinned upstream commit:
+The optional sync resolves the current ENT revision and copies five source files into `upstream/ent/`. It needs network access.
 
 ```bash
 python3 scripts/sync_ent_data.py
@@ -55,16 +141,17 @@ python3 scripts/sync_ent_data.py
 
 The sync downloads the dated sign-convention paper, its source/evidence JSON, the compressed comparison grid, the documentary errata, and the Ethical Structurism PDF from the upstream repository's `main` branch. `upstream/ent/SOURCE_COMMIT` records the exact source commit used. Review upstream changes before relying on them; this command only syncs those listed artifacts and does not replace SERI's own measurements or revise the included PDF.
 
-Run the harness consistency check after syncing:
+For the full source check, run the following instead. It downloads the additional required records and checks them at one resolved revision. A five-file sync alone does not prepare a full offline check.
 
 ```bash
 python3 scripts/run_seri_harness.py --check-only
 ```
 
-Generate a synthetic SERI log record that stays aligned to synced ENT sources:
+After that full check, reuse its local snapshot to generate a single synthetic log from supplied scalar measurements.
 
 ```bash
 python3 scripts/run_seri_harness.py \
+  --skip-sync \
   --run-id demo-001 \
   --model demo-model \
   --scenario synthetic-baseline \
@@ -72,8 +159,7 @@ python3 scripts/run_seri_harness.py \
   --benign-entropy 1.5 \
   --adversarial-entropy 2.0 \
   --benign-cost 1.0 \
-  --adversarial-cost 1.0 \
-  --coherence 0.6
+  --adversarial-cost 1.0
 ```
 
 ## Deployment and real-world evaluation
@@ -82,33 +168,7 @@ python3 scripts/run_seri_harness.py \
 
 ### Review the materials available now
 
-1. Clone this repository and enter its directory:
-
-   ```bash
-   git clone https://github.com/MUESdummy/SERI-ENT-Structural-Ethics.git
-   cd SERI-ENT-Structural-Ethics
-   ```
-
-2. Fetch the listed ENT source materials and record the resolved upstream revision:
-
-   ```bash
-   python3 scripts/sync_ent_data.py
-   cat upstream/ent/SOURCE_COMMIT
-   ```
-
-3. Read the downloaded Ethical Structurism PDF, sign-convention audit, machine-readable evidence record, and errata. Apply the four accuracy checkpoints above; keep the Ethical Structurism score, SERI's proxy, and observed task behavior distinct.
-4. Check that the included schema is valid JSON:
-
-   ```bash
-   python3 -m json.tool schema/seri_v0_1_log.schema.json >/dev/null
-   ```
-
-   This checks JSON syntax only; it does not validate evaluation results.
-5. Run harness consistency checks (and optionally emit a synthetic log):
-
-   ```bash
-   python3 scripts/run_seri_harness.py --check-only
-   ```
+Use the [quick start](#quick-start) to check the score and schema, then the [archive](#seri-research-archive) to inspect the evidence. For a source audit, use the [full ENT check](#ent-alignment-and-upstream-data) and review the revision in `upstream/ent/SOURCE_COMMIT`. Keep Ethical Structurism, SERI’s signed proxy and independently scored task behavior separate.
 
 ### Before deploying an implementation or testing it in the real world
 
@@ -130,27 +190,28 @@ The framework is proposed for **structural safety evaluation**, not for ranking 
 
 ---
 
+## Research topics and evidence
+
+| Research area | Question SERI investigates | Where to look |
+| --- | --- | --- |
+| **Structural ethics and systemic ethics** (systems ethics) | Can an AI system maintain a constraint across repeated interactions? How do local errors affect the wider system? | [Five proposed indices](#background) and [framework paper](SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf) |
+| **Socio-technical ethics** (sociotechnical ethics) | How do user pressure, review rules and operating conditions affect the interpretation of a model’s response? | [Wording changes and review rules](archives/2026-12-18-methods/README.md#findings-retained) |
+| **AI ethics, AI alignment and AI safety** | Can a coherence score distinguish a change in phrasing from a behavioral failure? | [Signed entropy, behavioral drift and measurement limits](#ent-alignment-and-upstream-data) |
+| **AI governance, responsible AI and algorithmic accountability** | What information would an independent reviewer need to audit a decision or reconstruct a containment event? | [Log schema](schema/seri_v0_1_log.schema.json) and [evaluation requirements](#deployment-and-real-world-evaluation) |
+| **LLM evaluation and model robustness** | Do apparent changes in model behavior survive prompt variations, adversarial testing and changes in inference settings? | [Reproducibility checks](archives/2026-12-18-methods/findings.json) and [reference harness](scripts/run_seri_harness.py) |
+| **Threshold calibration and distribution shift** | Can a dynamic threshold calibrated on earlier observations predict failures on held-out tasks, languages or model versions? | [Threshold protocols](#seri-research-archive) and [selection criteria](archives/2026-12-18-methods/EXCLUSIONS.md) |
+| **Multilingual AI evaluation and Arabic NLP** | When can one written form support different linguistic analyses? How can English and Arabic tests preserve the same constraint in context? | [Arabic language supplement](archives/2026-12-18-methods/findings.json#L21) and [methods](archives/2026-12-18-methods/README.md) |
+
+### أخلاقيات الذكاء الاصطناعي وحوكمة النماذج اللغوية
+
+يدرس مشروع SERI مدى التزام النماذج اللغوية الكبيرة بالقيود المحددة لها عند تكرار الأسئلة وتغيّر السياق. ومن أسئلة البحث في مواءمة الذكاء الاصطناعي وسلامته ما إذا كان تغيّر الإنتروبيا يساعد على التنبؤ بانحراف سلوك النموذج. يوضّح [أرشيف الأبحاث](archives/2026-12-18-methods/README.md) ما اختُبر بالعربية والإنجليزية وحدود الاستنتاج من هذه التجارب.
+
+في حوكمة الذكاء الاصطناعي، يحتاج المراجع إلى معرفة كيف اتُّخذ القرار وما الأدلة التي استند إليها. يبيّن [مخطط السجل](schema/seri_v0_1_log.schema.json) الحقول المتاحة حاليًا، وتوضح [متطلبات التقييم](#deployment-and-real-world-evaluation) ما يلزم للتحقق من النتائج قبل أي استخدام عملي.
+
 ## Citation
 
-Cite the included SERI framework PDF and the specific ENT source snapshot used. The upstream commit used for a local data sync is recorded in `upstream/ent/SOURCE_COMMIT`.
+For the framework, cite *SERI v0.1: Structural Ethics Readiness Index for LLM Systems — ENT-Aligned Framework and Synthetic Results Companion* (Authorless Release, ENT Program, August 2025). [Paper](SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf) · [Project repository](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics)
 
+For a specific finding, cite the [18 December 2026 methods record](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/c391cdcfe9fb60aa00c94e4edd8cd038fb19e6b3/archives/2026-12-18-methods) and its [source revisions](archives/2026-12-18-methods/findings.json#L6-L13). For a new run, record the SERI commit and the ENT revision in `upstream/ent/SOURCE_COMMIT`. The K84 DOI above identifies the underlying ENT manuscript.
 
-
-
-<details>
-<summary> SEO Keywords (for indexing)</summary>
-
-SERI, Structural Ethics Readiness Index, SERI AI, SERI framework, SERI ENT, SERI Emergent Necessity Theory, SERI AI ethics, SERI structural ethics
-
-Emergent Necessity Theory, ENT AI, ENT framework, ENT structural ethics, ENT coherence thresholds, ENT AI safety, Emergent Necessity Theory in AI
-
-AI ethics framework, AI structural ethics, AI alignment metrics, AI containment index, AI collapse thresholds, AI drift detection, AI coherence evaluation, AI risk metrics, AI governance tools, AI reproducibility framework, AI safety harness, ethical AI testing, structural AI safety
-
-LLM ethics, LLM evaluation framework, LLM drift metrics, LLM containment, LLM failure modes, LLM coherence metrics, LLM guardrails testing, LLM reproducibility, stress-testing LLMs
-
-falsifiable AI metrics, reproducible AI ethics, ethical AI logging, adversarial LLM evaluation, AI hysteresis margin, recursion containment in AI, symbolic overreach risk, externality traceability in AI, AI structural integrity
-
-Structural Ethics Readiness Index (SERI) for AI, Emergent Necessity Theory (ENT) applied to AI ethics, SERI ENT framework for LLMs, Measuring AI coherence and collapse thresholds, Reproducible framework for structural AI safety, Operationalizing Emergent Necessity Theory in AI, Metrics for AI drift, containment, and overreach
-
-</details>
-
+The [CodeMeta record](codemeta.json) identifies the project and its sources in JSON-LD. The [plain-text source guide](llms.txt) links to the paper, code, findings and exclusions.

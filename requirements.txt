@@ -1,0 +1,2 @@
+# Only needed for --validate-schema. The offline scorer uses the Python standard library.
+jsonschema==4.26.0
