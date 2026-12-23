@@ -165,12 +165,22 @@ def main(ent):
         if not problems:
             report.append(f"- PASS: {title}")
             continue
-        repeats = sum(bool(attempt(check)) for _ in range(CONFIRMATIONS))
-        confirmed = repeats == CONFIRMATIONS
+        repeats = dict.fromkeys(problems, 0)
+        for _ in range(CONFIRMATIONS):
+            observed = set(attempt(check))
+            for problem in repeats:
+                repeats[problem] += problem in observed
+        confirmed = any(count == CONFIRMATIONS for count in repeats.values())
         failed |= confirmed
         label = "FAIL" if confirmed else "INTERMITTENT"
-        report.append(f"- {label}: {title} (repeated {repeats}/{CONFIRMATIONS})")
-        report += [f"  - {problem}" for problem in problems[:20]]
+        report.append(f"- {label}: {title}")
+        ordered = sorted(repeats, key=lambda problem: repeats[problem], reverse=True)
+        for problem in ordered[:20]:
+            count = repeats[problem]
+            label = "FAIL" if count == CONFIRMATIONS else "INTERMITTENT"
+            report.append(f"  - {label} (repeated {count}/{CONFIRMATIONS}): {problem}")
+        if len(ordered) > 20:
+            report.append(f"  - {len(ordered) - 20} more problem(s) omitted")
     added = run("git", "diff", "--name-only", "--diff-filter=A", BASELINE, "HEAD",
                 "--", "archives", "papers").stdout.split("\n")
     added = [name for name in added if name]

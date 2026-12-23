@@ -1,4 +1,5 @@
 import importlib.util
+import io
 import os
 from pathlib import Path
 import subprocess
@@ -71,3 +72,46 @@ class HistoryTests(unittest.TestCase):
         self.commit("add record")
 
         self.assertEqual(self.history(), [])
+
+
+class ConfirmationTests(unittest.TestCase):
+    def run_watch(self, results):
+        output = io.StringIO()
+        git_result = mock.Mock(stdout="")
+        with mock.patch.object(watch, "history", side_effect=results), \
+             mock.patch.object(watch, "manifests", return_value=[]), \
+             mock.patch.object(watch, "volumes", return_value=[]), \
+             mock.patch.object(watch, "baseline_digests", return_value=[]), \
+             mock.patch.object(watch, "data_files", return_value=[]), \
+             mock.patch.object(watch, "links", return_value=[]), \
+             mock.patch.object(watch, "verifiers", return_value=[]), \
+             mock.patch.object(watch, "run", return_value=git_result), \
+             mock.patch.dict(os.environ, {}, clear=True), \
+             mock.patch("sys.stdout", output):
+            result = watch.main(".")
+        return result, output.getvalue()
+
+    def test_different_failures_do_not_confirm_initial_problem(self):
+        result, output = self.run_watch(
+            [["first"]] + [[f"other {i}"] for i in range(watch.CONFIRMATIONS)]
+        )
+        self.assertEqual(result, 0)
+        self.assertIn("INTERMITTENT (repeated 0/10): first", output)
+        self.assertNotIn("- FAIL:", output)
+
+    def test_each_problem_is_counted_once_per_confirmation(self):
+        result, output = self.run_watch(
+            [["persistent", "intermittent"]] +
+            [["persistent", "persistent", "intermittent"]] * 9 +
+            [["persistent", "other"]]
+        )
+        self.assertEqual(result, 1)
+        self.assertIn("FAIL (repeated 10/10): persistent", output)
+        self.assertIn("INTERMITTENT (repeated 9/10): intermittent", output)
+
+    def test_confirmed_problem_is_shown_before_truncated_findings(self):
+        initial = [f"problem {i}" for i in range(21)]
+        result, output = self.run_watch([initial] + [[initial[-1]]] * watch.CONFIRMATIONS)
+        self.assertEqual(result, 1)
+        self.assertIn("FAIL (repeated 10/10): problem 20", output)
+        self.assertIn("1 more problem(s) omitted", output)
