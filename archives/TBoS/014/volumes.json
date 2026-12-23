@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "bytes": 3794294,
+  "sha256": "3e3704d61a9ec63417ade38a3cfd253d9969eecb0440971d2be036f3dd5eacc8",
+  "parts": [
+    {
+      "path": "014/offline.bin",
+      "bytes": 1898373,
+      "sha256": "efea7521c5b66075c37a6dae7ec41cc6865c7cea3106d1dd9486b5ca4ea73690"
+    },
+    {
+      "path": "014/record.bin",
+      "bytes": 1089054,
+      "sha256": "e8939926c99022aad992c2eeb6d049198138d691f432917175941250fda8da87"
+    },
+    {
+      "path": "014/index.bin",
+      "bytes": 805776,
+      "sha256": "4ec00ba32713d4c1f801d817f6254f98d524890949a8a23208b5eb8dcc026716"
+    },
+    {
+      "path": "014/catalog.bin",
+      "bytes": 1091,
+      "sha256": "47d045db78e68472032b54df1f703d8af5023d1d5722131897e903ff3a58f803"
+    }
+  ]
+}
