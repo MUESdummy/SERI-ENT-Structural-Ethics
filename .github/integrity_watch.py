@@ -44,7 +44,8 @@ def sha256(path):
 def history():
     if run("git", "merge-base", "--is-ancestor", BASELINE, "HEAD").returncode:
         return ["baseline commit is missing from history (rewrite or force-push)"]
-    log = run("git", "log", "--format=commit %h %s", "--name-status", "--diff-filter=MDRT",
+    log = run("git", "log", "--full-history", "--diff-merges=first-parent",
+              "--format=commit %h %s", "--name-status", "--diff-filter=MDRT",
               f"{BASELINE}..HEAD", "--", "archives", "papers")
     if log.returncode:
         return [log.stderr.strip()]
