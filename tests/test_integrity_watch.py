@@ -115,3 +115,49 @@ class ConfirmationTests(unittest.TestCase):
         self.assertEqual(result, 1)
         self.assertIn("FAIL (repeated 10/10): problem 20", output)
         self.assertIn("1 more problem(s) omitted", output)
+
+
+class VerifierTimingTests(unittest.TestCase):
+    def test_persistent_unittest_failure_is_confirmed_despite_timing(self):
+        output = io.StringIO()
+        timings = iter(range(watch.CONFIRMATIONS + 1))
+
+        def run(*args, **kwargs):
+            if args[1:4] == ("-B", "-m", "unittest"):
+                return mock.Mock(returncode=1, stderr=(
+                    "FAIL: example\n" + "detail\n" * 50 +
+                    f"Ran 1 test in {next(timings)}.123s\n\nFAILED (failures=1)\n"
+                ))
+            return mock.Mock(returncode=0, stdout="{}")
+
+        with mock.patch.object(watch, "history", return_value=[]), \
+             mock.patch.object(watch, "manifests", return_value=[]), \
+             mock.patch.object(watch, "volumes", return_value=[]), \
+             mock.patch.object(watch, "baseline_digests", return_value=[]), \
+             mock.patch.object(watch, "data_files", return_value=[]), \
+             mock.patch.object(watch, "links", return_value=[]), \
+             mock.patch.object(watch, "run", side_effect=run), \
+             mock.patch.object(Path, "read_text", return_value="{}"), \
+             mock.patch.dict(os.environ, {}, clear=True), \
+             mock.patch("sys.stdout", output):
+            result = watch.main(".")
+        self.assertEqual(result, 1)
+        self.assertIn("FAIL (repeated 10/10)", output.getvalue())
+
+    def test_different_test_failures_remain_distinct(self):
+        outputs = iter([
+            "FAIL: first\nRan 2 tests in 0.123s\n\nFAILED (failures=1)\n",
+            "FAIL: second\nRan 2 tests in 1.456s\n\nFAILED (failures=1)\n",
+        ])
+
+        def run(*args, **kwargs):
+            if args[1:4] == ("-B", "-m", "unittest"):
+                return mock.Mock(returncode=1, stderr=next(outputs))
+            return mock.Mock(returncode=0, stdout="{}")
+
+        with mock.patch.object(watch, "run", side_effect=run), \
+             mock.patch.object(Path, "read_text", return_value="{}"):
+            first = watch.verifiers(".")
+            second = watch.verifiers(".")
+        self.assertNotEqual(first, second)
+        self.assertIn("Ran 2 tests in <time>s", first[0])

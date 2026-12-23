@@ -126,7 +126,11 @@ def verifiers(ent):
     for cwd, args in commands:
         result = run(sys.executable, "-B", *args, cwd=cwd)
         if result.returncode:
-            problems.append(f"{cwd} {' '.join(args)}: {result.stderr.strip()[-300:]}")
+            stderr = result.stderr
+            if args[:2] == ["-m", "unittest"]:
+                stderr = re.sub(r"(?m)^(Ran \d+ tests? in )\d+(?:\.\d+)?s$",
+                                r"\g<1><time>s", stderr)
+            problems.append(f"{cwd} {' '.join(args)}: {stderr.strip()[-300:]}")
     result = run(sys.executable, "-I", "-B", "papers/ent-bench-v04/verify_seri.py", ent, ".")
     published = pathlib.Path("papers/ent-bench-v04/seri_check.json")
     if result.returncode:
