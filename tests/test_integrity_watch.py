@@ -161,3 +161,41 @@ class VerifierTimingTests(unittest.TestCase):
             second = watch.verifiers(".")
         self.assertNotEqual(first, second)
         self.assertIn("Ran 2 tests in <time>s", first[0])
+
+    def test_long_different_failures_are_not_confirmed(self):
+        output = io.StringIO()
+        failures = iter(range(watch.CONFIRMATIONS + 1))
+
+        def run(*args, **kwargs):
+            if args[1:4] == ("-B", "-m", "unittest"):
+                return mock.Mock(returncode=1, stderr=(
+                    f"FAIL: test_{next(failures)}\n" + "same assertion\n" * 50 +
+                    "Ran 1 test in 0.123s\n\nFAILED (failures=1)\n"
+                ))
+            return mock.Mock(returncode=0, stdout="{}")
+
+        with mock.patch.object(watch, "history", return_value=[]), \
+             mock.patch.object(watch, "manifests", return_value=[]), \
+             mock.patch.object(watch, "volumes", return_value=[]), \
+             mock.patch.object(watch, "baseline_digests", return_value=[]), \
+             mock.patch.object(watch, "data_files", return_value=[]), \
+             mock.patch.object(watch, "links", return_value=[]), \
+             mock.patch.object(watch, "run", side_effect=run), \
+             mock.patch.object(Path, "read_text", return_value="{}"), \
+             mock.patch.dict(os.environ, {}, clear=True), \
+             mock.patch("sys.stdout", output):
+            result = watch.main(".")
+        self.assertEqual(result, 0)
+        self.assertIn("INTERMITTENT (repeated 0/10)", output.getvalue())
+        self.assertIn("FAIL: test_0", output.getvalue())
+
+    def test_other_verifier_diagnostics_are_not_truncated(self):
+        def run(*args, **kwargs):
+            if "verify.py" in args or "papers/ent-bench-v04/verify_seri.py" in args:
+                return mock.Mock(returncode=1, stderr="unique header\n" + "detail\n" * 50)
+            return mock.Mock(returncode=0, stdout="{}")
+
+        with mock.patch.object(watch, "run", side_effect=run):
+            problems = watch.verifiers(".")
+        self.assertEqual(len(problems), 3)
+        self.assertTrue(all("unique header" in problem for problem in problems))

@@ -130,11 +130,11 @@ def verifiers(ent):
             if args[:2] == ["-m", "unittest"]:
                 stderr = re.sub(r"(?m)^(Ran \d+ tests? in )\d+(?:\.\d+)?s$",
                                 r"\g<1><time>s", stderr)
-            problems.append(f"{cwd} {' '.join(args)}: {stderr.strip()[-300:]}")
+            problems.append(f"{cwd} {' '.join(args)}: {stderr.strip()}")
     result = run(sys.executable, "-I", "-B", "papers/ent-bench-v04/verify_seri.py", ent, ".")
     published = pathlib.Path("papers/ent-bench-v04/seri_check.json")
     if result.returncode:
-        problems.append(f"verify_seri.py: {result.stderr.strip()[-300:]}")
+        problems.append(f"verify_seri.py: {result.stderr.strip()}")
     elif json.loads(result.stdout) != json.loads(published.read_text()):
         problems.append("verify_seri.py output differs from seri_check.json")
     return problems
