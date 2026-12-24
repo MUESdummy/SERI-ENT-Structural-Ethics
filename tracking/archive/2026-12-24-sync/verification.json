@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-24",
+  "scope": "Selected public records and integrity checks. Research remains in progress.",
+  "source_commits": {
+    "seri": "6d85550789aa080fadb7917f9e477107c37c6c20",
+    "ent": "f2ad9a32491c09539bbba8de2f58c9feed353b85",
+    "wiki": "bca0d15b7ce52ff661ef912c2e4971469d673761"
+  },
+  "hosted": {
+    "run": 51615249819,
+    "result": "success",
+    "protected_files": 536,
+    "manifests": 29,
+    "groups": 30,
+    "parts": 503,
+    "standalone": 4,
+    "synthetic_rows": 1000000
+  },
+  "scheduled_refresh": {
+    "scheduled_utc": "2026-12-24T15:30:00Z",
+    "started_utc": "2026-12-24T15:25:19Z",
+    "post_utc": "2026-12-24T15:26:22Z",
+    "post_http": 200,
+    "get_utc": "2026-12-24T15:26:26Z",
+    "get_http": 200,
+    "completed_utc": "2026-12-24T15:26:54Z",
+    "revision": 4,
+    "versions_after": 4,
+    "change_detected": false,
+    "changed_report_write_exercised": false
+  },
+  "live": {
+    "feed_sha256": "56598ef39bc1bad1a7fa5dde732c3edc1df0d233f45afedb83ed99a8785b543b",
+    "research_inputs": 13,
+    "sections_per_language": 8,
+    "page_totals": 2,
+    "fingerprints": 31,
+    "records_per_language": 15,
+    "paired_panels": 4,
+    "browser_cases": 12
+  },
+  "path_check": {
+    "before_relative": "REVIEW_REQUIRED",
+    "before_absolute": "PASS",
+    "after_relative": "PASS",
+    "after_absolute": "PASS",
+    "missing": "REVIEW_REQUIRED",
+    "missing_exit_code": 1,
+    "checker_sha256": "a9383478e4421ea0475e275783c5361df40d935d5d9b4cdf94e81a7ea14dab8e",
+    "historical_feed_revision": 2
+  },
+  "collector_tree_matched_in_both": true,
+  "unresolved": [
+    "legacy_pages_http_location",
+    "fallback_method_difference",
+    "production_recovery_untested"
+  ]
+}

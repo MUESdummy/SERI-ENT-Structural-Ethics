@@ -105,7 +105,7 @@ def main():
     if project=='Necessity':
         run('550 portable files and reconstructed Git root',PY+['tracking/release/verify.py'])
     if a.ent:
-        run('31 archived public tracker fingerprints',['node','tracking/release/check-feed.mjs','.',a.ent])
+        run('31 archived public tracker fingerprints',['node','tracking/release/check-feed.mjs','.',a.ent.resolve()])
     if a.site:
         run('Sites commit and tree',check_site)
     run('source stayed fixed',clean)

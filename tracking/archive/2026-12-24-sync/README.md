@@ -35,3 +35,7 @@ python3 -B tracking/release/check_sync_20261224.py "$ENT" "$WIKI" "$capture"
 ## خلاصة المراجعة
 
 تطابقت السجلات الخمسة عشر في النسختين، وتطابقت بصمات المصادر الإحدى والثلاثون في الإصدار الرابع. يُفحَص الأرشيف المحميّ بمعزل عن المتابع العام، من دون فكّ محتواه. بقي الاختلاف بين طريقتَي التعامل مع غياب نافذة مستوفية للشروط موثّقًا ومفتوحًا. لم تتغيّر المعادلات أو العتبات أو النتائج.
+
+## Hosted review and cross-repository path correction
+
+The [verified checkpoints](VERIFIED.md) and [machine-readable results](verification.json) cover the first scheduled refresh, the live readback, the published integrity run and the path correction. Subsequent runs need fresh observations.
