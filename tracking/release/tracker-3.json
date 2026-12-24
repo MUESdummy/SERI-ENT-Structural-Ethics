@@ -1,0 +1,54 @@
+{
+  "site_version": 3,
+  "site_commit": "8b699f1b54d29f7951ae723d2b1b10994c353d73",
+  "site_tree": "a7a3f4e34776b6c90f87d469e4f92399ed35c73b",
+  "seri": "b097f3807091826a0d077731206b5ad7706979d7",
+  "ent": "660d07877a671868924acb4d492417efdbe81044",
+  "feed_sha256": "6bc4fce4477d4bc3a34261acc7bf905ac8d95952d7d71ff8f2dc42b878f23617",
+  "html_sha256": {
+    "en": "b247434a2b5b5b72d758481aabfdad7af7c48cc1f550ae1096704e2fdf07a595",
+    "ar": "5a82fc6c241efb26c66c44065cb13e8c3a2732903c606957ba59c19cf5ea5690"
+  },
+  "sections": [
+    "overview",
+    "evidence",
+    "arabic",
+    "topics",
+    "measures",
+    "method",
+    "validation",
+    "sources"
+  ],
+  "routes": {
+    "index.html#what": "/#what",
+    "index.html#ethics": "/#ethics",
+    "seri-tracker.html": "/seri-tracker",
+    "evidence.html#ethical-structurism-and-seri": "/evidence#ethical-structurism-and-seri",
+    "paper-status.html#EXT-E01": "/paper-status#EXT-E01",
+    "index.html#manuscript": "/#manuscript",
+    "corrections.html": "/corrections",
+    "ar.html#what": "/ar#what",
+    "ar.html#ethics": "/ar#ethics",
+    "seri-tracker-ar.html": "/seri-tracker-ar",
+    "evidence-ar.html#ethical-structurism-and-seri": "/evidence-ar#ethical-structurism-and-seri",
+    "papers/ent-bench-v04/index-ar.html#page7": "/papers/ent-bench-v04/index-ar#page7",
+    "paper-status-ar.html#EXT-E01": "/paper-status-ar#EXT-E01",
+    "ar.html#manuscript": "/ar#manuscript",
+    "corrections-ar.html": "/corrections-ar"
+  },
+  "sources": {
+    "arGuide": "archive/languages/arabic/README.md",
+    "tests": "CONTRIBUTING.md",
+    "research": "README.md",
+    "paired": "archives/2026-12-19-paired/README.md",
+    "joint": "archives/2026-12-19-sampling/joint.json",
+    "forecast": "archives/2026-12-19-sampling/forecast.csv",
+    "errors": "archives/2026-12-19-paired/counts.csv",
+    "s1": "archives/2026-12-19-s1/losses.csv",
+    "sensitivity": "archives/2026-12-18-methods/findings.json",
+    "excluded": "archives/2026-12-18-methods/EXCLUSIONS.md",
+    "synthetic": "papers/ent-bench-v04/paper.md",
+    "schema": "schema/seri_v0_1_log.schema.json",
+    "code": "seri_harness.py"
+  }
+}
