@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "bytes": 4005107,
+  "sha256": "ff76b3e2aff7de8b3d446a7b56b0fa221851228bf22d5f1d194efb91c75d08fd",
+  "parts": [
+    {
+      "path": "extra/007/000001.bin",
+      "bytes": 4004594,
+      "sha256": "19ca038ec30660d89774515054cebc054cd969df9c0cb0e2a7de89888663ee1c"
+    },
+    {
+      "path": "extra/007/catalog.bin",
+      "bytes": 513,
+      "sha256": "948855450c42f1b74b7040a25b560a12cda5a92cdfe66fe188837d6c245c16aa"
+    }
+  ]
+}
