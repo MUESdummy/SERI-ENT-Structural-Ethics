@@ -2,6 +2,10 @@
 
 The [English tracker](https://emergent-necessity.org/seri-tracker) and [المتابع بالعربية](https://emergent-necessity.org/seri-tracker-ar) use public files in the ENT repository. The access-controlled Sites workspace uses a separate Git history. Its source ID identifies the collector. It cannot be checked out from the public research repository. No private journal, prompts, credentials, access settings or sealed records were copied here.
 
+## First-error publication review · Work in progress
+
+[24 December checkpoint and Arabic summary](PUBLICATION-2026-12-24.md) · [Replay the report and check a fresh capture](check_publication_20261224.py). At the observation, the source contained 15 public records and the domain still showed 13. Preserve this difference when interpreting revision 3.
+
 ## Edition 3 on 24 December 2026
 
 [The release record](tracker-3.json) identifies the collector commit and tree, the SERI research revision, the ENT publication revision and the exact [public feed](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/660d07877a671868924acb4d492417efdbe81044/seri-tracker-feed.json) at feed revision 2. The Site version and feed counter measure different things.
