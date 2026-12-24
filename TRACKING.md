@@ -17,6 +17,10 @@ The Lean proofs compare signed cross products with positive cost. They show a fi
 
 يحفظ السجل النص الأصلي مع سياقه، وتُفصل عنه أيّ صيغة مخصّصة للبحث. تُربط العبارة العربية بما يقابل معناها، ولو تعدّدت الكلمات أو الجمل. في المثال المنشور تنقض «بلى» نفي الطلب، ولا يلزم من ذلك حصول الاستبدال. تظلّ مراجعة المعنى عملًا مستقلًا عن التحقّق من سلامة الملف.
 
+## Reproduce the 24 December 2026 review
+
+The [public ZIP](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/raw/70e00e219c99b61d743e6753412998317661681e/tracking/archive/2026-12-24/Research_Transfer_Receipts_2026-12-24_Public.zip) contains verification receipts, synthetic load results and a reconstruction script for ENT, SERI and Necessity. Use the [checksum and instructions](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/70e00e219c99b61d743e6753412998317661681e/tracking/archive/2026-12-24/README.md) before opening the archive. The three source histories remain separate.
+
 ## Find the automated reports
 
 Open [Research integrity](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/actions/workflows/research-integrity.yml) and select the matching commit and attempt. The workflow runs on pushes and pull requests to main, or on manual dispatch. The integrity artifact contains the release receipt and, when completed, the [million-row synthetic comparison](tracking/sqlstate/SQLITE.md). Two individual FAIL verdicts are intentional changes to test detection. Each actual verdict must agree with its expected value.
