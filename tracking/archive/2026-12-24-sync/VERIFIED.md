@@ -38,3 +38,11 @@ PY
 ## خلاصة التحقق
 
 اكتمل التحديث المجدول وتطابقت القراءة اللاحقة مع الإصدار الرابع، فلم يُنشأ سجل مكرّر. جرى تصحيح مسار مستودع النظرية عند تشغيل أداة التحقق من مجلّد آخر. نجح المساران المطلق والنسبي ورفض الفحص المسار المفقود. ما زال الخلاف المنهجي موثّقًا، ولم تتغير المعادلات أو العتبات أو النتائج.
+
+## Recurring workflow runtime · 24 December 2026
+
+GitHub reported that it had forced Node 20 actions onto Node 24. The recurring checks now use [checkout 6.1.0](https://github.com/actions/checkout/releases/tag/v6.1.0) and [setup-python 6.3.0](https://github.com/actions/setup-python/releases/tag/v6.3.0) where applicable. The review matched the full commit IDs to release tags and checked each action's declared Node 24 runtime. The upload action already targeted Node 24.
+
+The parsed workflows were identical after removing only these two action version identifiers. Triggers, permissions, job names, conditions, dependency selections, test commands, timeouts and artifact requirements were unchanged. The earlier jobs and warnings remain in GitHub Actions. Check the new hosted run before attributing a pass to these versions.
+
+[Hosted verification](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/actions/workflows/research-integrity.yml)
