@@ -1,0 +1,53 @@
+# SERI · How to trace and restore a release
+
+The [tracker source guide](tracking/release/README.md) connects the restricted collector, this public research archive and the bilingual ENT site. The public [English](https://emergent-necessity.org/seri-tracker) and [Arabic](https://emergent-necessity.org/seri-tracker-ar) views use the ENT feed. The private journal and blinded material stay with the custodian. No sealed payloads enter the public tracker or run examples.
+
+| Question | Where to look |
+| --- | --- |
+| What was measured? | [Harness](seri_harness.py) and [schema](schema/seri_v0_1_log.schema.json). A positive paired score can accompany a wrong answer. |
+| What did the measurements fail to show? | [Same-turn follow-ups](archives/2026-12-19-paired/README.md) share observations across controls. [Next-error results](archives/2026-12-19-s1/README.md) separately report the unfavorable full-vocabulary comparison. |
+| What does the Arabic answer establish? | [Language examples](archive/languages/arabic/README.md). Keep the complete preceding clause, speaker and original text. A requested replacement does not imply a completed replacement. |
+| Where is the revision history? | [Edition map](tracking/release/tracker-3.json). Compare a pinned SERI checkout and pinned ENT publication with Node 22+. A change to a tracked README also changes its fingerprint. |
+
+Run `node tracking/release/check-feed.mjs . ../Emergent-Necessity-Theory-ENT` to reproduce the 31 historical fingerprints. A current collector reads individual files from a moving branch. Check the source revision before and after capture. Repeat a mixed-revision capture separately. Preserve original bytes before any decoding or normalization. Treat a display change as a review signal only.
+
+The Lean proofs compare signed cross products with positive cost. They show a fixed-cost direction and a counterexample with changing cost. No cutoff was fitted. Independent labels and held-out prompts remain necessary.
+
+## حدود المتابعة
+
+يحفظ السجل النص الأصلي مع سياقه، وتُفصل عنه أيّ صيغة مخصّصة للبحث. تُربط العبارة العربية بما يقابل معناها، ولو تعدّدت الكلمات أو الجمل. في المثال المنشور تنقض «بلى» نفي الطلب، ولا يلزم من ذلك حصول الاستبدال. تظلّ مراجعة المعنى عملًا مستقلًا عن التحقّق من سلامة الملف.
+
+## Run the checks
+
+Use Linux, a full Git checkout, Python 3.12 and Lean 4.12.0. Run from the repository root. The commands write only to new paths outside the checkout. These checks never deploy or read live tables.
+
+```sh
+work=$(mktemp -d)
+python3 -B tracking/check.py --receipt "$work/verification.json"
+digest=$(python3 -B tracking/runs/snapshot.py "$work/snapshot")
+python3 -B tracking/runs/ledger.py verify "$work/snapshot" "$digest"
+```
+
+Keep the printed digest separately with the trusted release ID. The first command records all attempted checks and returns a nonzero exit on disagreement. Inspect a failed receipt before making another attempt. The second command repeats the checks, seals the selected original files and results and prints a separate snapshot digest. The third checks that snapshot against the digest. With no Lean installation, `--core-only` on the first command records a partial result. Never use a partial result for acceptance.
+
+Use `--site /path/to/authorized/checkout` on the first command to verify the exact recorded Sites commit and tree privately. The report identifies this check separately. For SERI only, `--ent /path/to/ENT` adds the historical cross-repository comparison. Without those options the corresponding checks remain outside scope.
+
+| Function | Input, output and limit |
+| --- | --- |
+| [Edition](tracking/edition.json) and [checks](tracking/check.py) | Identify the parent, source tree, selected files and deployed source. Record the checkout revision, time and result of each check. Extra files or changes outside the monitored set need separate review. |
+| [Meaning](tracking/meaning/meaning.py) | Read the pinned Git revision and current bytes separately. Replay six project-specific groups of mathematical and interpretive tests. Read the [definitions](tracking/meaning/meaning.json) before interpreting any result. |
+| [Lean](tracking/formal/Boundary.lean) | Prove the specific lemmas stated in the file. The proofs cover their assumptions only. |
+| [Git recovery](tracking/recover/RECOVERY.md) | Capture complete local histories as mirrors and bundles, then restore to a new path. Verify every branch and tag. A shallow or partial copy cannot qualify. |
+| [Run records](tracking/runs/README.md) | Record inputs, output, software, equations, status, six checks, contrary outcomes and pending reviews. DVC restores snapshots. MLflow indexes selected metadata. These adapters are optional and local. |
+| [Database recovery](tracking/sqlstate/SQLITE.md) | Compare two complete, protected, offline SQLite snapshots from the same checkpoint. The command checks values and duplicates without printing records. It cannot obtain a consistent production export. |
+| [PostgreSQL](tracking/postgres/POSTGRES.md) | Optional, separate receipt log for passed checks. Failed receipts stay in the evidence archive. Ordinary writer privileges cannot revise past entries. No live migration. |
+| [S3 and Batch](tracking/cloud/README.md) | Optional plan for restricted receipt metadata, retention readback and a pinned worker. A receipt alone cannot restore a file. No default cloud operations. |
+
+## Before accepting a transfer
+
+1. Record upstream branch and tag IDs, the approved source commit, deployment version, database checkpoint and file inventory. Include the wiki, releases, platform settings, issue history, large files and protected keys in separate inventories if used. Keep secrets out of Git.
+2. Restore into a new environment. Recheck hashes, counts, language context, numerical precision, dates, units, thresholds, exclusions and unfavorable results. No automatic translation, retokenization or change of definitions is allowed in this step.
+3. Retain the original and any failed checks. For an intended change, add a dated successor with links to both editions, an explanation and fresh tests. A matching digest establishes byte identity only. Record independent human or experimental reviews separately.
+4. Keep a separate protected copy and repeat the restore before moving traffic. Production failover, synchronously durable commits and point-in-time recovery require a separately configured and tested database service. A passing release report does not establish those properties.
+
+Related guides cover [ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/TRACKING.md), [SERI](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/TRACKING.md) and [Necessity](https://github.com/MUESdummy/Necessity-App-v1.0-Tigris-Sun/blob/main/TRACKING.md).

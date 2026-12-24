@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "project": "SERI",
+  "edition": "2026-12-24",
+  "baseline": "7a6389b7e9c1bd110f7064b487f33457fafd16a9",
+  "tree": "4d08f18c2d920ffbcd03195f00ea29ae96c2ce8e",
+  "sites_role": "collector",
+  "site_version": 3,
+  "site_commit": "8b699f1b54d29f7951ae723d2b1b10994c353d73",
+  "site_tree": "a7a3f4e34776b6c90f87d469e4f92399ed35c73b",
+  "operational_tables_at_review": 5,
+  "scope": "Counts and names matched during the review. No row data captured or compared. ENT refers only to the SERI collector.",
+  "files": {
+    "CONTRIBUTING.md": "75fb7f9761efb397e0128b6dd388a8b3c44447ef03fe0c0a889c8862d6af3f61",
+    "README.md": "ecdefe8e0cb2879a1977a097b02e904a2159263f8128f60aeeb8e6a7873a81cb",
+    "archive/languages/arabic/README.md": "fa8cb5580dc45405146326a80c7e5dee63e7662041ea9b5758b00a0c95453a46",
+    "archives/2026-12-18-methods/EXCLUSIONS.md": "b166a739d37a5c35c591b081b63fc0af5f5bbdebf058c98da29a136a74998fca",
+    "archives/2026-12-18-methods/findings.json": "8f68ec4327543ae1d849de01e698924a4efddb52ff258e3e0715ed23d7fae178",
+    "archives/2026-12-19-paired/README.md": "db8fac50846e5c33163b439fdc1e3229028660b79f747d5deec4703311f5c4e9",
+    "archives/2026-12-19-paired/counts.csv": "23b4fb254a80f49382252d7f9bf053b57ced2cf59caa6562ca312655091212d0",
+    "archives/2026-12-19-s1/losses.csv": "79ff0691f29d7d715b6937a17e69376b915074b94b26a6a6d58612f7d0dde3b8",
+    "archives/2026-12-19-sampling/forecast.csv": "259734daa3e8e5d2310e1a67285667ebfeca3070692119ba044094acf2d1e323",
+    "archives/2026-12-19-sampling/joint.json": "422090fe683c30ef2311b08a4b1190544ec7d4f9d3340f83ce21256a649e287b",
+    "papers/ent-bench-v04/paper.md": "6e164915ddf724858f1e356ad984025cf85b4af25ca4dd42da3db1335616ded9",
+    "schema/seri_v0_1_log.schema.json": "3de9bd015647532eee11ae1e9e4f871e5a46a3e14c6247d413e3235169a17d46",
+    "seri_harness.py": "5d3aa3c42b3af603151579c6e780ee00f2cb820537e078066cbc22780fee1c60",
+    "tracking/formal/Boundary.lean": "34f25c1e9a33f2685e3dadb99b7b7780dae693647742b0154603306f173229b8",
+    "tracking/meaning/meaning.json": "035f9f0278399de9db432365913ea3f381f1e06b1a955e3956710fd92625ec34",
+    "tracking/release/tracker-3.json": "7994812c0b5c963a2a87b82707f5bd3d10b6a37d70fb30edc35e6d3b4fec8aa9"
+  }
+}

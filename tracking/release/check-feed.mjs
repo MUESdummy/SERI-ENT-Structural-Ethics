@@ -6,8 +6,11 @@ import assert from 'node:assert/strict'
 import { join } from 'node:path'
 const [seri,ent,live] = process.argv.slice(2)
 if (!seri || !ent) throw Error('Expected SERI checkout, ENT checkout and optionally a captured public directory')
-const lock = JSON.parse(readFileSync(new URL('./tracker-3.json',import.meta.url)))
-const bytes = (repo,sha,path) => execFileSync('git',['-C',repo,'show',sha+':'+path],{maxBuffer:4000000})
+const raw = readFileSync(new URL('./tracker-3.json',import.meta.url))
+assert.equal(createHash('sha256').update(raw).digest('hex'),'7994812c0b5c963a2a87b82707f5bd3d10b6a37d70fb30edc35e6d3b4fec8aa9')
+const lock = JSON.parse(raw)
+const bytes = (repo,sha,path) => execFileSync('git',['--no-replace-objects','-C',repo,'cat-file','blob',sha+':'+path],
+  {maxBuffer:4000000,env:{PATH:process.env.PATH,GIT_NO_LAZY_FETCH:'1',GIT_CONFIG_NOSYSTEM:'1',GIT_CONFIG_GLOBAL:'/dev/null'}})
 const sha = v => createHash('sha256').update(v).digest('hex')
 const feed = bytes(ent,lock.ent,'seri-tracker-feed.json')
 assert.equal(sha(feed),lock.feed_sha256)
