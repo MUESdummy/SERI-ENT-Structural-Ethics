@@ -1,5 +1,20 @@
 # SERI publication review · 24 December 2026
 
+## Publication verified · 24 December 2026 · 14:39 UTC
+
+**The publication gap closed. The research remains work in progress.** The [English tracker](https://emergent-necessity.org/seri-tracker#record-onset) and [Arabic tracker](https://emergent-necessity.org/seri-tracker-ar#record-onset) now show the same 15 records. The two additional entries cover first errors and Arabic context controls. All 13 earlier entries remain intact.
+
+The collector observed the updated pages at 14:38:00 UTC. [Revision 4](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/commit/b54c232f342cd2091221e52fc56b9f0a8de7111f) reached production at 14:39:52 UTC. Only the two evidence sections, two Arabic context sections and two page totals changed in this report. The 13 monitored research files stayed fixed. A fresh public capture passed the [publication check](check_publication_20261224.py) for both registers and all 31 fingerprints. Both [research integrity](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/actions/runs/51606443725) and [correction integrity](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/actions/runs/51606443542) passed. The [separate package check](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/actions/runs/51606443525) still reported the previously recorded errors.
+
+| Public file at revision 4 | SHA-256 |
+| --- | --- |
+| [Research records](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/b54c232f342cd2091221e52fc56b9f0a8de7111f/seri-tracker-records.json) | `7b48221d66559899d9dfdb9ea8a094119a741c40390cb167e65ab48fc3f61823` |
+| [Source report](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/b54c232f342cd2091221e52fc56b9f0a8de7111f/seri-tracker-feed.json) | `56598ef39bc1bad1a7fa5dde732c3edc1df0d233f45afedb83ed99a8785b543b` |
+
+**اكتمل التحقّق من النشر وبقي البحث قيد المراجعة.** في 24 ديسمبر 2026، نُشر تقرير الرصد الرابع عند الساعة 14:39:52 بالتوقيت العالمي. تعرض الصفحتان الآن 15 قيدًا لكلّ لغة، وتطابقت البصمات الإحدى والثلاثون مع المصادر. يتناول القيدان الجديدان الخطأ الأوّل وضوابط السياق العربي. لم تتغيّر المعادلة أو العتبات أو نتائج البحث. يوثّق السجلّ أدناه وضع الموقع قبل اكتمال النشر.
+
+## Earlier observation · 14:17 UTC
+
 **Work in progress · Historical checkpoint at 14:17 UTC.** The two repositories and bilingual wiki contained the reviewed addition. At this observation the public domain still served the previous edition. A successful source check cannot establish which edition readers receive.
 
 [First-error review](../../archives/2026-12-24-first-errors/README.md) · [Results](../../archives/2026-12-24-first-errors/findings.json) · [Protocol](../../archives/2026-12-24-first-errors/PROTOCOL.md) · [Bilingual wiki](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24)
