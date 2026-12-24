@@ -19,7 +19,23 @@ The Lean proofs compare signed cross products with positive cost. They show a fi
 
 ## 24 December 2026 · First-error review successor
 
-The [previous edition](tracking/release/edition-2026-12-24-before-first-errors.json) preserves the original checksums. The [successor edition](tracking/edition.json) retains the baseline and all prior monitored paths. It records reviewed updates to the opening description and contributor guidance, the [new dated research record](archives/2026-12-24-first-errors/), the source guide and the outcome tool. The integrity run now includes the new regression tests and public recount. The historical tracker map and prior evidence files remain unchanged. A new README digest can appear in later captures. The historical 13-file collector has not been expanded.
+The [previous edition](tracking/release/edition-2026-12-24-before-first-errors.json) preserves the original checksums. The [first-error edition](tracking/release/edition-2026-12-24-first-errors-wip.json) retains the baseline and all prior monitored paths. It records reviewed updates to the opening description and contributor guidance, the [new dated research record](archives/2026-12-24-first-errors/), the source guide and the outcome tool. The integrity run now includes the new regression tests and public recount. The historical tracker map and prior evidence files remain unchanged. A new README digest can appear in later captures. The historical 13-file collector has not been expanded.
+
+## 24 December 2026 · Arabic guide successor · Work in progress
+
+The [Arabic edit](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commit/4c2068d286b14ea5aa0d3800608e3e70eb43aaad) added 24 lines. The [earlier check failed](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/actions/runs/51598808224) because both the release and meaning records still described the preceding bytes. The first-error checks passed during that run. The [current edition](tracking/edition.json) follows the [first-error edition](tracking/release/edition-2026-12-24-first-errors-wip.json). The [current catalog](tracking/meaning/meaning.json) retains the equations, observed counts, adverse results and existing Arabic examples from the [earlier catalog](tracking/meaning/meaning-2026-12-24-before-arabic.json). The original [Arabic source](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/b097f3807091826a0d077731206b5ad7706979d7/archive/languages/arabic/README.md) is recoverable byte for byte by removing the two new sections from the [reviewed guide](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4c2068d286b14ea5aa0d3800608e3e70eb43aaad/archive/languages/arabic/README.md).
+
+**حدود الدلالة في المثالين.** غرض إعادة إرسال الملف أن يقرأه المدير، ولا تثبت الغاية وقوع القراءة. وفي مثال الاشتراك يظلّ قرار عدم التمديد قائمًا، أمّا «ولو دفع» فتفترض السداد دون أن تثبته أو تنفيه. وإذا ورد خبر السداد في سياق سابق فننسبه إلى مصدره. هذه أمثلة مصطنعة لفحص اتّساق التفسير، ولا تقيس أداء نموذج أو تقتضي تغيير العتبات.
+
+The [tests](tracking/meaning/test_meaning.py) check the insertion boundary, exact excerpts, diacritics, purpose versus reported outcome, and the distinction between an assumed payment and a report of payment. A valid excerpt and label do not authenticate the event or establish independent linguistic agreement. These examples stay outside held-out evaluation. The references, score direction and original failed forecast decision remain in force.
+
+```sh
+python3 -B tracking/meaning/meaning.py --git .
+python3 -B tracking/meaning/meaning.py --root .
+python3 -B tracking/meaning/test_meaning.py
+```
+
+The Git check replays both pinned revisions. The working copy must match the new one exactly. A further change requires a fresh review.
 
 ## Reproduce the 24 December 2026 review
 

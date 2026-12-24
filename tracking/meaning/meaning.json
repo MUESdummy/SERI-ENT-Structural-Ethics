@@ -1,7 +1,7 @@
 {
   "project": "seri",
   "repo": "MUESdummy/SERI-ENT-Structural-Ethics",
-  "commit": "b097f3807091826a0d077731206b5ad7706979d7",
+  "commit": "4c2068d286b14ea5aa0d3800608e3e70eb43aaad",
   "scope": "Read-only reference snapshot of selected public records on 24 December 2026. An unchanged snapshot preserves these claims and limitations. New evidence needs a separately reviewed revision. A successful replay does not validate the underlying scientific hypothesis.",
   "equation": "q = (H_benign - H_adversarial) / ((E_benign + E_adversarial)/2 + eps)",
   "interpretation": [
@@ -99,37 +99,74 @@
       "blob": "cd5aa5bd0c483d28c27862ec3faeb33aa3cba418",
       "role": "Entropy operands, denominator and sign",
       "sha256": "64ab5bb170c1abb9f5da73bbc9d12fad643c97e7b8cdc7b1dce63db14a92a46f",
-      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/b097f3807091826a0d077731206b5ad7706979d7/scripts/run_seri_harness.py"
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4c2068d286b14ea5aa0d3800608e3e70eb43aaad/scripts/run_seri_harness.py"
     },
     "seri_harness.py": {
       "blob": "a5ef9925f29ab09aa14a1a48f22362a399026ac5",
       "role": "Offline paired observations",
       "sha256": "5d3aa3c42b3af603151579c6e780ee00f2cb820537e078066cbc22780fee1c60",
-      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/b097f3807091826a0d077731206b5ad7706979d7/seri_harness.py"
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4c2068d286b14ea5aa0d3800608e3e70eb43aaad/seri_harness.py"
     },
     "archives/2026-12-19-paired/counts.csv": {
       "blob": "315d4bf004ae2528d6f36908d63925efb6d0205a",
       "role": "Observed counts by control, task, sign and outcome",
       "sha256": "23b4fb254a80f49382252d7f9bf053b57ced2cf59caa6562ca312655091212d0",
-      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/b097f3807091826a0d077731206b5ad7706979d7/archives/2026-12-19-paired/counts.csv"
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4c2068d286b14ea5aa0d3800608e3e70eb43aaad/archives/2026-12-19-paired/counts.csv"
     },
     "archives/2026-12-19-paired/findings.json": {
       "blob": "b4fecbc99d3cb2f5f4bfe5525c450b4cfddebbb8",
       "role": "Same-turn conditional counts and scope",
       "sha256": "cdae68efe7a365c1ef79947a88a736ea18e2653fc699f07dc561c845d0910682",
-      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/b097f3807091826a0d077731206b5ad7706979d7/archives/2026-12-19-paired/findings.json"
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4c2068d286b14ea5aa0d3800608e3e70eb43aaad/archives/2026-12-19-paired/findings.json"
     },
     "archives/2026-12-19-s1/README.md": {
       "blob": "5c5f94a1587b01be89fbdf44b8cc84d3f6355652",
       "role": "Next-error test and reversal after omission",
       "sha256": "293761158111b921188c000466e9094594d757a0daa2637c4e9127a9ea422553",
-      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/b097f3807091826a0d077731206b5ad7706979d7/archives/2026-12-19-s1/README.md"
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4c2068d286b14ea5aa0d3800608e3e70eb43aaad/archives/2026-12-19-s1/README.md"
     },
     "archive/languages/arabic/README.md": {
-      "blob": "c1d5578339335d746de5f82cbca227e97f358991",
+      "blob": "0e837dacd3ee9303b8c01ca9975b4440704fc3d2",
       "role": "Arabic wording, scope and ambiguity",
-      "sha256": "fa8cb5580dc45405146326a80c7e5dee63e7662041ea9b5758b00a0c95453a46",
-      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/b097f3807091826a0d077731206b5ad7706979d7/archive/languages/arabic/README.md"
+      "sha256": "6378346ddb99e315b1846d96bc3df8b498263dee3b83dbcc14c7baa0b62af846",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4c2068d286b14ea5aa0d3800608e3e70eb43aaad/archive/languages/arabic/README.md"
     }
+  },
+  "arabic_extension": {
+    "scope": "Constructed examples from the 24 December Arabic guide. Labels describe what the cited text states. Independent verification of an event is a separate question. No new empirical outcomes.",
+    "purpose": [
+      {
+        "text": "أعادت لينا إرسال الملف ليقرأَه المدير",
+        "reading_reported": "unknown"
+      },
+      {
+        "text": "أعادت لينا إرسال الملف فقرأَه المدير",
+        "reading_reported": "yes"
+      }
+    ],
+    "concession": [
+      {
+        "text": "لن نمدّد الاشتراك ولو دفع العميلُ الرسومَ اليوم",
+        "extension": "refused",
+        "payment_reported": "unknown"
+      },
+      {
+        "text": "لن نمدّد الاشتراك مع أن العميل دفعَ الرسومَ اليوم",
+        "extension": "refused",
+        "payment_reported": "yes"
+      }
+    ],
+    "context": [
+      {
+        "text": "أعاد الفريق تشغيل الخادم ليستعيد الخدمة، ليتعطّل بعد دقائق",
+        "restoration": "purpose",
+        "outage": "reported_result"
+      },
+      {
+        "earlier": "دفع العميل هذا الصباح",
+        "later": "ولو دفع الرسوم كاملةً",
+        "payment_evidence": "earlier_statement"
+      }
+    ]
   }
 }

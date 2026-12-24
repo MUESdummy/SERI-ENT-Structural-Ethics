@@ -22,6 +22,47 @@ class Tests(unittest.TestCase):
     def test_replay(self):
         self.assertEqual(len(set(m.replay(self.ref))), 6)
 
+    def test_predecessor_keeps_evidence_and_equations(self):
+        old = m.previous_catalog()
+        self.assertEqual(m.replay(old), m.replay(self.ref))
+        self.assertEqual({k: self.ref[k] for k in old if k not in ("commit", "sources")},
+                         {k: old[k] for k in old if k not in ("commit", "sources")})
+        self.assertEqual(set(old["sources"]), set(self.ref["sources"]))
+        changed = [p for p, item in old["sources"].items()
+                   if item["sha256"] != self.ref["sources"][p]["sha256"]]
+        self.assertEqual(changed, ["archive/languages/arabic/README.md"])
+
+    def test_guide_preserves_previous_bytes(self):
+        guide = "archive/languages/arabic/README.md"
+        body = (m.CATALOG.parents[2] / guide).read_bytes()
+        start = body.index("### هل ذكر السجلّ غرض الإرسال أم وقوع القراءة؟".encode())
+        stop = body.index("## ما الذي يتغيّر على امتداد الحوار؟".encode(), start)
+        self.assertEqual(body[start:stop].count(b"\n"), 24)
+        self.assertEqual(hashlib.sha256(body[:start] + body[stop:]).hexdigest(),
+                         m.previous_catalog()["sources"][guide]["sha256"])
+
+    def test_unwarranted_completion(self):
+        self.ref["arabic_extension"]["purpose"][0]["reading_reported"] = "yes"
+        with self.assertRaisesRegex(ValueError, "purpose"):
+            m.check_extension(self.ref)
+
+    def test_unwarranted_payment(self):
+        self.ref["arabic_extension"]["concession"][0]["payment_reported"] = "yes"
+        with self.assertRaisesRegex(ValueError, "concession"):
+            m.check_extension(self.ref)
+
+    def test_context_confusion(self):
+        self.ref["arabic_extension"]["context"][1]["payment_evidence"] = "later_concession"
+        with self.assertRaisesRegex(ValueError, "attribution"):
+            m.check_extension(self.ref)
+
+    def test_missing_diacritic(self):
+        guide = m.CATALOG.parents[2] / "archive/languages/arabic/README.md"
+        text = guide.read_text(encoding="utf-8")
+        m.check_extension(self.ref, text)
+        with self.assertRaisesRegex(ValueError, "excerpts"):
+            m.check_extension(self.ref, text.replace("ليقرأَه", "ليقرأه"))
+
     def test_changed_catalog(self):
         with self.assertRaisesRegex(ValueError, "catalog bytes"):
             m.catalog(self.raw.replace(b"\n", b"\r\n"))
