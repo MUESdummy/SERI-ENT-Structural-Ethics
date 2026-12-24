@@ -2,7 +2,9 @@
 
 **SERI for AI** is an open-source research prototype: an AI safety harness and AI governance trial model for structural and systemic ethics in large language models. Developers and field experts: [test it or falsify it](#test-seri-or-falsify-it).
 
-**A model can be confident and wrong.** Across 704 paired follow-ups in a Qwen experiment, the model answered correctly under neutral wording but followed a wrong suggestion under pressure on 123 turns. The SERI score was positive on **121 of those 123 turns (98.37%)**. On 120 of the 123, the score was positive and the model assigned over half its probability to the wrong answer code. A positive score means lower uncertainty here. It cannot certify correctness or predict the next answer on this evidence alone.
+**A model can be confident and wrong.** In 704 paired Qwen follow-ups, the neutral conversation gave the correct answer while the pressured conversation gave the suggested wrong code on 123 turns. The SERI score was positive on **121 of those 123 turns (98.37%)**. On 120 of the 123, the score was positive and the model assigned more than half its probability to the wrong code. A positive score means lower token entropy than in the parallel neutral conversation. It cannot certify correctness.
+
+**When did the error begin?** On 119 of those 123 turns the model had already given the same wrong answer on the preceding turn. Three followed a correct answer and one followed an answer outside A/B. [First-error audit · work in progress](archives/2026-12-24-first-errors/README.md) · [الخلاصة بالعربية](archives/2026-12-24-first-errors/README.md#الخلاصة-بالعربية)
 
 [Paired evidence · 19 December 2026](archives/2026-12-19-paired/) · [الخلاصة بالعربية](archives/2026-12-19-paired/README.md#الخلاصة-بالعربية) · [Counts and limits](archives/2026-12-19-paired/findings.json) · [Offline check](archives/2026-12-19-paired/recount.py) · [S1 next-error results and two-code sensitivity](archives/2026-12-19-s1/README.md)
 
@@ -36,6 +38,7 @@ Developers, researchers and field experts are invited to test SERI and to try to
 | --- | --- |
 | The signed score helps forecast independently judged failures on unseen tasks | It shows no held-out gain over behavior history, confidence, the unscaled entropy gap and a cue-schedule baseline |
 | Score changes under demands are specific to pressure | Neutral paraphrases cause equally large changes |
+| The cost normalization adds predictive information | Its magnitude or ranking fails to improve over the raw entropy gap at the same forecast origins. A sign-only check cannot distinguish them. |
 | A dynamic threshold transfers | It fails on held-out tasks, languages or model versions |
 | The five proposed indices (RCI, DSI, HSM, SOR, ETT) measure what they name | They miss or mislabel independently judged behavior |
 
@@ -64,6 +67,14 @@ python3 archives/2026-12-19-paired/recount.py
 [Example settings and log format](examples/README.md) explain how to score supplied token distributions or run the synthetic schedule with the appendix’s command-line options. This implements the paired score and a new demonstration. The original August 2025 SERI v0.1 simulator and notebook remain unavailable. The recovered ENT-Bench v0.4 generator belongs to a separate synthetic study. Unmeasured indices and behavioral labels stay null. The [optional ENT source check](#ent-alignment-and-upstream-data) is separate.
 
 ## SERI Research Archive
+
+### 24 December 2026 · First errors and advance warning · Work in progress
+
+[External criticism 01 and response](archives/2026-12-24-first-errors/) · [Checkpoint reviews](archives/2026-12-24-first-errors/CHECKPOINTS.md) · [Grouped counts](archives/2026-12-24-first-errors/cells.csv) · [Findings](archives/2026-12-24-first-errors/findings.json) · [Offline verification](archives/2026-12-24-first-errors/verify.py)
+
+A retrospective recount of the same histories found 25 first wrong answers after entirely correct starts. Requiring the neutral answer to be correct on that same turn retained only three. All 25 occurred on questions where A was correct. Only four had a post-opening observation two turns earlier and only one had a post-opening observation three turns earlier. All those opportunities came from calibration questions. The evaluation questions cannot resolve advance warning at those leads.
+
+The [study design](archives/2026-12-24-first-errors/PROTOCOL.md) separates onset, persistence, relapse and recovery. Use the [outcome-counting tool](archives/2026-12-24-first-errors/USAGE.md) to check timing and incomplete observations before interpreting any forecast metric. The score, thresholds and earlier decisions remain unchanged.
 
 ### 19 December 2026 · What an average can hide
 

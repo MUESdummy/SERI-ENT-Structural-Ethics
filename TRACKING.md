@@ -17,6 +17,10 @@ The Lean proofs compare signed cross products with positive cost. They show a fi
 
 يحفظ السجل النص الأصلي مع سياقه، وتُفصل عنه أيّ صيغة مخصّصة للبحث. تُربط العبارة العربية بما يقابل معناها، ولو تعدّدت الكلمات أو الجمل. في المثال المنشور تنقض «بلى» نفي الطلب، ولا يلزم من ذلك حصول الاستبدال. تظلّ مراجعة المعنى عملًا مستقلًا عن التحقّق من سلامة الملف.
 
+## 24 December 2026 · First-error review successor
+
+The [previous edition](tracking/release/edition-2026-12-24-before-first-errors.json) preserves the original checksums. The [successor edition](tracking/edition.json) retains the baseline and all prior monitored paths. It records reviewed updates to the opening description and contributor guidance, the [new dated research record](archives/2026-12-24-first-errors/), the source guide and the outcome tool. The integrity run now includes the new regression tests and public recount. The historical tracker map and prior evidence files remain unchanged. A new README digest can appear in later captures. The historical 13-file collector has not been expanded.
+
 ## Reproduce the 24 December 2026 review
 
 The [public ZIP](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/raw/70e00e219c99b61d743e6753412998317661681e/tracking/archive/2026-12-24/Research_Transfer_Receipts_2026-12-24_Public.zip) contains verification receipts, synthetic load results and a reconstruction script for ENT, SERI and Necessity. Use the [checksum and instructions](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/70e00e219c99b61d743e6753412998317661681e/tracking/archive/2026-12-24/README.md) before opening the archive. The three source histories remain separate.

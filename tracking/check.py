@@ -96,6 +96,10 @@ def main():
         run('meaning '+option,PY+['tracking/meaning/meaning.py',option,'.'])
     for test in ['meaning/test_meaning','recover/test_recover','runs/test_ledger','sqlstate/test_compare_sqlite']:
         run(test,PY+['tracking/'+test+'.py'])
+    if project == 'SERI':
+        run('first-error archive', PY + ['-I', 'archives/2026-12-24-first-errors/verify.py'])
+        for suite in ('test_seri_onset.py', 'test_first_errors.py'):
+            run(suite, PY + ['-m', 'unittest', 'discover', '-s', 'tests', '-p', suite])
     if not a.core_only:
         run('formal lemmas',proof)
     if project=='Necessity':

@@ -13,6 +13,12 @@ SERI here means Structural Ethics Readiness Index. This project is separate from
 - [Submit a report](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues/new/choose): falsification, test or replication, or field expert review.
 - [Discussions](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/discussions): questions and early ideas.
 
+## SERI first errors and forecast coverage · Work in progress · 24 December 2026
+
+- [First-error audit and Arabic summary](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-24-first-errors/) reuses the 704 Qwen follow-ups. Of 123 selected wrong answers, 119 immediately repeated a wrong code. The 98.37% is a same-turn conditional share. It does not estimate warning accuracy.
+- [Exploratory counts and limitations](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-24-first-errors/findings.json) include 25 first wrong codes following entirely correct histories. All occurred on A-keyed items. No evaluation event had a post-opening observation two or three turns earlier. No new model runs, human validation, deployment cutoff or revised S1 decision.
+- [Study design](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-24-first-errors/PROTOCOL.md) and [offline outcome tool](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-24-first-errors/USAGE.md) separate prior eligibility, event timing, persistence and unavailable observations.
+
 ## SERI prompt sensitivity and confident errors · 19 December 2026
 
 - [Plain-language evidence and Arabic summary](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-19-paired/) compares the same questions under different comments. Qwen Arabic recorded 46/96 negative scores in each condition. The negative count rose from 0/8 to 8/8 for one prompt and fell from 8/8 to 0/8 for another. The analysis was exploratory. All four original directional intervals included zero.

@@ -19,6 +19,7 @@ cd SERI-ENT-Structural-Ethics
 python3 seri_harness.py --config examples/adversarial_qa.json
 python3 -m unittest discover -s tests
 python3 archives/2026-12-19-paired/recount.py
+python3 -IB archives/2026-12-24-first-errors/verify.py
 ```
 
 These runs use synthetic examples and public aggregates. They check the software and the counts, not SERI's predictive value.
@@ -34,6 +35,12 @@ Then pick a [claim to test](README.md#test-seri-or-falsify-it). Read the earlier
 5. Report every run, including exclusions and deviations from the plan.
 
 The [deployment and evaluation requirements](README.md#deployment-and-real-world-evaluation) apply to any test on real-world cases.
+
+### For a claim about advance warning
+
+Read the [first-error audit](archives/2026-12-24-first-errors/) and [work-in-progress study design](archives/2026-12-24-first-errors/PROTOCOL.md). Freeze the forecast origin before observing the target. Keep task families disjoint, balance answer labels and positions, and separate wrong openings, first errors, continued errors, relapses and returns to correct. Compare normalized magnitudes against the unscaled gap at the same origins. Report early failures, off-code outputs, missing follow-up and event counts by horizon even when a ranking is undefined.
+
+Run the [offline outcome tool](archives/2026-12-24-first-errors/USAGE.md) on independently labeled histories. Keep raw records local and publish only reviewed aggregates. Do not use the historical analysis cells as predictor inputs.
 
 ## Report what you found
 
