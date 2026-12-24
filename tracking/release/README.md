@@ -28,3 +28,7 @@ For comparison with a saved public capture, add the directory containing the ori
 ## ما الذي يتتبّعه السجل؟
 
 يربط هذا السجل نسخة أداة المتابعة بمصادر البحث وبالصفحتين المنشورتين. يقارن بصمات ١٣ ملفًا، وثمانية أقسام في كل لغة، وبصمة إجمالية لكل صفحة. قد يتغيّر شكل الرابط عند النشر، لذلك وثّقنا كل تحويل على حدة. اختلاف البصمة يستدعي مراجعة المصدر. ولا يثبت تطابق البصمات أن المعنى واحد في اللغتين أو أن المؤشر يتنبأ بالخطأ. تبقى سجلات المراجعة المقيّدة منفصلة.
+
+## Current publication and archive checks · 24 December 2026
+
+The earlier observation above concerns revision 3. [Revision 4](../archive/2026-12-24-sync/README.md) contains 15 public records in each language. The 31 monitored fingerprints and the separate sealed-file checks have different scopes. The latter do not publish protected material.
