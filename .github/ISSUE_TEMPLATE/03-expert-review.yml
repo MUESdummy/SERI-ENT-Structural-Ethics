@@ -1,0 +1,31 @@
+name: Field expert review
+description: Critique SERI's concepts, measures, governance guidance or language materials. No code needed.
+title: "[Expert review] "
+labels: ["expert-review"]
+body:
+  - type: input
+    id: field
+    attributes:
+      label: Your field
+      placeholder: AI governance, ethics, statistics, Arabic linguistics, law and audit
+    validations:
+      required: true
+  - type: textarea
+    id: reviewed
+    attributes:
+      label: What did you review?
+      description: Link the document, section, measure or example.
+    validations:
+      required: true
+  - type: textarea
+    id: assessment
+    attributes:
+      label: Assessment
+      description: What holds up, what does not, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: A test that could settle it
+      description: Optional. What evidence would change your assessment?

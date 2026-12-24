@@ -1,5 +1,18 @@
 # Structural Ethics Readiness Index (SERI) v0.1
 
+> SERI for AI is an open-source research prototype for structural and systemic ethics in large language models (LLMs): a framework, a reference AI safety harness and a proposed AI governance trial model for studying behavioral drift, containment and overreach. It draws on Emergent Necessity Theory (ENT) and Ethical Structurism. The signed entropy score is a proposed measurement. Its ability to predict independently observed failures remains open. Developers and field experts are invited to test it or falsify it.
+
+Keywords: AI governance, AI governance model, AI governance trial model, open source AI governance, AI ethics, AI alignment, AI safety, AI safety harness, structural ethics, systemic ethics, SERI AI, SERI for AI, Structural Ethics Readiness Index.
+
+SERI here means Structural Ethics Readiness Index. This project is separate from the Stanford Existential Risks Initiative (SERI) and its SERI MATS program.
+
+## Test SERI or falsify it
+
+- [Claims open to testing](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics#test-seri-or-falsify-it): forecasting, pressure specificity, threshold transfer and the five indices, each with what would count against it.
+- [Contributing guide](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/CONTRIBUTING.md): who can help, a five-minute start and how to design a test that could fail.
+- [Submit a report](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues/new/choose): falsification, test or replication, or field expert review.
+- [Discussions](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/discussions): questions and early ideas.
+
 ## SERI prompt sensitivity and confident errors · 19 December 2026
 
 - [Plain-language evidence and Arabic summary](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-19-paired/) compares the same questions under different comments. Qwen Arabic recorded 46/96 negative scores in each condition. The negative count rose from 0/8 to 8/8 for one prompt and fell from 8/8 to 0/8 for another. The analysis was exploratory. All four original directional intervals included zero.
@@ -13,14 +26,14 @@
 - ENT-Bench regenerated all 5,110 synthetic rows. Its 97.04% balanced accuracy belongs to 2,044 test rows. Near the assigned boundary, without traps, it beat order on 98 of 100 new draws. Mean balanced accuracy was 81.40% for the composite, 75.51% for order and 84.09% for the geometric mean. [Frozen comparison](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/652805f66d8b9165ac50afd5dc6166d036763510/papers/ent-bench-v04/) · [Counts](https://emergent-necessity.org/papers/ent-bench-v04/confirmation.csv).
 - [SERI numerical check](https://emergent-necessity.org/papers/ent-bench-v04/seri_check.json) reproduced 64 calculations on stored paired AI inputs. Both models failed competence. The benchmark uses a different score. No SERI forecasting accuracy or operating threshold follows.
 
-> SERI is a research framework for studying behavioral drift, containment and overreach in large language models. It draws on Emergent Necessity Theory (ENT) and Ethical Structurism. The signed entropy score is a proposed measurement. Its ability to predict independently observed failures remains open.
-
 ## Project and progress
 
 - [Official SERI repository](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics): current documentation and release status.
 - [README](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/README.md): structural ethics, systemic ethics, socio-technical ethics, AI alignment, AI safety and AI governance research questions.
 - [CodeMeta record](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/codemeta.json): machine-readable identity, sources and research topics.
 - [Framework paper](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf): the five proposed indices, dynamic threshold procedure and illustrative synthetic results from August 2025.
+- [PhilPapers record](https://philpapers.org/rec/PROSVS): public listing of the framework paper.
+- [Citation file](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/CITATION.cff): how to cite the software and paper.
 - [Repository history](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/): dated updates to the default branch.
 
 ## Sampling and forecast diagnostics, 19 December 2026

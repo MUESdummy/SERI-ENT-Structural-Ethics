@@ -6,14 +6,25 @@
   "alternateName": [
     "SERI",
     "SERI v0.1",
+    "SERI AI",
+    "SERI for AI",
     "Structural Ethics Readiness Index for LLM Systems",
     "SERI-ENT-Structural-Ethics"
   ],
   "version": "0.1",
-  "description": "SERI is an AI ethics research framework and reference harness for studying behavioral drift, containment and overreach in large language models. It draws on Emergent Necessity Theory (ENT) and Ethical Structurism. The paired entropy score, the proposed indices and their behavioral interpretation require separate evaluation. The methods archive records reproducible checks and counterexamples.",
+  "description": "SERI (Structural Ethics Readiness Index) for AI is an open-source research prototype for structural and systemic ethics in large language models: a framework, a reference AI safety harness and a proposed AI governance trial model for studying behavioral drift, containment and overreach. It draws on Emergent Necessity Theory (ENT) and Ethical Structurism. The paired entropy score, the proposed indices and their behavioral interpretation require separate evaluation. The methods archive records reproducible checks and counterexamples. Developers and field experts are invited to test or falsify it.",
   "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics",
   "codeRepository": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics",
   "readme": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/README.md",
+  "documentation": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/examples/README.md",
+  "issueTracker": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "Testing, falsification and field expert review",
+    "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues/new/choose"
+  },
+  "referencePublication": "https://philpapers.org/rec/PROSVS",
+  "isAccessibleForFree": true,
   "license": "https://spdx.org/licenses/Apache-2.0.html",
   "developmentStatus": "Research prototype",
   "programmingLanguage": [
@@ -83,13 +94,30 @@
     "multilingual model evaluation",
     "wording sensitivity",
     "next-error prediction",
-    "Brier score"
+    "Brier score",
+    "AI governance model",
+    "AI governance trial model",
+    "open source AI governance",
+    "AI safety harness",
+    "SERI AI",
+    "SERI for AI",
+    "Structural Ethics Readiness Index",
+    "AI red teaming",
+    "falsifiability",
+    "replication",
+    "independent testing",
+    "expert review",
+    "call for testers"
   ],
   "citation": [
     {
       "@type": "schema:CreativeWork",
       "name": "SERI v0.1: Structural Ethics Readiness Index for LLM Systems",
       "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf",
+      "sameAs": [
+        "https://philpapers.org/rec/PROSVS",
+        "https://philarchive.org/rec/PROSVS"
+      ],
       "description": "ENT-Aligned Framework and Synthetic Results Companion. Authorless Release (ENT Program), August 2025."
     },
     {
@@ -169,6 +197,8 @@
   ],
   "relatedLink": [
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/llms.txt",
+    "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/CONTRIBUTING.md",
+    "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/CITATION.cff",
     "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/",
     "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-18-methods/SHA256SUMS",
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-18-methods/SERI_methods_2026-12-18.zip",

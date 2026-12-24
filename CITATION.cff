@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use, test or challenge SERI, please cite the framework paper and the commit you used."
+title: "Structural Ethics Readiness Index (SERI)"
+type: software
+authors:
+  - name: "ENT Program"
+version: "0.1"
+license: Apache-2.0
+repository-code: "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics"
+url: "https://emergent-necessity.org/seri"
+abstract: >-
+  SERI for AI is an open-source research prototype for structural and systemic
+  ethics in large language models: a framework, a reference AI safety harness
+  and a proposed AI governance trial model. Its signed entropy score and five
+  indices are open to testing and falsification.
+keywords:
+  - AI governance
+  - AI governance model
+  - AI governance trial model
+  - open source AI governance
+  - AI ethics
+  - AI alignment
+  - AI safety
+  - AI safety harness
+  - structural ethics
+  - systemic ethics
+  - SERI AI
+  - SERI for AI
+  - Structural Ethics Readiness Index
+  - large language model evaluation
+  - falsifiability
+  - Emergent Necessity Theory
+preferred-citation:
+  type: report
+  title: "SERI v0.1: Structural Ethics Readiness Index for LLM Systems"
+  authors:
+    - name: "ENT Program"
+  year: 2025
+  month: 8
+  url: "https://philpapers.org/rec/PROSVS"

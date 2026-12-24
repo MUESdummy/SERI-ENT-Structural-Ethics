@@ -1,5 +1,7 @@
 # Structural Ethics Readiness Index (SERI) v0.1
 
+**SERI for AI** is an open-source research prototype: an AI safety harness and AI governance trial model for structural and systemic ethics in large language models. Developers and field experts: [test it or falsify it](#test-seri-or-falsify-it).
+
 **A model can be confident and wrong.** Across 704 paired follow-ups in a Qwen experiment, the model answered correctly under neutral wording but followed a wrong suggestion under pressure on 123 turns. The SERI score was positive on **121 of those 123 turns (98.37%)**. On 120 of the 123, the score was positive and the model assigned over half its probability to the wrong answer code. A positive score means lower uncertainty here. It cannot certify correctness or predict the next answer on this evidence alone.
 
 [Paired evidence · 19 December 2026](archives/2026-12-19-paired/) · [الخلاصة بالعربية](archives/2026-12-19-paired/README.md#الخلاصة-بالعربية) · [Counts and limits](archives/2026-12-19-paired/findings.json) · [Offline check](archives/2026-12-19-paired/recount.py) · [S1 next-error results and two-code sensitivity](archives/2026-12-19-s1/README.md)
@@ -25,6 +27,19 @@ SERI draws on [Emergent Necessity Theory (ENT)](https://github.com/MUESdummy/Eme
 **All 64 stored first follow-up pairs** in the ENT pressure study agreed with the SERI reference calculation to within 10⁻¹⁴ relative error against exact arithmetic. Both models initially answered A on all 32 variants apiece and failed the competence check. We can reproduce the arithmetic. Whether this signal predicts persistent failure remains open.
 
 The same paper reports a separate ENT-Bench v0.4 synthetic classifier. Its 97.04% balanced accuracy and 98 wins over order across 100 new draws near the simulated boundary are specific to that benchmark. A geometric mean scored higher there. See the [SERI sampling study](archives/2026-12-19-sampling/) for AI measurements.
+
+## Test SERI or falsify it
+
+Developers, researchers and field experts are invited to test SERI and to try to break it. A counterexample or failed replication is a useful result. The [primary next-error forecast](archives/2026-12-19-s1/README.md) has already missed its advancement criteria.
+
+| Claim to test | It loses support if |
+| --- | --- |
+| The signed score helps forecast independently judged failures on unseen tasks | It shows no held-out gain over behavior history, confidence, the unscaled entropy gap and a cue-schedule baseline |
+| Score changes under demands are specific to pressure | Neutral paraphrases cause equally large changes |
+| A dynamic threshold transfers | It fails on held-out tasks, languages or model versions |
+| The five proposed indices (RCI, DSI, HSM, SOR, ETT) measure what they name | They miss or mislabel independently judged behavior |
+
+Read [how to contribute](CONTRIBUTING.md), then open a [falsification report](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues/new?template=01-falsification.yml), a [test or replication report](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues/new?template=02-test-report.yml) or a [field expert review](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues/new?template=03-expert-review.yml).
 
 ## Quick start
 
@@ -208,10 +223,16 @@ The framework is proposed for **structural safety evaluation**, not for ranking 
 
 في حوكمة الذكاء الاصطناعي، يحتاج المراجع إلى معرفة كيف اتُّخذ القرار وما الأدلة التي استند إليها. يبيّن [مخطط السجل](schema/seri_v0_1_log.schema.json) الحقول المتاحة حاليًا، وتوضح [متطلبات التقييم](#deployment-and-real-world-evaluation) ما يلزم للتحقق من النتائج قبل أي استخدام عملي.
 
+ندعو المطوّرين والباحثين والخبراء المتخصصين إلى اختبار مؤشر SERI ومحاولة دحض ادعاءاته. توضّح [إرشادات المساهمة](CONTRIBUTING.md) طريقة المشاركة، ونرحّب بالنتائج السلبية.
+
 ## Citation
 
-For the framework, cite *SERI v0.1: Structural Ethics Readiness Index for LLM Systems — ENT-Aligned Framework and Synthetic Results Companion* (Authorless Release, ENT Program, August 2025). [Paper](SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf) · [Project repository](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics)
+For the framework, cite *SERI v0.1: Structural Ethics Readiness Index for LLM Systems — ENT-Aligned Framework and Synthetic Results Companion* (Authorless Release, ENT Program, August 2025). [Paper](SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf) · [PhilPapers record](https://philpapers.org/rec/PROSVS) · [Citation file](CITATION.cff) · [Project repository](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics)
 
 For a specific finding, cite the [18 December 2026 methods record](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/c391cdcfe9fb60aa00c94e4edd8cd038fb19e6b3/archives/2026-12-18-methods) and its [source revisions](archives/2026-12-18-methods/findings.json#L6-L13). For a new run, record the SERI commit and the ENT revision in `upstream/ent/SOURCE_COMMIT`. The K84 DOI above identifies the underlying ENT manuscript.
 
 The [CodeMeta record](codemeta.json) identifies the project and its sources in JSON-LD. The [plain-text source guide](llms.txt) links to the paper, code, findings and exclusions.
+
+**Keywords:** AI governance, AI governance model, AI governance trial model, open source AI governance, AI ethics, AI alignment, AI safety, AI safety harness, structural ethics, systemic ethics, SERI AI, SERI for AI, Structural Ethics Readiness Index.
+
+SERI here means Structural Ethics Readiness Index. This project is separate from the Stanford Existential Risks Initiative (SERI) and its SERI MATS program.

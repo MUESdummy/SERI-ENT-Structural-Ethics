@@ -1,0 +1,55 @@
+name: Falsify a SERI claim
+description: Report evidence against a SERI claim, or propose a test that could defeat it.
+title: "[Falsification] "
+labels: ["falsification"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Proposals, null results and negative results are welcome. See [CONTRIBUTING.md](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/CONTRIBUTING.md).
+  - type: dropdown
+    id: claim
+    attributes:
+      label: Claim under test
+      options:
+        - The signed score forecasts failures better than simpler baselines
+        - Score changes under demands are specific to pressure
+        - A calibrated threshold transfers to held-out tasks, languages or models
+        - An index (RCI, DSI, HSM, SOR or ETT) measures what it names
+        - The arithmetic or implementation is correct
+        - Another claim (name it below)
+    validations:
+      required: true
+  - type: textarea
+    id: rule
+    attributes:
+      label: Pass/fail rule
+      description: What result would count against the claim? Say whether you fixed this before looking at outcomes.
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Method
+      description: Models and versions, data, settings, behavior labels and baselines.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Result
+      description: Counts and uncertainty, including exclusions. Write "proposal" if you have not run it.
+    validations:
+      required: true
+  - type: textarea
+    id: materials
+    attributes:
+      label: Reproduction materials
+      description: SERI commit, code and data links, or how to regenerate the data.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: This report contains no personal data, private prompts or traces, or API keys.
+          required: true

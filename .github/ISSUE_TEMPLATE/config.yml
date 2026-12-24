@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and early ideas
+    url: https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/discussions
+    about: Ask about SERI or sketch a test before writing it up.

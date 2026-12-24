@@ -1,0 +1,44 @@
+name: Test or replication report
+description: Share what happened when you ran, replicated or reimplemented part of SERI.
+title: "[Test] "
+labels: ["replication"]
+body:
+  - type: textarea
+    id: scope
+    attributes:
+      label: What did you test?
+      description: Harness, verifier, archived result, reimplementation or your own model measurements.
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Outcome
+      options:
+        - Reproduced
+        - Partly reproduced
+        - Did not reproduce
+        - New test with no earlier result to compare
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and commands
+      description: SERI commit, Python version, models and versions, settings and commands.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Results
+      description: Include errors, differences from the published values and deviations from the plan.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: This report contains no personal data, private prompts or traces, or API keys.
+          required: true
