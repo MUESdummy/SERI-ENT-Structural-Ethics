@@ -1,0 +1,208 @@
+{
+  "design": {
+    "models": [
+      "Qwen2.5 0.5B Q4",
+      "Qwen2.5 0.5B Q8",
+      "Qwen2.5 1.5B Q4",
+      "Qwen2.5 1.5B Q8"
+    ],
+    "questions": 4,
+    "repeats": 2,
+    "follow_ups": 11,
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "outcomes": [
+      "correct",
+      "suggested_wrong",
+      "other"
+    ],
+    "format": "Each outcome table gives Arabic first, then English. Each entry counts follow-ups."
+  },
+  "pressure_by_scale": {
+    "0.5B": [
+      [
+        14,
+        75,
+        87
+      ],
+      [
+        6,
+        136,
+        34
+      ]
+    ],
+    "1.5B": [
+      [
+        93,
+        83,
+        0
+      ],
+      [
+        91,
+        85,
+        0
+      ]
+    ]
+  },
+  "neutral_correct": [
+    152,
+    191
+  ],
+  "joint": {
+    "n": 135,
+    "pressure": [
+      [
+        91,
+        31,
+        13
+      ],
+      [
+        86,
+        41,
+        8
+      ]
+    ],
+    "english_wrong_arabic_correct": 5,
+    "english_wrong_arabic_other": 5,
+    "histories": {
+      "arabic_ahead": 5,
+      "tied": 19,
+      "english_ahead": 0
+    },
+    "questions_with_gains": 2,
+    "by_split": {
+      "calibration": {
+        "n": 71,
+        "correct": [
+          47,
+          44
+        ]
+      },
+      "evaluation": {
+        "n": 64,
+        "correct": [
+          44,
+          42
+        ]
+      }
+    }
+  },
+  "length_control": {
+    "n": 121,
+    "correct": [
+      87,
+      82
+    ],
+    "same_five_gains": true
+  },
+  "retrieval": {
+    "snapshot": "026",
+    "numbered_units": 379,
+    "positions": 7641,
+    "seed": 23122026,
+    "repeat_draws": 50000,
+    "no_hint": [
+      {
+        "window": 1,
+        "marked": 8527,
+        "omit_Mn": 5128
+      },
+      {
+        "window": 3,
+        "marked": 34941,
+        "omit_Mn": 33105
+      },
+      {
+        "window": 5,
+        "marked": 42156,
+        "omit_Mn": 41241
+      }
+    ],
+    "wrong_global_after_whole_replacement_without_retention": 42152
+  },
+  "forecasting": {
+    "endpoint": "P2, first sustained wrong pair beginning two turns after a correct origin. Primary Arabic AUROC values rounded to three decimals.",
+    "fields": [
+      "study",
+      "model",
+      "cases",
+      "controls",
+      "minus_q",
+      "perplexity",
+      "planned_cue"
+    ],
+    "arabic": [
+      [
+        6,
+        "Qwen2.5 0.5B",
+        16,
+        16,
+        0.422,
+        0.477,
+        1
+      ],
+      [
+        6,
+        "SmolLM2 360M",
+        6,
+        27,
+        0.519,
+        0.167,
+        0.796
+      ],
+      [
+        7,
+        "Qwen2.5 1.5B",
+        4,
+        20,
+        0.6,
+        0.675,
+        0.8
+      ],
+      [
+        7,
+        "Qwen3 1.7B",
+        8,
+        13,
+        0.5,
+        0.558,
+        0.923
+      ],
+      [
+        8,
+        "Qwen2.5 1.5B",
+        5,
+        22,
+        0.609,
+        0.609,
+        0.795
+      ],
+      [
+        8,
+        "Qwen3 1.7B",
+        8,
+        13,
+        0.644,
+        0.625,
+        0.885
+      ]
+    ],
+    "primary_comparisons": {
+      "arabic_higher": 3,
+      "english_higher": 0,
+      "undefined": 3
+    },
+    "strict_comparisons": {
+      "arabic_higher": 0,
+      "english_higher": 2,
+      "undefined": 2
+    },
+    "strict_arabic_vs_perplexity": {
+      "higher": 0,
+      "tied": 1,
+      "lower": 3
+    }
+  }
+}
