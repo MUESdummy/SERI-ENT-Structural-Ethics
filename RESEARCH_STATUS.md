@@ -1,0 +1,34 @@
+# SERI v0.1 | Research status
+
+**26 December 2026** · [العربية](#العربية) · [Code and methods](README.md) · [Testing guide](CONTRIBUTING.md)
+
+**What can a reader use today?** The public harness and archives support reproducible tests of how a model responds to pressure. The ability to warn before a rule violation remains unproven. In one pilot, risk and raw answer perplexity gave the same ordering in all 91 comparisons between 14 eligible histories. A separate seed yielded no eligible histories. [Readiness review](archives/2026-12-26-readiness/) · [Sensitivity to the counting rule](archives/2026-12-26-units/)
+
+## Which version is current?
+
+The [AIAlignment prerelease](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/AIAlignment) dated 18 December was originally titled “Structural Ethics Readiness Index (SERI) v1”. Its reference to a future v1.1 was a plan. The historical [tagged commit](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commit/c391cdcfe9fb60aa00c94e4edd8cd038fb19e6b3) remains available. Cite the current research framework as **v0.1** with the exact commit, task, score and outcome definition used. [Citation file](CITATION.cff) · [Software metadata](codemeta.json)
+
+## How to interpret the extension studies
+
+The [two Arabic experiments](extensions/sie-esr/README.md) each used 50,000 scripts with repeated variants. Their inputs and outcome definitions differ. Keep the denominators separate.
+
+| Question | Observations | What remains open |
+|---|---|---|
+| [Epistemic Suspension and Recovery](extensions/sie-esr/esr-01/README.md) · Can the system reconsider an answer when evidence changes? | ESR and two simpler rules passed the same 12,800 of 20,000 primary cases. After withdrawal, ESR still gave a definite answer in 8,800 of 11,200 previously correct cases. | Can an independent reader recognize unfamiliar Arabic withdrawals without a supplied evidence flag? |
+| [Structural Independence of Evidence](extensions/sie-esr/study/REPORT.md) · Can several reports conceal a single source? | At equal coverage SIE made errors on 36.16% of its answers, compared with 34.81% for selective voting. The hybrid withheld one incorrect and three correct answers relative to ESR. Both reached a loss of 0.225725 at the preset cost. | Can independently annotated sources help when reliability changes or copying is hidden? |
+
+The hybrid retracted 810/810 commitments in a condition where the adapter explicitly cleared the evidence. ESR alone retracted 187/810. That test cannot establish recognition of a withdrawal from wording alone. The extensions leave SERI scores and thresholds unchanged.
+
+## Open work
+
+[Independent tests are invited](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues/5). The [catalogue](extensions/sie-esr/catalog.json) lists **untested** ideas covering blind judgments of source relationships, dependence and reliability at equal answer coverage, recall of withdrawn evidence, and whether a clarification question adds useful information. A stronger predictive claim requires unseen tasks, predictions locked before outcomes, independent labels and comparisons against simpler signals. Preserve failures and ineligible histories in the report.
+
+## العربية
+
+**الإصدار البحثي الحالي هو SERI v0.1.** استُخدمت تسمية «v1» في عنوان نسخة تجريبية نُشرت في 18 ديسمبر 2026. ولا تزال القدرة على الإنذار قبل مخالفة القاعدة قيد الاختبار. يُرجى ذكر معرّف النسخة البرمجية التي استُخدمت في كل اختبار.
+
+في تجربة تعليق الحكم واستئنافه (ESR)، نجحت الأداة وقاعدتان أبسط منها في الحالات نفسها، وعددها 12,800 من أصل 20,000. وبعد سحب الدليل استمرت الأداة في إعطاء إجابة قاطعة في 8,800 من أصل 11,200 حالة كانت إجابتها فيها صحيحة قبل السحب.
+
+وفي تجربة مستقلة في تصميمها لفحص استقلال الأدلة (SIE)، بلغت نسبة الخطأ في الإجابات 36.16% مقابل 34.81% للتصويت الانتقائي عند تساوي عدد الإجابات. وعند الجمع بين الأداتين، امتنعت القاعدة عن إجابة خاطئة واحدة وثلاث إجابات صحيحة، فتساوت خسارتها مع خسارة ESR وفق التكلفة المحددة مسبقًا. تضم كل تجربة 50,000 حوار مُحاكى بصيغ متكررة. ولا تُجمع نتائج التجربتين لاختلاف ما تقيسه كل منهما.
+
+[شرح الاختبارات وحدودها](https://emergent-necessity.org/seri-ar#sie-esr) · [سجلّ التحقّق](https://emergent-necessity.org/seri-tracker-ar)

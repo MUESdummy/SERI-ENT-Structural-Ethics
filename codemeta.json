@@ -12,6 +12,7 @@
     "SERI-ENT-Structural-Ethics"
   ],
   "version": "0.1",
+  "releaseNotes": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/RESEARCH_STATUS.md",
   "description": "SERI (Structural Ethics Readiness Index) for AI is an open-source research prototype for structural and systemic ethics in large language models: a framework, a reference AI safety harness and a proposed AI governance trial model for studying behavioral drift, containment and overreach. It draws on Emergent Necessity Theory (ENT) and Ethical Structurism. The paired entropy score, the proposed indices and their behavioral interpretation require separate evaluation. The methods archive records reproducible checks and counterexamples. Developers and field experts are invited to test or falsify it.",
   "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics",
   "codeRepository": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics",

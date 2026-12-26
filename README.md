@@ -2,6 +2,8 @@
 
 **SERI for AI** is an open-source research prototype: an AI safety harness and AI governance trial model for structural and systemic ethics in large language models. Developers and field experts: [test it or falsify it](#test-seri-or-falsify-it).
 
+**Which version should I cite?** Use **SERI v0.1** and the exact commit tested. The [18 December prerelease](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/AIAlignment) used “v1” as a historical label for a proof of concept. The tag and experimental results are unchanged. [Version history and current tests](RESEARCH_STATUS.md) · [الحالة البحثية](RESEARCH_STATUS.md#العربية)
+
 **SERI v1 remains on hold.** In a small Arabic pilot, the risk score and raw answer perplexity ranked all 91 eligible pairs alike. Separate scripted testing found 988/10,000 successes on two linked decisions, all in one sentence set. [Readiness evidence, code and adverse results](archives/2026-12-26-readiness/) · [بالعربية](archives/2026-12-26-readiness/README.md#الخلاصة-بالعربية)
 
 **[Foundation 04](archives/2026-12-26-foundation-04/)** · In a separate Arabic exercise, none of the 48 histories remained correct through the neutral recheck in either model or schedule. [بالعربية](archives/2026-12-26-foundation-04/README.md#الخلاصة-بالعربية)

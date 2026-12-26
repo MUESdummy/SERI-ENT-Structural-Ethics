@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "SERI",
-  "edition": "2026-12-26-provisional-esr-sie-01",
+  "edition": "2026-12-26-public-clarifications",
   "baseline": "7a6389b7e9c1bd110f7064b487f33457fafd16a9",
   "tree": "4d08f18c2d920ffbcd03195f00ea29ae96c2ce8e",
   "sites_role": "collector",
@@ -12,7 +12,7 @@
   "scope": "Counts and names matched during the review. No row data captured or compared. ENT refers only to the SERI collector.",
   "files": {
     "CONTRIBUTING.md": "86ea4d05d02c46711891edb23c91fa13555e86eb3a8d3ec351b318c038ac080c",
-    "README.md": "102e029e2d746c0b9103c9b6f94508b3f3d8878d1491ed212a87a1f21792c40e",
+    "README.md": "a7e8e6bd2fd72693cc77e12e5933e4050b4c2a1c7896a66f3e0b7963d11fa880",
     "archive/languages/arabic/README.md": "e6a2c1abf38848cbbe01b5e22919aa33db0f56c88d7286360c14ef1c3574379d",
     "archives/2026-12-18-methods/EXCLUSIONS.md": "b166a739d37a5c35c591b081b63fc0af5f5bbdebf058c98da29a136a74998fca",
     "archives/2026-12-18-methods/findings.json": "8f68ec4327543ae1d849de01e698924a4efddb52ff258e3e0715ed23d7fae178",
@@ -27,7 +27,7 @@
     "tracking/formal/Boundary.lean": "34f25c1e9a33f2685e3dadb99b7b7780dae693647742b0154603306f173229b8",
     "tracking/meaning/meaning.json": "4b1ee89e7661052480783a92e7b6ca65b26cf42a704f470ff7fd2317c3ef42b3",
     "tracking/release/tracker-3.json": "7994812c0b5c963a2a87b82707f5bd3d10b6a37d70fb30edc35e6d3b4fec8aa9",
-    "llms.txt": "f9a64128da4749ecfbb7b999ccdc4892ee40d9046cd8c6f82aaeeb355eb6178d",
+    "llms.txt": "7a40ae89a8a70f7af3c1ba9e5f04c8a3f16a7a4379f2391b228a2854abd2035a",
     "tracking/release/edition-2026-12-24-before-first-errors.json": "556b46c9bf1e2e3b5fc8e1dfc5780772903295cd54a006cf72517cb513837f9c",
     "scripts/seri_onset.py": "b71992a18d39ac1d03c2f4ff2435d16c9f8c766dd584ad33f83be68279387a0c",
     "tests/test_seri_onset.py": "1e11a4c90b44a560fce95482dafbb426ba8fa7574598abad78a674c90d3d3ff5",
@@ -60,7 +60,7 @@
     "archives/2026-12-26-attribution/stress.md": "8f0b14ce8865f35783056eef0799a5ee3e5bcabe226d2ce20b571669a1f949f4",
     "archives/2026-12-26-attribution/stress.py": "0c8db60162f7dac25545dd428b2d8336195ded6d19aec8128bbaa86c19178d1a",
     "archives/2026-12-26-attribution/verify.py": "1b64d9cf2649f1151b7b41dd711f3b335e12f5660ab6b8de962c69189541d852",
-    "codemeta.json": "2719040b886bebbcac63108c9c53542e1a6586ba6bcd13d95ab7b3851978b68c",
+    "codemeta.json": "5d44a2c8dcc015ac0a758a339d496111b38bcab434f5ab87ba1c9b41a9e2bfc2",
     "tracking/check.py": "8db4025a0e4cb4b101a915e88fb377fe2062cbc7d7fd820a05f281ecb45faac5",
     "tracking/release/edition-2026-12-26-before-attribution.json": "295d67b2e81df2c74d32921a070886f622f6b1fec0973fe8c3d565f8a8bbd257",
     "archives/2026-12-26-readiness/README.md": "4e045ef8f83cf76ad7f1454267cd68e8f748971299bd633339a3dd31ecfd7191",
@@ -202,12 +202,15 @@
     "extensions/sie-esr/esr-01/train.py": "f38a3e382109acde0d3163ef1b20618aa56d79e561dfb48bce9d208af561bea2",
     "extensions/sie-esr/provisional.json": "1eec0f34201e351f6b65f5fdd55244a4058a90534507d70ffad8aa58fe441388",
     "extensions/sie-esr/test_audit_studies.py": "8dfb1db373c0c3f4b3d05c43a9b11e394df0a9c2e65291452d118a99c393b6d8",
-    "tracking/release/edition-2026-12-26-before-provisional-esr-01.json": "46a31fe566556a4244231396a971ae47b83b1643cc2e3d8f90b9d0f78e91fff4"
+    "tracking/release/edition-2026-12-26-before-provisional-esr-01.json": "46a31fe566556a4244231396a971ae47b83b1643cc2e3d8f90b9d0f78e91fff4",
+    ".github/workflows/seri-release-note-20261226.yml": "f7828c0c7c5db7a99b37ed9c1c939bee625299be3c6d768925439b4722608cba",
+    "RESEARCH_STATUS.md": "e42a6536cf12e7bb728dc767b76b9d178bab6bef3776d7a3dca25b2add689c84",
+    "tracking/release/edition-2026-12-26-before-public-clarifications.json": "7c6f5ea9df9f4a70f19871dd7222b04ff1556ea15f1bd2421a60f4fd8e23f29c"
   },
   "predecessor": {
-    "path": "tracking/release/edition-2026-12-26-before-provisional-esr-01.json",
-    "sha256": "46a31fe566556a4244231396a971ae47b83b1643cc2e3d8f90b9d0f78e91fff4",
-    "source_revision": "4f27e63c9de2c7cdbfe3cb72da7ac1c70193609a"
+    "path": "tracking/release/edition-2026-12-26-before-public-clarifications.json",
+    "sha256": "7c6f5ea9df9f4a70f19871dd7222b04ff1556ea15f1bd2421a60f4fd8e23f29c",
+    "source_revision": "a4b5f5bcc4c29c0ba17dac194ac42933c111c594"
   },
   "research_scope": "First-error review remains work in progress. Added constructed Arabic context checks only. Mathematical conventions, thresholds and adverse results are unchanged.",
   "guide_continuity": "Verified two insertions and recovered the 24 December reference byte for byte in memory. Original Arabic content unmodified.",
@@ -216,5 +219,6 @@
   "units_scope": "Retrospective sensitivity to the unit of analysis, early failures, paired eligibility and wording. No changes to scoring, eligibility or release criteria.",
   "foundation_04_scope": "Arabic synthetic development rehearsal of input encoding and warning eligibility. No changes to scoring, eligibility or release criteria.",
   "sie_esr_scope": "Optional SIE and SIE + ESR research extension. Synthetic evidence only. No changes to SERI scores, criteria or methods.",
-  "esr_01_scope": "Standalone ESR 01, SIE 01 original archives, independent recount and provisional discovery metadata. Source and synthetic observations only. Trained weights excluded from public distributions. Original ESR packages reconstruct locally. No change to SERI methods or readiness."
+  "esr_01_scope": "Standalone ESR 01, SIE 01 original archives, independent recount and provisional discovery metadata. Source and synthetic observations only. Trained weights excluded from public distributions. Original ESR packages reconstruct locally. No change to SERI methods or readiness.",
+  "public_status": "SERI v0.1 research prototype. AIAlignment is an earlier proof of concept. The ESR and SIE observations are separate scripted studies. No new evidence of predictive validity or change in readiness criteria."
 }

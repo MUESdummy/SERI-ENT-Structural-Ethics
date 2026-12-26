@@ -1,0 +1,59 @@
+name: Clarify the 18 December SERI proof of concept
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/seri-release-note-20261226.yml']
+permissions:
+  contents: write
+jobs:
+  annotate:
+    if: github.repository == 'MUESdummy/SERI-ENT-Structural-Ethics'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Correct the historical label without changing the tag, assets or prerelease status
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -I - <<'PY'
+          import json, subprocess
+          base = 'repos/MUESdummy/SERI-ENT-Structural-Ethics'
+          def api(path, update=None):
+              args = ['gh','api',base+path]
+              if update is not None:
+                  args += ['--method','PATCH','--input','-']
+              return json.loads(subprocess.check_output(args, input=json.dumps(update).encode() if update else None))
+          tag = '/git/ref/tags/AIAlignment'
+          endpoint = '/releases/488270617'
+          revision = 'c391cdcfe9fb60aa00c94e4edd8cd038fb19e6b3'
+          title = 'SERI · Historical proof of concept (18 December 2026)'
+          previous = 'Structural Ethics Readiness Index (SERI) v1'
+          note = """**Status clarification · 26 December 2026**
+
+          Use **SERI v0.1** for current research and cite the revision tested. The historical title used “v1” for this proof of concept. The reference to v1.1 described a plan. Predictive validity and independent replication remain open. The tag, code and results are unchanged.
+
+          [Current status and open tests](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/RESEARCH_STATUS.md) · [Readiness evidence](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-26-readiness) · [Two experimental extensions](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/extensions/sie-esr)
+
+          **Original release record**
+
+          > Structural Ethics Readiness Index (SERI) v1
+          >
+          > Reviewing PoC, and in falsification process before roll out for V1.1."""
+          def verify(x):
+              assert x['id']==488270617 and x['tag_name']=='AIAlignment'
+              assert x['prerelease'] and not x['draft'] and not x['assets']
+              assert api(tag)['object']['sha']==revision
+          x=api(endpoint)
+          verify(x)
+          if x['name']!=title or x['body'].strip()!=note:
+              assert x['name']==previous
+              assert x['body'].strip()=='Reviewing PoC, and in falsification process before roll out for V1.1.'
+              assert x['updated_at']=='2026-12-18T17:52:39Z'
+              api(endpoint, {'name':title, 'body':note})
+          y=api(endpoint)
+          verify(y)
+          assert y['name']==title and y['body'].strip()==note
+          print('Verified historical notice and original prerelease identity')
+          PY
