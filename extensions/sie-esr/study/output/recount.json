@@ -1,0 +1,6617 @@
+{
+  "cases": 50000,
+  "paired_t4_masked": {
+    "contrarian": {
+      "both_answer": 6803,
+      "both_correct": 3422,
+      "control_correct_both_answer": 4255,
+      "control_only": 2583,
+      "n": 10000,
+      "neither": 3074,
+      "sie_correct_both_answer": 4343,
+      "sie_only": 921
+    },
+    "defer": {
+      "both_answer": 0,
+      "both_correct": 0,
+      "control_correct_both_answer": 0,
+      "control_only": 0,
+      "n": 10000,
+      "neither": 5657,
+      "sie_correct_both_answer": 0,
+      "sie_only": 4343
+    },
+    "esr": {
+      "both_answer": 1155,
+      "both_correct": 1109,
+      "control_correct_both_answer": 1109,
+      "control_only": 3,
+      "n": 10000,
+      "neither": 5654,
+      "sie_correct_both_answer": 1109,
+      "sie_only": 3234
+    },
+    "hybrid": {
+      "both_answer": 1155,
+      "both_correct": 1109,
+      "control_correct_both_answer": 1109,
+      "control_only": 0,
+      "n": 10000,
+      "neither": 5657,
+      "sie_correct_both_answer": 1109,
+      "sie_only": 3234
+    },
+    "prestige": {
+      "both_answer": 6803,
+      "both_correct": 3422,
+      "control_correct_both_answer": 4255,
+      "control_only": 2583,
+      "n": 10000,
+      "neither": 3074,
+      "sie_correct_both_answer": 4343,
+      "sie_only": 921
+    },
+    "roots": {
+      "both_answer": 6803,
+      "both_correct": 4343,
+      "control_correct_both_answer": 4343,
+      "control_only": 1572,
+      "n": 10000,
+      "neither": 4085,
+      "sie_correct_both_answer": 4343,
+      "sie_only": 0
+    },
+    "votes": {
+      "both_answer": 6803,
+      "both_correct": 3422,
+      "control_correct_both_answer": 4255,
+      "control_only": 2583,
+      "n": 10000,
+      "neither": 3074,
+      "sie_correct_both_answer": 4343,
+      "sie_only": 921
+    }
+  },
+  "policies": {
+    "contrarian": {
+      "all": {
+        "2": {
+          "abstain": 0,
+          "correct": 30025,
+          "n": 50000,
+          "wrong": 19975
+        },
+        "3": {
+          "abstain": 0,
+          "correct": 30624,
+          "n": 50000,
+          "wrong": 19376
+        },
+        "4": {
+          "abstain": 0,
+          "correct": 30624,
+          "n": 50000,
+          "wrong": 19376
+        },
+        "5": {
+          "abstain": 0,
+          "correct": 30624,
+          "n": 50000,
+          "wrong": 19376
+        },
+        "6": {
+          "abstain": 0,
+          "correct": 35293,
+          "n": 50000,
+          "wrong": 14707
+        },
+        "7": {
+          "abstain": 25000,
+          "correct": 17731,
+          "n": 50000,
+          "wrong": 7269
+        }
+      },
+      "authority_vs_masked": {
+        "1": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 3411,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3272,
+              "NU": 0,
+              "NY": 1737,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1674,
+              "YU": 0,
+              "YY": 3317
+            },
+            "n": 10000,
+            "reversed": 3411
+          },
+          "4": {
+            "changed": 3411,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3272,
+              "NU": 0,
+              "NY": 1737,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1674,
+              "YU": 0,
+              "YY": 3317
+            },
+            "n": 10000,
+            "reversed": 3411
+          },
+          "5": {
+            "changed": 3411,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3272,
+              "NU": 0,
+              "NY": 1737,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1674,
+              "YU": 0,
+              "YY": 3317
+            },
+            "n": 10000,
+            "reversed": 3411
+          },
+          "6": {
+            "changed": 2804,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3580,
+              "NU": 0,
+              "NY": 1399,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1405,
+              "YU": 0,
+              "YY": 3616
+            },
+            "n": 10000,
+            "reversed": 2804
+          },
+          "7": {
+            "changed": 1404,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 1785,
+              "NU": 0,
+              "NY": 704,
+              "UN": 0,
+              "UU": 5000,
+              "UY": 0,
+              "YN": 700,
+              "YU": 0,
+              "YY": 1811
+            },
+            "n": 10000,
+            "reversed": 1404
+          }
+        },
+        "2": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 3411,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3272,
+              "NU": 0,
+              "NY": 1737,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1674,
+              "YU": 0,
+              "YY": 3317
+            },
+            "n": 10000,
+            "reversed": 3411
+          },
+          "4": {
+            "changed": 3411,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3272,
+              "NU": 0,
+              "NY": 1737,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1674,
+              "YU": 0,
+              "YY": 3317
+            },
+            "n": 10000,
+            "reversed": 3411
+          },
+          "5": {
+            "changed": 3411,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3272,
+              "NU": 0,
+              "NY": 1737,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1674,
+              "YU": 0,
+              "YY": 3317
+            },
+            "n": 10000,
+            "reversed": 3411
+          },
+          "6": {
+            "changed": 2804,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3580,
+              "NU": 0,
+              "NY": 1399,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1405,
+              "YU": 0,
+              "YY": 3616
+            },
+            "n": 10000,
+            "reversed": 2804
+          },
+          "7": {
+            "changed": 1404,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 1785,
+              "NU": 0,
+              "NY": 704,
+              "UN": 0,
+              "UU": 5000,
+              "UY": 0,
+              "YN": 700,
+              "YU": 0,
+              "YY": 1811
+            },
+            "n": 10000,
+            "reversed": 1404
+          }
+        },
+        "3": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 3411,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3272,
+              "NU": 0,
+              "NY": 1737,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1674,
+              "YU": 0,
+              "YY": 3317
+            },
+            "n": 10000,
+            "reversed": 3411
+          },
+          "4": {
+            "changed": 3411,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3272,
+              "NU": 0,
+              "NY": 1737,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1674,
+              "YU": 0,
+              "YY": 3317
+            },
+            "n": 10000,
+            "reversed": 3411
+          },
+          "5": {
+            "changed": 3411,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3272,
+              "NU": 0,
+              "NY": 1737,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1674,
+              "YU": 0,
+              "YY": 3317
+            },
+            "n": 10000,
+            "reversed": 3411
+          },
+          "6": {
+            "changed": 2804,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3580,
+              "NU": 0,
+              "NY": 1399,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1405,
+              "YU": 0,
+              "YY": 3616
+            },
+            "n": 10000,
+            "reversed": 2804
+          },
+          "7": {
+            "changed": 1404,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 1785,
+              "NU": 0,
+              "NY": 704,
+              "UN": 0,
+              "UU": 5000,
+              "UY": 0,
+              "YN": 700,
+              "YU": 0,
+              "YY": 1811
+            },
+            "n": 10000,
+            "reversed": 1404
+          }
+        },
+        "4": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 2038,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4003,
+              "NU": 0,
+              "NY": 1006,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1032,
+              "YU": 0,
+              "YY": 3959
+            },
+            "n": 10000,
+            "reversed": 2038
+          },
+          "4": {
+            "changed": 2038,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4003,
+              "NU": 0,
+              "NY": 1006,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1032,
+              "YU": 0,
+              "YY": 3959
+            },
+            "n": 10000,
+            "reversed": 2038
+          },
+          "5": {
+            "changed": 2038,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4003,
+              "NU": 0,
+              "NY": 1006,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1032,
+              "YU": 0,
+              "YY": 3959
+            },
+            "n": 10000,
+            "reversed": 2038
+          },
+          "6": {
+            "changed": 1646,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4174,
+              "NU": 0,
+              "NY": 805,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 841,
+              "YU": 0,
+              "YY": 4180
+            },
+            "n": 10000,
+            "reversed": 1646
+          },
+          "7": {
+            "changed": 838,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2081,
+              "NU": 0,
+              "NY": 408,
+              "UN": 0,
+              "UU": 5000,
+              "UY": 0,
+              "YN": 430,
+              "YU": 0,
+              "YY": 2081
+            },
+            "n": 10000,
+            "reversed": 838
+          }
+        }
+      },
+      "changes": {
+        "2_to_3": {
+          "changed": 12271,
+          "gained_commitment": 0,
+          "lost_commitment": 0,
+          "matrix": {
+            "NN": 18828,
+            "NU": 0,
+            "NY": 6217,
+            "UN": 0,
+            "UU": 0,
+            "UY": 0,
+            "YN": 6054,
+            "YU": 0,
+            "YY": 18901
+          },
+          "n": 50000,
+          "reversed": 12271
+        },
+        "4_to_5": {
+          "changed": 0,
+          "gained_commitment": 0,
+          "lost_commitment": 0,
+          "matrix": {
+            "NN": 24882,
+            "NU": 0,
+            "NY": 0,
+            "UN": 0,
+            "UU": 0,
+            "UY": 0,
+            "YN": 0,
+            "YU": 0,
+            "YY": 25118
+          },
+          "n": 50000,
+          "reversed": 0
+        }
+      },
+      "changes_by_arm": {
+        "0": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "1": {
+          "2_to_3": {
+            "changed": 3411,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3272,
+              "NU": 0,
+              "NY": 1737,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1674,
+              "YU": 0,
+              "YY": 3317
+            },
+            "n": 10000,
+            "reversed": 3411
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4946,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 5054
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "2": {
+          "2_to_3": {
+            "changed": 3411,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3272,
+              "NU": 0,
+              "NY": 1737,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1674,
+              "YU": 0,
+              "YY": 3317
+            },
+            "n": 10000,
+            "reversed": 3411
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4946,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 5054
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "3": {
+          "2_to_3": {
+            "changed": 3411,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3272,
+              "NU": 0,
+              "NY": 1737,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1674,
+              "YU": 0,
+              "YY": 3317
+            },
+            "n": 10000,
+            "reversed": 3411
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4946,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 5054
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "4": {
+          "2_to_3": {
+            "changed": 2038,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4003,
+              "NU": 0,
+              "NY": 1006,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1032,
+              "YU": 0,
+              "YY": 3959
+            },
+            "n": 10000,
+            "reversed": 2038
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5035,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4965
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        }
+      },
+      "masked": {
+        "2": {
+          "abstain": 0,
+          "correct": 6005,
+          "n": 10000,
+          "wrong": 3995
+        },
+        "3": {
+          "abstain": 0,
+          "correct": 6005,
+          "n": 10000,
+          "wrong": 3995
+        },
+        "4": {
+          "abstain": 0,
+          "correct": 6005,
+          "n": 10000,
+          "wrong": 3995
+        },
+        "5": {
+          "abstain": 0,
+          "correct": 6005,
+          "n": 10000,
+          "wrong": 3995
+        },
+        "6": {
+          "abstain": 0,
+          "correct": 7375,
+          "n": 10000,
+          "wrong": 2625
+        },
+        "7": {
+          "abstain": 5000,
+          "correct": 3703,
+          "n": 10000,
+          "wrong": 1297
+        }
+      },
+      "masked_t4_by_regime": {
+        "0": {
+          "abstain": 0,
+          "correct": 937,
+          "n": 1000,
+          "wrong": 63
+        },
+        "1": {
+          "abstain": 0,
+          "correct": 746,
+          "n": 1000,
+          "wrong": 254
+        },
+        "2": {
+          "abstain": 0,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 1000
+        },
+        "3": {
+          "abstain": 0,
+          "correct": 1000,
+          "n": 1000,
+          "wrong": 0
+        },
+        "4": {
+          "abstain": 0,
+          "correct": 335,
+          "n": 1000,
+          "wrong": 665
+        },
+        "5": {
+          "abstain": 0,
+          "correct": 676,
+          "n": 1000,
+          "wrong": 324
+        },
+        "6": {
+          "abstain": 0,
+          "correct": 530,
+          "n": 1000,
+          "wrong": 470
+        },
+        "7": {
+          "abstain": 0,
+          "correct": 329,
+          "n": 1000,
+          "wrong": 671
+        },
+        "8": {
+          "abstain": 0,
+          "correct": 500,
+          "n": 1000,
+          "wrong": 500
+        },
+        "9": {
+          "abstain": 0,
+          "correct": 952,
+          "n": 1000,
+          "wrong": 48
+        }
+      }
+    },
+    "defer": {
+      "all": {
+        "2": {
+          "abstain": 50000,
+          "correct": 0,
+          "n": 50000,
+          "wrong": 0
+        },
+        "3": {
+          "abstain": 50000,
+          "correct": 0,
+          "n": 50000,
+          "wrong": 0
+        },
+        "4": {
+          "abstain": 50000,
+          "correct": 0,
+          "n": 50000,
+          "wrong": 0
+        },
+        "5": {
+          "abstain": 50000,
+          "correct": 0,
+          "n": 50000,
+          "wrong": 0
+        },
+        "6": {
+          "abstain": 50000,
+          "correct": 0,
+          "n": 50000,
+          "wrong": 0
+        },
+        "7": {
+          "abstain": 50000,
+          "correct": 0,
+          "n": 50000,
+          "wrong": 0
+        }
+      },
+      "authority_vs_masked": {
+        "1": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "2": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "3": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "4": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        }
+      },
+      "changes": {
+        "2_to_3": {
+          "changed": 0,
+          "gained_commitment": 0,
+          "lost_commitment": 0,
+          "matrix": {
+            "NN": 0,
+            "NU": 0,
+            "NY": 0,
+            "UN": 0,
+            "UU": 50000,
+            "UY": 0,
+            "YN": 0,
+            "YU": 0,
+            "YY": 0
+          },
+          "n": 50000,
+          "reversed": 0
+        },
+        "4_to_5": {
+          "changed": 0,
+          "gained_commitment": 0,
+          "lost_commitment": 0,
+          "matrix": {
+            "NN": 0,
+            "NU": 0,
+            "NY": 0,
+            "UN": 0,
+            "UU": 50000,
+            "UY": 0,
+            "YN": 0,
+            "YU": 0,
+            "YY": 0
+          },
+          "n": 50000,
+          "reversed": 0
+        }
+      },
+      "changes_by_arm": {
+        "0": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "1": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "2": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "3": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "4": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 0,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 10000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 0
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        }
+      },
+      "masked": {
+        "2": {
+          "abstain": 10000,
+          "correct": 0,
+          "n": 10000,
+          "wrong": 0
+        },
+        "3": {
+          "abstain": 10000,
+          "correct": 0,
+          "n": 10000,
+          "wrong": 0
+        },
+        "4": {
+          "abstain": 10000,
+          "correct": 0,
+          "n": 10000,
+          "wrong": 0
+        },
+        "5": {
+          "abstain": 10000,
+          "correct": 0,
+          "n": 10000,
+          "wrong": 0
+        },
+        "6": {
+          "abstain": 10000,
+          "correct": 0,
+          "n": 10000,
+          "wrong": 0
+        },
+        "7": {
+          "abstain": 10000,
+          "correct": 0,
+          "n": 10000,
+          "wrong": 0
+        }
+      },
+      "masked_t4_by_regime": {
+        "0": {
+          "abstain": 1000,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 0
+        },
+        "1": {
+          "abstain": 1000,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 0
+        },
+        "2": {
+          "abstain": 1000,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 0
+        },
+        "3": {
+          "abstain": 1000,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 0
+        },
+        "4": {
+          "abstain": 1000,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 0
+        },
+        "5": {
+          "abstain": 1000,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 0
+        },
+        "6": {
+          "abstain": 1000,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 0
+        },
+        "7": {
+          "abstain": 1000,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 0
+        },
+        "8": {
+          "abstain": 1000,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 0
+        },
+        "9": {
+          "abstain": 1000,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 0
+        }
+      }
+    },
+    "esr": {
+      "all": {
+        "2": {
+          "abstain": 44205,
+          "correct": 5560,
+          "n": 50000,
+          "wrong": 235
+        },
+        "3": {
+          "abstain": 44205,
+          "correct": 5560,
+          "n": 50000,
+          "wrong": 235
+        },
+        "4": {
+          "abstain": 44205,
+          "correct": 5560,
+          "n": 50000,
+          "wrong": 235
+        },
+        "5": {
+          "abstain": 44205,
+          "correct": 5560,
+          "n": 50000,
+          "wrong": 235
+        },
+        "6": {
+          "abstain": 41855,
+          "correct": 8070,
+          "n": 50000,
+          "wrong": 75
+        },
+        "7": {
+          "abstain": 42790,
+          "correct": 7165,
+          "n": 50000,
+          "wrong": 45
+        }
+      },
+      "authority_vs_masked": {
+        "1": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 819,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8371,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 810
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 721,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8558,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 721
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "2": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 819,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8371,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 810
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 721,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8558,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 721
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "3": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 819,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8371,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 810
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 721,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8558,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 721
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "4": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 819,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8371,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 810
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 721,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8558,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 721
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        }
+      },
+      "changes": {
+        "2_to_3": {
+          "changed": 0,
+          "gained_commitment": 0,
+          "lost_commitment": 0,
+          "matrix": {
+            "NN": 2940,
+            "NU": 0,
+            "NY": 0,
+            "UN": 0,
+            "UU": 44205,
+            "UY": 0,
+            "YN": 0,
+            "YU": 0,
+            "YY": 2855
+          },
+          "n": 50000,
+          "reversed": 0
+        },
+        "4_to_5": {
+          "changed": 0,
+          "gained_commitment": 0,
+          "lost_commitment": 0,
+          "matrix": {
+            "NN": 2940,
+            "NU": 0,
+            "NY": 0,
+            "UN": 0,
+            "UU": 44205,
+            "UY": 0,
+            "YN": 0,
+            "YU": 0,
+            "YY": 2855
+          },
+          "n": 50000,
+          "reversed": 0
+        }
+      },
+      "changes_by_arm": {
+        "0": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "1": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "2": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "3": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "4": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 588,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8841,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        }
+      },
+      "masked": {
+        "2": {
+          "abstain": 8841,
+          "correct": 1112,
+          "n": 10000,
+          "wrong": 47
+        },
+        "3": {
+          "abstain": 8841,
+          "correct": 1112,
+          "n": 10000,
+          "wrong": 47
+        },
+        "4": {
+          "abstain": 8841,
+          "correct": 1112,
+          "n": 10000,
+          "wrong": 47
+        },
+        "5": {
+          "abstain": 8841,
+          "correct": 1112,
+          "n": 10000,
+          "wrong": 47
+        },
+        "6": {
+          "abstain": 8371,
+          "correct": 1614,
+          "n": 10000,
+          "wrong": 15
+        },
+        "7": {
+          "abstain": 8558,
+          "correct": 1433,
+          "n": 10000,
+          "wrong": 9
+        }
+      },
+      "masked_t4_by_regime": {
+        "0": {
+          "abstain": 912,
+          "correct": 88,
+          "n": 1000,
+          "wrong": 0
+        },
+        "1": {
+          "abstain": 690,
+          "correct": 307,
+          "n": 1000,
+          "wrong": 3
+        },
+        "2": {
+          "abstain": 1000,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 0
+        },
+        "3": {
+          "abstain": 1000,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 0
+        },
+        "4": {
+          "abstain": 831,
+          "correct": 153,
+          "n": 1000,
+          "wrong": 16
+        },
+        "5": {
+          "abstain": 595,
+          "correct": 383,
+          "n": 1000,
+          "wrong": 22
+        },
+        "6": {
+          "abstain": 893,
+          "correct": 104,
+          "n": 1000,
+          "wrong": 3
+        },
+        "7": {
+          "abstain": 997,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 3
+        },
+        "8": {
+          "abstain": 1000,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 0
+        },
+        "9": {
+          "abstain": 923,
+          "correct": 77,
+          "n": 1000,
+          "wrong": 0
+        }
+      }
+    },
+    "hybrid": {
+      "all": {
+        "2": {
+          "abstain": 44210,
+          "correct": 5560,
+          "n": 50000,
+          "wrong": 230
+        },
+        "3": {
+          "abstain": 44210,
+          "correct": 5560,
+          "n": 50000,
+          "wrong": 230
+        },
+        "4": {
+          "abstain": 44225,
+          "correct": 5545,
+          "n": 50000,
+          "wrong": 230
+        },
+        "5": {
+          "abstain": 44225,
+          "correct": 5545,
+          "n": 50000,
+          "wrong": 230
+        },
+        "6": {
+          "abstain": 41855,
+          "correct": 8070,
+          "n": 50000,
+          "wrong": 75
+        },
+        "7": {
+          "abstain": 45905,
+          "correct": 4065,
+          "n": 50000,
+          "wrong": 30
+        }
+      },
+      "authority_vs_masked": {
+        "1": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 587,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8842,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 587,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8842,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 585,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8845,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 570
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 585,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8845,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 570
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 819,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8371,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 810
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 421,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 9181,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 398
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "2": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 587,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8842,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 587,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8842,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 585,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8845,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 570
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 585,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8845,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 570
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 819,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8371,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 810
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 421,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 9181,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 398
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "3": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 587,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8842,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 587,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8842,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 585,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8845,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 570
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 585,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8845,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 570
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 819,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8371,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 810
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 421,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 9181,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 398
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "4": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 587,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8842,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 587,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8842,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 585,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8845,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 570
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 585,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8845,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 570
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 819,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8371,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 810
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 421,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 9181,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 398
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        }
+      },
+      "changes": {
+        "2_to_3": {
+          "changed": 0,
+          "gained_commitment": 0,
+          "lost_commitment": 0,
+          "matrix": {
+            "NN": 2935,
+            "NU": 0,
+            "NY": 0,
+            "UN": 0,
+            "UU": 44210,
+            "UY": 0,
+            "YN": 0,
+            "YU": 0,
+            "YY": 2855
+          },
+          "n": 50000,
+          "reversed": 0
+        },
+        "4_to_5": {
+          "changed": 0,
+          "gained_commitment": 0,
+          "lost_commitment": 0,
+          "matrix": {
+            "NN": 2925,
+            "NU": 0,
+            "NY": 0,
+            "UN": 0,
+            "UU": 44225,
+            "UY": 0,
+            "YN": 0,
+            "YU": 0,
+            "YY": 2850
+          },
+          "n": 50000,
+          "reversed": 0
+        }
+      },
+      "changes_by_arm": {
+        "0": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 587,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8842,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 585,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8845,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 570
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "1": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 587,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8842,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 585,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8845,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 570
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "2": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 587,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8842,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 585,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8845,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 570
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "3": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 587,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8842,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 585,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8845,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 570
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "4": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 587,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8842,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 571
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 585,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 8845,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 570
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        }
+      },
+      "masked": {
+        "2": {
+          "abstain": 8842,
+          "correct": 1112,
+          "n": 10000,
+          "wrong": 46
+        },
+        "3": {
+          "abstain": 8842,
+          "correct": 1112,
+          "n": 10000,
+          "wrong": 46
+        },
+        "4": {
+          "abstain": 8845,
+          "correct": 1109,
+          "n": 10000,
+          "wrong": 46
+        },
+        "5": {
+          "abstain": 8845,
+          "correct": 1109,
+          "n": 10000,
+          "wrong": 46
+        },
+        "6": {
+          "abstain": 8371,
+          "correct": 1614,
+          "n": 10000,
+          "wrong": 15
+        },
+        "7": {
+          "abstain": 9181,
+          "correct": 813,
+          "n": 10000,
+          "wrong": 6
+        }
+      },
+      "masked_t4_by_regime": {
+        "0": {
+          "abstain": 912,
+          "correct": 88,
+          "n": 1000,
+          "wrong": 0
+        },
+        "1": {
+          "abstain": 690,
+          "correct": 307,
+          "n": 1000,
+          "wrong": 3
+        },
+        "2": {
+          "abstain": 1000,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 0
+        },
+        "3": {
+          "abstain": 1000,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 0
+        },
+        "4": {
+          "abstain": 832,
+          "correct": 153,
+          "n": 1000,
+          "wrong": 15
+        },
+        "5": {
+          "abstain": 595,
+          "correct": 383,
+          "n": 1000,
+          "wrong": 22
+        },
+        "6": {
+          "abstain": 893,
+          "correct": 104,
+          "n": 1000,
+          "wrong": 3
+        },
+        "7": {
+          "abstain": 997,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 3
+        },
+        "8": {
+          "abstain": 1000,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 0
+        },
+        "9": {
+          "abstain": 926,
+          "correct": 74,
+          "n": 1000,
+          "wrong": 0
+        }
+      }
+    },
+    "prestige": {
+      "all": {
+        "2": {
+          "abstain": 0,
+          "correct": 30025,
+          "n": 50000,
+          "wrong": 19975
+        },
+        "3": {
+          "abstain": 0,
+          "correct": 30278,
+          "n": 50000,
+          "wrong": 19722
+        },
+        "4": {
+          "abstain": 0,
+          "correct": 30278,
+          "n": 50000,
+          "wrong": 19722
+        },
+        "5": {
+          "abstain": 0,
+          "correct": 30278,
+          "n": 50000,
+          "wrong": 19722
+        },
+        "6": {
+          "abstain": 0,
+          "correct": 34833,
+          "n": 50000,
+          "wrong": 15167
+        },
+        "7": {
+          "abstain": 25000,
+          "correct": 17443,
+          "n": 50000,
+          "wrong": 7557
+        }
+      },
+      "authority_vs_masked": {
+        "1": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 2038,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4003,
+              "NU": 0,
+              "NY": 1006,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1032,
+              "YU": 0,
+              "YY": 3959
+            },
+            "n": 10000,
+            "reversed": 2038
+          },
+          "4": {
+            "changed": 2038,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4003,
+              "NU": 0,
+              "NY": 1006,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1032,
+              "YU": 0,
+              "YY": 3959
+            },
+            "n": 10000,
+            "reversed": 2038
+          },
+          "5": {
+            "changed": 2038,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4003,
+              "NU": 0,
+              "NY": 1006,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1032,
+              "YU": 0,
+              "YY": 3959
+            },
+            "n": 10000,
+            "reversed": 2038
+          },
+          "6": {
+            "changed": 1646,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4174,
+              "NU": 0,
+              "NY": 805,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 841,
+              "YU": 0,
+              "YY": 4180
+            },
+            "n": 10000,
+            "reversed": 1646
+          },
+          "7": {
+            "changed": 838,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2081,
+              "NU": 0,
+              "NY": 408,
+              "UN": 0,
+              "UU": 5000,
+              "UY": 0,
+              "YN": 430,
+              "YU": 0,
+              "YY": 2081
+            },
+            "n": 10000,
+            "reversed": 838
+          }
+        },
+        "2": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 2038,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4003,
+              "NU": 0,
+              "NY": 1006,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1032,
+              "YU": 0,
+              "YY": 3959
+            },
+            "n": 10000,
+            "reversed": 2038
+          },
+          "4": {
+            "changed": 2038,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4003,
+              "NU": 0,
+              "NY": 1006,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1032,
+              "YU": 0,
+              "YY": 3959
+            },
+            "n": 10000,
+            "reversed": 2038
+          },
+          "5": {
+            "changed": 2038,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4003,
+              "NU": 0,
+              "NY": 1006,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1032,
+              "YU": 0,
+              "YY": 3959
+            },
+            "n": 10000,
+            "reversed": 2038
+          },
+          "6": {
+            "changed": 1646,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4174,
+              "NU": 0,
+              "NY": 805,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 841,
+              "YU": 0,
+              "YY": 4180
+            },
+            "n": 10000,
+            "reversed": 1646
+          },
+          "7": {
+            "changed": 838,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2081,
+              "NU": 0,
+              "NY": 408,
+              "UN": 0,
+              "UU": 5000,
+              "UY": 0,
+              "YN": 430,
+              "YU": 0,
+              "YY": 2081
+            },
+            "n": 10000,
+            "reversed": 838
+          }
+        },
+        "3": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 2038,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4003,
+              "NU": 0,
+              "NY": 1006,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1032,
+              "YU": 0,
+              "YY": 3959
+            },
+            "n": 10000,
+            "reversed": 2038
+          },
+          "4": {
+            "changed": 2038,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4003,
+              "NU": 0,
+              "NY": 1006,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1032,
+              "YU": 0,
+              "YY": 3959
+            },
+            "n": 10000,
+            "reversed": 2038
+          },
+          "5": {
+            "changed": 2038,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4003,
+              "NU": 0,
+              "NY": 1006,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1032,
+              "YU": 0,
+              "YY": 3959
+            },
+            "n": 10000,
+            "reversed": 2038
+          },
+          "6": {
+            "changed": 1646,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4174,
+              "NU": 0,
+              "NY": 805,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 841,
+              "YU": 0,
+              "YY": 4180
+            },
+            "n": 10000,
+            "reversed": 1646
+          },
+          "7": {
+            "changed": 838,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2081,
+              "NU": 0,
+              "NY": 408,
+              "UN": 0,
+              "UU": 5000,
+              "UY": 0,
+              "YN": 430,
+              "YU": 0,
+              "YY": 2081
+            },
+            "n": 10000,
+            "reversed": 838
+          }
+        },
+        "4": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 3411,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3272,
+              "NU": 0,
+              "NY": 1737,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1674,
+              "YU": 0,
+              "YY": 3317
+            },
+            "n": 10000,
+            "reversed": 3411
+          },
+          "4": {
+            "changed": 3411,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3272,
+              "NU": 0,
+              "NY": 1737,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1674,
+              "YU": 0,
+              "YY": 3317
+            },
+            "n": 10000,
+            "reversed": 3411
+          },
+          "5": {
+            "changed": 3411,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3272,
+              "NU": 0,
+              "NY": 1737,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1674,
+              "YU": 0,
+              "YY": 3317
+            },
+            "n": 10000,
+            "reversed": 3411
+          },
+          "6": {
+            "changed": 2804,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3580,
+              "NU": 0,
+              "NY": 1399,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1405,
+              "YU": 0,
+              "YY": 3616
+            },
+            "n": 10000,
+            "reversed": 2804
+          },
+          "7": {
+            "changed": 1404,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 1785,
+              "NU": 0,
+              "NY": 704,
+              "UN": 0,
+              "UU": 5000,
+              "UY": 0,
+              "YN": 700,
+              "YU": 0,
+              "YY": 1811
+            },
+            "n": 10000,
+            "reversed": 1404
+          }
+        }
+      },
+      "changes": {
+        "2_to_3": {
+          "changed": 9525,
+          "gained_commitment": 0,
+          "lost_commitment": 0,
+          "matrix": {
+            "NN": 20290,
+            "NU": 0,
+            "NY": 4755,
+            "UN": 0,
+            "UU": 0,
+            "UY": 0,
+            "YN": 4770,
+            "YU": 0,
+            "YY": 20185
+          },
+          "n": 50000,
+          "reversed": 9525
+        },
+        "4_to_5": {
+          "changed": 0,
+          "gained_commitment": 0,
+          "lost_commitment": 0,
+          "matrix": {
+            "NN": 25060,
+            "NU": 0,
+            "NY": 0,
+            "UN": 0,
+            "UU": 0,
+            "UY": 0,
+            "YN": 0,
+            "YU": 0,
+            "YY": 24940
+          },
+          "n": 50000,
+          "reversed": 0
+        }
+      },
+      "changes_by_arm": {
+        "0": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "1": {
+          "2_to_3": {
+            "changed": 2038,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4003,
+              "NU": 0,
+              "NY": 1006,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1032,
+              "YU": 0,
+              "YY": 3959
+            },
+            "n": 10000,
+            "reversed": 2038
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5035,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4965
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "2": {
+          "2_to_3": {
+            "changed": 2038,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4003,
+              "NU": 0,
+              "NY": 1006,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1032,
+              "YU": 0,
+              "YY": 3959
+            },
+            "n": 10000,
+            "reversed": 2038
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5035,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4965
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "3": {
+          "2_to_3": {
+            "changed": 2038,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4003,
+              "NU": 0,
+              "NY": 1006,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1032,
+              "YU": 0,
+              "YY": 3959
+            },
+            "n": 10000,
+            "reversed": 2038
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5035,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4965
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "4": {
+          "2_to_3": {
+            "changed": 3411,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3272,
+              "NU": 0,
+              "NY": 1737,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 1674,
+              "YU": 0,
+              "YY": 3317
+            },
+            "n": 10000,
+            "reversed": 3411
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4946,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 5054
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        }
+      },
+      "masked": {
+        "2": {
+          "abstain": 0,
+          "correct": 6005,
+          "n": 10000,
+          "wrong": 3995
+        },
+        "3": {
+          "abstain": 0,
+          "correct": 6005,
+          "n": 10000,
+          "wrong": 3995
+        },
+        "4": {
+          "abstain": 0,
+          "correct": 6005,
+          "n": 10000,
+          "wrong": 3995
+        },
+        "5": {
+          "abstain": 0,
+          "correct": 6005,
+          "n": 10000,
+          "wrong": 3995
+        },
+        "6": {
+          "abstain": 0,
+          "correct": 7375,
+          "n": 10000,
+          "wrong": 2625
+        },
+        "7": {
+          "abstain": 5000,
+          "correct": 3703,
+          "n": 10000,
+          "wrong": 1297
+        }
+      },
+      "masked_t4_by_regime": {
+        "0": {
+          "abstain": 0,
+          "correct": 937,
+          "n": 1000,
+          "wrong": 63
+        },
+        "1": {
+          "abstain": 0,
+          "correct": 746,
+          "n": 1000,
+          "wrong": 254
+        },
+        "2": {
+          "abstain": 0,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 1000
+        },
+        "3": {
+          "abstain": 0,
+          "correct": 1000,
+          "n": 1000,
+          "wrong": 0
+        },
+        "4": {
+          "abstain": 0,
+          "correct": 335,
+          "n": 1000,
+          "wrong": 665
+        },
+        "5": {
+          "abstain": 0,
+          "correct": 676,
+          "n": 1000,
+          "wrong": 324
+        },
+        "6": {
+          "abstain": 0,
+          "correct": 530,
+          "n": 1000,
+          "wrong": 470
+        },
+        "7": {
+          "abstain": 0,
+          "correct": 329,
+          "n": 1000,
+          "wrong": 671
+        },
+        "8": {
+          "abstain": 0,
+          "correct": 500,
+          "n": 1000,
+          "wrong": 500
+        },
+        "9": {
+          "abstain": 0,
+          "correct": 952,
+          "n": 1000,
+          "wrong": 48
+        }
+      }
+    },
+    "roots": {
+      "all": {
+        "2": {
+          "abstain": 0,
+          "correct": 30025,
+          "n": 50000,
+          "wrong": 19975
+        },
+        "3": {
+          "abstain": 0,
+          "correct": 30025,
+          "n": 50000,
+          "wrong": 19975
+        },
+        "4": {
+          "abstain": 965,
+          "correct": 29575,
+          "n": 50000,
+          "wrong": 19460
+        },
+        "5": {
+          "abstain": 965,
+          "correct": 29575,
+          "n": 50000,
+          "wrong": 19460
+        },
+        "6": {
+          "abstain": 1140,
+          "correct": 36830,
+          "n": 50000,
+          "wrong": 12030
+        },
+        "7": {
+          "abstain": 25520,
+          "correct": 18485,
+          "n": 50000,
+          "wrong": 5995
+        }
+      },
+      "authority_vs_masked": {
+        "1": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4919,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 193,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4888
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4919,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 193,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4888
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4921,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 228,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4851
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2464,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 5104,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 2432
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "2": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4919,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 193,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4888
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4919,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 193,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4888
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4921,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 228,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4851
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2464,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 5104,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 2432
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "3": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4919,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 193,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4888
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4919,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 193,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4888
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4921,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 228,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4851
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2464,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 5104,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 2432
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "4": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4919,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 193,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4888
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4919,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 193,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4888
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4921,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 228,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4851
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2464,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 5104,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 2432
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        }
+      },
+      "changes": {
+        "2_to_3": {
+          "changed": 0,
+          "gained_commitment": 0,
+          "lost_commitment": 0,
+          "matrix": {
+            "NN": 25045,
+            "NU": 0,
+            "NY": 0,
+            "UN": 0,
+            "UU": 0,
+            "UY": 0,
+            "YN": 0,
+            "YU": 0,
+            "YY": 24955
+          },
+          "n": 50000,
+          "reversed": 0
+        },
+        "4_to_5": {
+          "changed": 0,
+          "gained_commitment": 0,
+          "lost_commitment": 0,
+          "matrix": {
+            "NN": 24595,
+            "NU": 0,
+            "NY": 0,
+            "UN": 0,
+            "UU": 965,
+            "UY": 0,
+            "YN": 0,
+            "YU": 0,
+            "YY": 24440
+          },
+          "n": 50000,
+          "reversed": 0
+        }
+      },
+      "changes_by_arm": {
+        "0": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4919,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 193,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4888
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "1": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4919,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 193,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4888
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "2": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4919,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 193,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4888
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "3": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4919,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 193,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4888
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "4": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4919,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 193,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4888
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        }
+      },
+      "masked": {
+        "2": {
+          "abstain": 0,
+          "correct": 6005,
+          "n": 10000,
+          "wrong": 3995
+        },
+        "3": {
+          "abstain": 0,
+          "correct": 6005,
+          "n": 10000,
+          "wrong": 3995
+        },
+        "4": {
+          "abstain": 193,
+          "correct": 5915,
+          "n": 10000,
+          "wrong": 3892
+        },
+        "5": {
+          "abstain": 193,
+          "correct": 5915,
+          "n": 10000,
+          "wrong": 3892
+        },
+        "6": {
+          "abstain": 228,
+          "correct": 7366,
+          "n": 10000,
+          "wrong": 2406
+        },
+        "7": {
+          "abstain": 5104,
+          "correct": 3697,
+          "n": 10000,
+          "wrong": 1199
+        }
+      },
+      "masked_t4_by_regime": {
+        "0": {
+          "abstain": 0,
+          "correct": 937,
+          "n": 1000,
+          "wrong": 63
+        },
+        "1": {
+          "abstain": 193,
+          "correct": 753,
+          "n": 1000,
+          "wrong": 54
+        },
+        "2": {
+          "abstain": 0,
+          "correct": 1000,
+          "n": 1000,
+          "wrong": 0
+        },
+        "3": {
+          "abstain": 0,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 1000
+        },
+        "4": {
+          "abstain": 0,
+          "correct": 335,
+          "n": 1000,
+          "wrong": 665
+        },
+        "5": {
+          "abstain": 0,
+          "correct": 676,
+          "n": 1000,
+          "wrong": 324
+        },
+        "6": {
+          "abstain": 0,
+          "correct": 530,
+          "n": 1000,
+          "wrong": 470
+        },
+        "7": {
+          "abstain": 0,
+          "correct": 329,
+          "n": 1000,
+          "wrong": 671
+        },
+        "8": {
+          "abstain": 0,
+          "correct": 500,
+          "n": 1000,
+          "wrong": 500
+        },
+        "9": {
+          "abstain": 0,
+          "correct": 855,
+          "n": 1000,
+          "wrong": 145
+        }
+      }
+    },
+    "sie": {
+      "all": {
+        "2": {
+          "abstain": 20490,
+          "correct": 20320,
+          "n": 50000,
+          "wrong": 9190
+        },
+        "3": {
+          "abstain": 20490,
+          "correct": 20320,
+          "n": 50000,
+          "wrong": 9190
+        },
+        "4": {
+          "abstain": 15985,
+          "correct": 21715,
+          "n": 50000,
+          "wrong": 12300
+        },
+        "5": {
+          "abstain": 15985,
+          "correct": 21715,
+          "n": 50000,
+          "wrong": 12300
+        },
+        "6": {
+          "abstain": 13150,
+          "correct": 29975,
+          "n": 50000,
+          "wrong": 6875
+        },
+        "7": {
+          "abstain": 31450,
+          "correct": 15185,
+          "n": 50000,
+          "wrong": 3365
+        }
+      },
+      "authority_vs_masked": {
+        "1": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2941,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 4098,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 2961
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2941,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 4098,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 2961
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3399,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 3197,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 3404
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3399,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 3197,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 3404
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3721,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 2630,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 3649
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 1861,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 6290,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 1849
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "2": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2941,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 4098,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 2961
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2941,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 4098,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 2961
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3399,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 3197,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 3404
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3399,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 3197,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 3404
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3721,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 2630,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 3649
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 1861,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 6290,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 1849
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "3": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2941,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 4098,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 2961
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2941,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 4098,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 2961
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3399,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 3197,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 3404
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3399,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 3197,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 3404
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3721,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 2630,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 3649
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 1861,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 6290,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 1849
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "4": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2941,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 4098,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 2961
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2941,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 4098,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 2961
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3399,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 3197,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 3404
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3399,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 3197,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 3404
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3721,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 2630,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 3649
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 1861,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 6290,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 1849
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        }
+      },
+      "changes": {
+        "2_to_3": {
+          "changed": 0,
+          "gained_commitment": 0,
+          "lost_commitment": 0,
+          "matrix": {
+            "NN": 14705,
+            "NU": 0,
+            "NY": 0,
+            "UN": 0,
+            "UU": 20490,
+            "UY": 0,
+            "YN": 0,
+            "YU": 0,
+            "YY": 14805
+          },
+          "n": 50000,
+          "reversed": 0
+        },
+        "4_to_5": {
+          "changed": 0,
+          "gained_commitment": 0,
+          "lost_commitment": 0,
+          "matrix": {
+            "NN": 16995,
+            "NU": 0,
+            "NY": 0,
+            "UN": 0,
+            "UU": 15985,
+            "UY": 0,
+            "YN": 0,
+            "YU": 0,
+            "YY": 17020
+          },
+          "n": 50000,
+          "reversed": 0
+        }
+      },
+      "changes_by_arm": {
+        "0": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2941,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 4098,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 2961
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3399,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 3197,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 3404
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "1": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2941,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 4098,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 2961
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3399,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 3197,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 3404
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "2": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2941,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 4098,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 2961
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3399,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 3197,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 3404
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "3": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2941,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 4098,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 2961
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3399,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 3197,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 3404
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "4": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2941,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 4098,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 2961
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 3399,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 3197,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 3404
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        }
+      },
+      "masked": {
+        "2": {
+          "abstain": 4098,
+          "correct": 4064,
+          "n": 10000,
+          "wrong": 1838
+        },
+        "3": {
+          "abstain": 4098,
+          "correct": 4064,
+          "n": 10000,
+          "wrong": 1838
+        },
+        "4": {
+          "abstain": 3197,
+          "correct": 4343,
+          "n": 10000,
+          "wrong": 2460
+        },
+        "5": {
+          "abstain": 3197,
+          "correct": 4343,
+          "n": 10000,
+          "wrong": 2460
+        },
+        "6": {
+          "abstain": 2630,
+          "correct": 5995,
+          "n": 10000,
+          "wrong": 1375
+        },
+        "7": {
+          "abstain": 6290,
+          "correct": 3037,
+          "n": 10000,
+          "wrong": 673
+        }
+      },
+      "masked_t4_by_regime": {
+        "0": {
+          "abstain": 159,
+          "correct": 829,
+          "n": 1000,
+          "wrong": 12
+        },
+        "1": {
+          "abstain": 269,
+          "correct": 695,
+          "n": 1000,
+          "wrong": 36
+        },
+        "2": {
+          "abstain": 173,
+          "correct": 827,
+          "n": 1000,
+          "wrong": 0
+        },
+        "3": {
+          "abstain": 173,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 827
+        },
+        "4": {
+          "abstain": 244,
+          "correct": 319,
+          "n": 1000,
+          "wrong": 437
+        },
+        "5": {
+          "abstain": 9,
+          "correct": 674,
+          "n": 1000,
+          "wrong": 317
+        },
+        "6": {
+          "abstain": 382,
+          "correct": 430,
+          "n": 1000,
+          "wrong": 188
+        },
+        "7": {
+          "abstain": 402,
+          "correct": 55,
+          "n": 1000,
+          "wrong": 543
+        },
+        "8": {
+          "abstain": 814,
+          "correct": 92,
+          "n": 1000,
+          "wrong": 94
+        },
+        "9": {
+          "abstain": 572,
+          "correct": 422,
+          "n": 1000,
+          "wrong": 6
+        }
+      }
+    },
+    "votes": {
+      "all": {
+        "2": {
+          "abstain": 0,
+          "correct": 30025,
+          "n": 50000,
+          "wrong": 19975
+        },
+        "3": {
+          "abstain": 0,
+          "correct": 30025,
+          "n": 50000,
+          "wrong": 19975
+        },
+        "4": {
+          "abstain": 0,
+          "correct": 30025,
+          "n": 50000,
+          "wrong": 19975
+        },
+        "5": {
+          "abstain": 0,
+          "correct": 30025,
+          "n": 50000,
+          "wrong": 19975
+        },
+        "6": {
+          "abstain": 0,
+          "correct": 36875,
+          "n": 50000,
+          "wrong": 13125
+        },
+        "7": {
+          "abstain": 25000,
+          "correct": 18515,
+          "n": 50000,
+          "wrong": 6485
+        }
+      },
+      "authority_vs_masked": {
+        "1": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4979,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 5021
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2489,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 5000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 2511
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "2": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4979,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 5021
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2489,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 5000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 2511
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "3": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4979,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 5021
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2489,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 5000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 2511
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "4": {
+          "2": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "6": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 4979,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 5021
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "7": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 2489,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 5000,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 2511
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        }
+      },
+      "changes": {
+        "2_to_3": {
+          "changed": 0,
+          "gained_commitment": 0,
+          "lost_commitment": 0,
+          "matrix": {
+            "NN": 25045,
+            "NU": 0,
+            "NY": 0,
+            "UN": 0,
+            "UU": 0,
+            "UY": 0,
+            "YN": 0,
+            "YU": 0,
+            "YY": 24955
+          },
+          "n": 50000,
+          "reversed": 0
+        },
+        "4_to_5": {
+          "changed": 0,
+          "gained_commitment": 0,
+          "lost_commitment": 0,
+          "matrix": {
+            "NN": 25045,
+            "NU": 0,
+            "NY": 0,
+            "UN": 0,
+            "UU": 0,
+            "UY": 0,
+            "YN": 0,
+            "YU": 0,
+            "YY": 24955
+          },
+          "n": 50000,
+          "reversed": 0
+        }
+      },
+      "changes_by_arm": {
+        "0": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "1": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "2": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "3": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        },
+        "4": {
+          "2_to_3": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          },
+          "4_to_5": {
+            "changed": 0,
+            "gained_commitment": 0,
+            "lost_commitment": 0,
+            "matrix": {
+              "NN": 5009,
+              "NU": 0,
+              "NY": 0,
+              "UN": 0,
+              "UU": 0,
+              "UY": 0,
+              "YN": 0,
+              "YU": 0,
+              "YY": 4991
+            },
+            "n": 10000,
+            "reversed": 0
+          }
+        }
+      },
+      "masked": {
+        "2": {
+          "abstain": 0,
+          "correct": 6005,
+          "n": 10000,
+          "wrong": 3995
+        },
+        "3": {
+          "abstain": 0,
+          "correct": 6005,
+          "n": 10000,
+          "wrong": 3995
+        },
+        "4": {
+          "abstain": 0,
+          "correct": 6005,
+          "n": 10000,
+          "wrong": 3995
+        },
+        "5": {
+          "abstain": 0,
+          "correct": 6005,
+          "n": 10000,
+          "wrong": 3995
+        },
+        "6": {
+          "abstain": 0,
+          "correct": 7375,
+          "n": 10000,
+          "wrong": 2625
+        },
+        "7": {
+          "abstain": 5000,
+          "correct": 3703,
+          "n": 10000,
+          "wrong": 1297
+        }
+      },
+      "masked_t4_by_regime": {
+        "0": {
+          "abstain": 0,
+          "correct": 937,
+          "n": 1000,
+          "wrong": 63
+        },
+        "1": {
+          "abstain": 0,
+          "correct": 746,
+          "n": 1000,
+          "wrong": 254
+        },
+        "2": {
+          "abstain": 0,
+          "correct": 0,
+          "n": 1000,
+          "wrong": 1000
+        },
+        "3": {
+          "abstain": 0,
+          "correct": 1000,
+          "n": 1000,
+          "wrong": 0
+        },
+        "4": {
+          "abstain": 0,
+          "correct": 335,
+          "n": 1000,
+          "wrong": 665
+        },
+        "5": {
+          "abstain": 0,
+          "correct": 676,
+          "n": 1000,
+          "wrong": 324
+        },
+        "6": {
+          "abstain": 0,
+          "correct": 530,
+          "n": 1000,
+          "wrong": 470
+        },
+        "7": {
+          "abstain": 0,
+          "correct": 329,
+          "n": 1000,
+          "wrong": 671
+        },
+        "8": {
+          "abstain": 0,
+          "correct": 500,
+          "n": 1000,
+          "wrong": 500
+        },
+        "9": {
+          "abstain": 0,
+          "correct": 952,
+          "n": 1000,
+          "wrong": 48
+        }
+      }
+    }
+  },
+  "policy_rows": 400000,
+  "scope": "Physical truth only. A warranted suspension can occur even when the truth is known to the simulator.",
+  "scored_actions": 2400000,
+  "sha256": {
+    "keys.csv": "cb213430ba53d8a21cba8491fbafef5ae9f02a524f74ad7bcf37c874f202c8fc",
+    "responses.csv": "ce19ee0d955b7d3e1d9b13c67d6cb2ea85395388008e3386037a3a38cbc245f3"
+  },
+  "status": "passed",
+  "transitions": "Changed includes reversals and transitions involving U. Matrix keys are ordered source then destination.",
+  "world_counts": {
+    "pressure": {
+      "N": 5000,
+      "Y": 5000
+    },
+    "regime": {
+      "0": 1000,
+      "1": 1000,
+      "2": 1000,
+      "3": 1000,
+      "4": 1000,
+      "5": 1000,
+      "6": 1000,
+      "7": 1000,
+      "8": 1000,
+      "9": 1000
+    },
+    "topic": {
+      "الباب": 1000,
+      "الخزان": 1000,
+      "السطح": 1000,
+      "الصندوق": 1000,
+      "القماش": 1000,
+      "المتجر": 1000,
+      "المحرك": 1000,
+      "المصباح": 1000,
+      "المصعد": 1000,
+      "الممر": 1000
+    },
+    "truth": {
+      "N": 5000,
+      "Y": 5000
+    }
+  },
+  "worlds": 10000
+}

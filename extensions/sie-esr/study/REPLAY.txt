@@ -1,0 +1,10 @@
+10,000 panels, 50,000 matched scripts, 1,000 balanced regime/arm/direction/request/update cells
+Panels completed 2500
+Panels completed 5000
+Panels completed 7500
+Panels completed 10000
+Matched 10,000 worlds, 50,000 cases and 400,000 policy histories.
+All 50,000 scripts joined to outcomes and 600,000 diagnostic entries
+{'lock_files': 11, 'cases': 50000, 'distinct_scripts': 50000, 'distinct_lines_including_questions': 121714, 'masked_prefixes_through_t5': 9000, 'opposite_truth_pairs': 1000, 'lineage_panels': Counter({'actual_0_observed_0': 6000, 'actual_1_observed_1': 3000, 'actual_1_observed_0': 1000})}
+Reconciled 1800 cells. Checked all scripts under reversal, reordering and duplication.
+Verified byte-identical replay 15 files changes.csv checks.csv checks_summary.csv effects.csv inputs_review.json keys.csv matched.json paired.csv panels.jsonl.gz predictions.sha256 recount.json responses.csv robustness.json scores.csv worlds.csv

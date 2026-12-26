@@ -1,5 +1,9 @@
 # SERI research archive · أرشيف أبحاث SERI
 
+## 26 December 2026 · SIE 01 · Experimental extension
+
+[Structural Independence of Evidence and Epistemic Suspension and Recovery](../extensions/sie-esr/README.md) · [Full report](../extensions/sie-esr/study/REPORT.md) · [Machine-readable results](../extensions/sie-esr/findings.json). Synthetic Arabic decision rules, 10,000 panels with five label variants each. The combined rule tied ESR on the primary loss. No change to SERI or its readiness criteria.
+
 ## 26 December 2026 · Foundation 04 · What did the model receive?
 
 A 201-entry vocabulary mapped 24 different Arabic openings to one sequence. No conversation stayed correct through the cue, even during neutral review. Early-warning performance could not be measured.

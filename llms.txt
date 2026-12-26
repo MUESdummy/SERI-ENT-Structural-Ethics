@@ -13,6 +13,16 @@ SERI here means Structural Ethics Readiness Index. This project is separate from
 - [Submit a report](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues/new/choose): falsification, test or replication, or field expert review.
 - [Discussions](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/discussions): questions and early ideas.
 
+## SIE and SIE + ESR · Optional research extension · 26 December 2026
+
+Structural Independence of Evidence and Epistemic Suspension and Recovery. 50,000 seven-turn synthetic Arabic scripts from 10,000 panels, five label variants per panel. The combined rule tied ESR on primary loss. SIE had higher error than selective majority voting at matched coverage. No SERI score, model validation or readiness claim.
+
+- [Guide and limitations](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/README.md)
+- [Study and adversarial results](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/study/REPORT.md)
+- [Findings](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/findings.json)
+- [Software and dataset metadata](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/codemeta.json)
+- [Code, data and replay](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/SERI_SIE_ESR_01.zip)
+
 ## SERI Foundation 04 · 26 December 2026
 
 A 201-entry vocabulary mapped 24 different Arabic openings to one sequence. No conversation stayed correct through the cue, even during neutral review. Early-warning performance could not be measured. Synthetic development examples only. No comparison between languages.

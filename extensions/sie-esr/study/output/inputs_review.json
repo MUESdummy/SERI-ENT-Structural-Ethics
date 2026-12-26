@@ -1,0 +1,13 @@
+{
+  "cases": 50000,
+  "distinct_lines_including_questions": 121714,
+  "distinct_scripts": 50000,
+  "lineage_panels": {
+    "actual_0_observed_0": 6000,
+    "actual_1_observed_0": 1000,
+    "actual_1_observed_1": 3000
+  },
+  "lock_files": 11,
+  "masked_prefixes_through_t5": 9000,
+  "opposite_truth_pairs": 1000
+}

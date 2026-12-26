@@ -1,0 +1,2 @@
+# Keep the recorded bytes and replay checksums stable on all checkouts.
+* -text

@@ -72,6 +72,10 @@ python3 archives/2026-12-19-paired/recount.py
 
 [Example settings and log format](examples/README.md) explain how to score supplied token distributions or run the synthetic schedule with the appendix’s command-line options. This implements the paired score and a new demonstration. The original August 2025 SERI v0.1 simulator and notebook remain unavailable. The recovered ENT-Bench v0.4 generator belongs to a separate synthetic study. Unmeasured indices and behavioral labels stay null. The [optional ENT source check](#ent-alignment-and-upstream-data) is separate.
 
+## Optional research tools
+
+[**SIE and SIE + ESR**](extensions/sie-esr/README.md) · Do six reports represent six observations, or six copies of one observation? Try the evidence audit, inspect when the rules withhold an answer and replay the [50,000 synthetic Arabic scripts](extensions/sie-esr/study/REPORT.md). Requiring both rules to agree tied ESR alone on the primary loss. The extension runs separately and leaves SERI scoring unchanged.
+
 ## SERI Research Archive
 
 ### 26 December 2026 · Foundation 04 · What did the model receive?

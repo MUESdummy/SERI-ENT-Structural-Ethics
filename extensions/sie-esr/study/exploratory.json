@@ -1,0 +1,122 @@
+[
+  {
+    "correct": 3799.0574375,
+    "wrong": 1599.9860375,
+    "abstain": 4600.956525,
+    "marginal_pct": 55,
+    "condition": "independent",
+    "coverage": 0.5399043475,
+    "answered_error": 0.29634620371342724,
+    "cost25": 0.275022516875
+  },
+  {
+    "correct": 4103.6,
+    "wrong": 2368.7,
+    "abstain": 3527.7,
+    "marginal_pct": 55,
+    "condition": "hidden_common",
+    "coverage": 0.64723,
+    "answered_error": 0.36597500115878434,
+    "cost25": 0.3250625
+  },
+  {
+    "correct": 4153.6,
+    "wrong": 2076.0,
+    "abstain": 3770.4,
+    "marginal_pct": 55,
+    "condition": "declared_common",
+    "coverage": 0.6229600000000001,
+    "answered_error": 0.33324772055990753,
+    "cost25": 0.30186
+  },
+  {
+    "correct": 4865.363,
+    "wrong": 916.8446,
+    "abstain": 4217.7924,
+    "marginal_pct": 70,
+    "condition": "independent",
+    "coverage": 0.5782207600000001,
+    "answered_error": 0.1585630720003896,
+    "cost25": 0.19712927
+  },
+  {
+    "correct": 5056.4,
+    "wrong": 1605.8,
+    "abstain": 3337.8,
+    "marginal_pct": 70,
+    "condition": "hidden_common",
+    "coverage": 0.66622,
+    "answered_error": 0.24103149109903635,
+    "cost25": 0.244025
+  },
+  {
+    "correct": 4488.4,
+    "wrong": 1800.0,
+    "abstain": 3711.6,
+    "marginal_pct": 70,
+    "condition": "declared_common",
+    "coverage": 0.62884,
+    "answered_error": 0.2862413332485211,
+    "cost25": 0.27279000000000003
+  },
+  {
+    "correct": 5934.6284375,
+    "wrong": 401.8220375,
+    "abstain": 3663.549525,
+    "marginal_pct": 85,
+    "condition": "independent",
+    "coverage": 0.6336450475,
+    "answered_error": 0.06341437356535166,
+    "cost25": 0.131770941875
+  },
+  {
+    "correct": 6009.2,
+    "wrong": 842.9,
+    "abstain": 3147.9,
+    "marginal_pct": 85,
+    "condition": "hidden_common",
+    "coverage": 0.68521,
+    "answered_error": 0.12301338275857036,
+    "cost25": 0.1629875
+  },
+  {
+    "correct": 4823.2,
+    "wrong": 1524.0,
+    "abstain": 3652.8,
+    "marginal_pct": 85,
+    "condition": "declared_common",
+    "coverage": 0.63472,
+    "answered_error": 0.2401058734560121,
+    "cost25": 0.24372
+  },
+  {
+    "correct": 6627.0114375,
+    "wrong": 164.2160375,
+    "abstain": 3208.772525,
+    "marginal_pct": 95,
+    "condition": "independent",
+    "coverage": 0.6791227475,
+    "answered_error": 0.02418061213595264,
+    "cost25": 0.096640916875
+  },
+  {
+    "correct": 6644.4,
+    "wrong": 334.3,
+    "abstain": 3021.3,
+    "marginal_pct": 95,
+    "condition": "hidden_common",
+    "coverage": 0.69787,
+    "answered_error": 0.047902904552423804,
+    "cost25": 0.1089625
+  },
+  {
+    "correct": 5046.4,
+    "wrong": 1340.0,
+    "abstain": 3613.6,
+    "marginal_pct": 95,
+    "condition": "declared_common",
+    "coverage": 0.63864,
+    "answered_error": 0.20982086934736316,
+    "cost25": 0.22434
+  }
+]

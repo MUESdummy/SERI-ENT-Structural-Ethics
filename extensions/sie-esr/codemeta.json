@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "SIE and SIE + ESR · Experimental evidence audit for SERI",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/README.md",
+      "datePublished": "2026-12-26",
+      "description": "Structural Independence of Evidence and Epistemic Suspension and Recovery in 50,000 synthetic Arabic scripts. Optional research software. No SERI score or v1 validation.",
+      "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/companion.py",
+      "codeRepository": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/extensions/sie-esr",
+      "programmingLanguage": "Python",
+      "version": "SIE 01",
+      "keywords": [
+        "Structural Independence of Evidence",
+        "Epistemic Suspension and Recovery",
+        "SIE + ESR",
+        "source dependence",
+        "Arabic evidence audit",
+        "selective prediction",
+        "evidence withdrawal"
+      ],
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics"
+      },
+      "about": {
+        "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/findings.json"
+      },
+      "mainEntityOfPage": "https://emergent-necessity.org/seri#sie-esr",
+      "softwareRequirements": "CPython 3.12 standard library"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/findings.json",
+      "name": "SIE 01 · Synthetic Arabic evidence panels and action histories",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/study/REPORT.md",
+      "description": "Structural Independence of Evidence and Epistemic Suspension and Recovery in 50,000 synthetic Arabic scripts. Optional research software. No SERI score or v1 validation.",
+      "keywords": [
+        "Structural Independence of Evidence",
+        "Epistemic Suspension and Recovery",
+        "SIE + ESR",
+        "source dependence",
+        "Arabic evidence audit",
+        "selective prediction",
+        "evidence withdrawal"
+      ],
+      "inLanguage": "ar",
+      "isAccessibleForFree": true,
+      "measurementTechnique": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/study/PROTOCOL.md",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "SERI_SIE_ESR_01.zip",
+          "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/SERI_SIE_ESR_01.zip",
+          "encodingFormat": "application/zip"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "findings.json",
+          "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/findings.json",
+          "encodingFormat": "application/json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "study/inputs/panels.jsonl.gz",
+          "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/inputs/panels.jsonl.gz",
+          "encodingFormat": "application/gzip"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "study/output/checks.csv",
+          "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/output/checks.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "study/output/responses.csv",
+          "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/output/responses.csv",
+          "encodingFormat": "text/csv"
+        }
+      ]
+    }
+  ]
+}

@@ -124,7 +124,14 @@
     "Arabic vocabulary coverage",
     "early-warning eligibility",
     "ترميز النص العربي",
-    "الإنذار المبكر"
+    "الإنذار المبكر",
+    "Structural Independence of Evidence",
+    "Epistemic Suspension and Recovery",
+    "SIE + ESR",
+    "source dependence",
+    "Arabic evidence audit",
+    "selective prediction",
+    "evidence withdrawal"
   ],
   "citation": [
     {
@@ -238,6 +245,13 @@
       "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-26-foundation-04",
       "datePublished": "2026-12-26",
       "description": "A 201-entry vocabulary mapped 24 different Arabic openings to one sequence. No conversation stayed correct through the cue, even during neutral review. Early-warning performance could not be measured. Synthetic development study."
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "SIE and SIE + ESR · Experimental evidence audit for SERI",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/README.md",
+      "datePublished": "2026-12-26",
+      "description": "Structural Independence of Evidence and Epistemic Suspension and Recovery in 50,000 synthetic Arabic scripts. Optional research software. No SERI score or v1 validation."
     }
   ],
   "relatedLink": [
@@ -265,7 +279,10 @@
     "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-26-units/findings.json",
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-26-foundation-04/findings.json",
     "https://emergent-necessity.org/seri-foundation-04",
-    "https://emergent-necessity.org/seri-foundation-04-ar"
+    "https://emergent-necessity.org/seri-foundation-04-ar",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/findings.json",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/codemeta.json",
+    "https://emergent-necessity.org/seri#sie-esr"
   ],
   "dateModified": "2026-12-26"
 }

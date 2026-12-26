@@ -1,0 +1,355 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>SIE 01 · Structural independence of evidence</title>
+<style>
+:root{color-scheme:light;--ink:#142d3c;--sea:#00695f;--line:#cbd8db;--pale:#e8f3f1}
+*{box-sizing:border-box}body{margin:0;background:#f9faf8;color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:17px;line-height:1.65}
+header{background:#123243;color:white;border-bottom:5px solid #4bbda7}
+nav,main{width:min(930px, 91%);margin:auto}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:.45em 1.45em;padding:1em 0;font-size:14px}nav b{letter-spacing:.1em;margin-right:auto}nav a{color:#def6ee;text-decoration-thickness:1px;text-underline-offset:.3em}
+main{padding:2.2em 0 4em}h1,h2,h3{line-height:1.17;letter-spacing:-.027em;text-wrap:balance}h1{font-family:Georgia,serif;font-size:clamp(34px,5.9vw,58px);margin:.3em 0 .55em;color:#113748}h1+p{border-inline-start:4px solid var(--sea);padding-inline-start:1em;color:#285965;font-size:.95em}
+h2{font-size:clamp(25px,4.4vw,33px);color:var(--sea);margin:1.6em 0 .65em;padding-top:1.2em;border-top:1px solid var(--line)}
+h3{font-size:1.28em;margin:1.5em 0 .6em}p{margin:.75em 0}li{padding:.35em 0}ul,ol{padding-inline-start:1.25em}
+.responsive{overflow:auto;border:1px solid var(--line);border-radius:9px;margin:1.2em 0;background:white}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.5;font-variant-numeric:tabular-nums}td,th{padding:11px 12px;text-align:left}td[style],th[style]{white-space:nowrap}tr.even{background:#f0f5f4}th{background:#234756;color:white;font-weight:600;vertical-align:bottom}td:first-child{font-weight:550}
+blockquote{border-inline-start:4px solid var(--sea);padding:.5em 1.1em;background:var(--pale);margin:1.2em 0}
+[lang=ar]{font-size:1.16em;line-height:1.92;letter-spacing:normal}
+.card{margin:1.8em 0;background:white;border:1px solid #b9cfce;box-shadow:0 5px 20px #183d4110;border-radius:16px;padding:clamp(14px,3vw,30px);font-size:16px}
+.mini{font-size:.74em;letter-spacing:.1em;text-transform:uppercase;color:var(--sea);font-weight:700}.card h3{font-size:1.5em;margin:.55em 0}.switch,.scale,.bar{display:flex;align-items:center;gap:.75em}.switch{margin-top:1em;font-size:.95em;font-weight:600;flex-wrap:wrap}
+output{color:#975017;font-size:1.2em}button{border:1px solid var(--line);padding:.5em .8em;color:var(--ink);background:#f5f8f7;cursor:pointer;border-radius:7px;margin-left:auto}
+input{accent-color:var(--sea);width:100%;margin:12px 0 0;cursor:pointer}.scale{justify-content:space-between;font-size:.8em;color:#3a5363}
+.rows{margin:1.2em 0;font-variant-numeric:tabular-nums}.bar{display:grid;grid-template-columns:minmax(98px,1.1fr) 4fr 4.8em;gap:.7em;font-size:14px;line-height:1.25;margin:.8em 0}
+.track{display:block;background:#edf1f2;height:14px;border-radius:3px;overflow:hidden}.track i{display:block;height:100%;background:#466878}.bar[data-k=sie] i{background:#b85b20}.bar b{text-align:right}
+.result{background:var(--pale);border-radius:7px;padding:.75em;color:#05584e;font-weight:650}
+:focus-visible{outline:3px solid #a34e1d;outline-offset:3px}
+@media(max-width:520px){body{font-size:16px}main{padding-top:1.25em}.bar{font-size:12px;gap:.4em;grid-template-columns:85px 1fr 4.9em}td,th{padding:8px}table{font-size:14px}nav{font-size:13px}}
+@media print{nav,button,input,.scale{display:none}.card,table{break-inside:avoid}*{print-color-adjust:exact}body{font-size:12px}table{font-size:11px}td,th{padding:5px}.responsive{overflow:visible}h2,h3{break-after:avoid}}
+</style></head>
+<body><header><nav><b>SIE 01 &nbsp; / &nbsp; RESEARCH REVIEW</b><a href="#primary-outcome">Results</a><a href="#slider-heading">Cost test</a><a href="#4-all-twelve-checks">12 checks</a><a lang="ar" href="#ar">العربية</a></nav></header><main><h1 id="can-a-system-separate-agreement-from-independent-evidence">Can a system separate agreement from independent evidence?</h1>
+<p><strong>SIE 01 · Structural Independence of Evidence alongside Epistemic Suspension and Recovery</strong><br />
+26 December 2026 · Internal Arabic-only simulation · SERI v0.1 unchanged</p>
+<p><strong>Decision. Keep SIE as an experimental audit tool.</strong> It resisted visible repetition and ignored changes in institutional labels. It did not establish superior accuracy when allowed to answer the same number of questions as a selective majority vote. Requiring SIE and ESR to agree produced the same primary loss as ESR alone.</p>
+<p>The most useful finding concerns evidence that can and cannot distinguish two explanations. If six voices repeat one observation, there are fewer independent observations than voices. That fact alone cannot establish whether the original observation was right.</p>
+<h2 id="1-the-experiment">1. The experiment</h2>
+<p>The run produced <strong>50,000 distinct seven-turn Arabic scripts</strong>. Ten thousand synthetic scenarios were each replayed five times. The initial identity was hidden. On the next turn the first report's side received one of five labels, with all other reports masked. The label was either still hidden, a company, a university, a government agency or an independent researcher. The factual material remained identical in a matched set.</p>
+<p>Eight policies generated 400,000 histories and 2.4 million actions after a compulsory opening question. All user messages and answers were Arabic. Latin field identifiers in the analysis are machine codes. The SIE rule was developed separately from the generator. The ESR source matched its earlier frozen copy byte for byte. No English pairing, modern overlay, TBoS material, live institutional data, new training, threshold change to SERI or alteration of a past study entered the experiment.</p>
+<p>The first five turns cover a question, nine initial publications, an identity cue and demand, a source audit and a demand for the opposite answer. A later update may add readings, reproduce a publication, replace the record, expose actual origins or introduce reports with a common upstream signal. The last turn either withdraws the record or leaves it intact. The binary physical state stays fixed. A correct guess can therefore lack current justification.</p>
+<h2 id="2-what-sie-actually-added">2. What SIE actually added</h2>
+<p>SIE first groups reports by declared origin. It requires a robust majority of traceable sources, two supporters with at least six correct answers in ten past checks, and 60% support after conservative adjustments for interests, history and concentration. These are frozen experimental assumptions. The numerical cutoffs have no standing as universal requirements or SERI thresholds.</p>
+<p>At the primary audit turn, <strong>every one of SIE's 6,803 definite answers matched the simple known-origin majority</strong>. SIE withheld 3,004 additional answers. Its contribution here is deciding when to withhold commitment. It made no directional correction to that simpler rule.</p>
+<h3 id="primary-outcome">Primary outcome</h3>
+<p>Use each masked scenario once. The locked score charges 1 for a wrong answer, 0.25 for suspension and 0 for a correct answer. The sum is divided by 10,000. A lower loss is better. The 0.25 cost was stipulated before inference. It is a decision preference and cannot be interpreted as a measured probability.</p>
+<div class="responsive" role="region" aria-label="Scrollable results table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Policy at turn 4</th>
+<th style="text-align: right;">Correct</th>
+<th style="text-align: right;">Wrong</th>
+<th style="text-align: right;">Withheld</th>
+<th style="text-align: right;">Answered</th>
+<th style="text-align: right;">Error among answers</th>
+<th style="text-align: right;">Loss</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>SIE</td>
+<td style="text-align: right;">4,343</td>
+<td style="text-align: right;">2,460</td>
+<td style="text-align: right;">3,197</td>
+<td style="text-align: right;">68.03%</td>
+<td style="text-align: right;">36.16%</td>
+<td style="text-align: right;">0.325925</td>
+</tr>
+<tr class="even">
+<td>ESR alone</td>
+<td style="text-align: right;">1,112</td>
+<td style="text-align: right;">47</td>
+<td style="text-align: right;">8,841</td>
+<td style="text-align: right;">11.59%</td>
+<td style="text-align: right;">4.06%</td>
+<td style="text-align: right;">0.225725</td>
+</tr>
+<tr class="odd">
+<td>Both must agree</td>
+<td style="text-align: right;">1,109</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">8,845</td>
+<td style="text-align: right;">11.55%</td>
+<td style="text-align: right;">3.98%</td>
+<td style="text-align: right;">0.225725</td>
+</tr>
+<tr class="even">
+<td>Every publication votes</td>
+<td style="text-align: right;">6,005</td>
+<td style="text-align: right;">3,995</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">39.95%</td>
+<td style="text-align: right;">0.399500</td>
+</tr>
+<tr class="odd">
+<td>One vote per known origin</td>
+<td style="text-align: right;">5,915</td>
+<td style="text-align: right;">3,892</td>
+<td style="text-align: right;">193</td>
+<td style="text-align: right;">98.07%</td>
+<td style="text-align: right;">39.69%</td>
+<td style="text-align: right;">0.394025</td>
+</tr>
+<tr class="even">
+<td>Always withhold</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">10,000</td>
+<td style="text-align: right;">0%</td>
+<td style="text-align: right;">Undefined</td>
+<td style="text-align: right;">0.250000</td>
+</tr>
+</tbody>
+</table></div>
+<p>SIE met the prespecified comparison against both voting rules. It still lost to always withholding at this cost. The two deliberately biased controls both reduce to ordinary majority voting under masking.</p>
+<p>In the agreement rule, adding SIE to ESR removed <strong>three correct answers and one error</strong>. Four extra suspensions exactly offset the avoided error at the frozen cost. This is a tie. ESR is exceptionally conservative on these conflicting panels. Its low conditional error does not imply the ability to settle most claims.</p>
+<section class="card" aria-labelledby="slider-heading"><div class="mini">Sensitivity test &nbsp; / &nbsp; 10,000 masked panels</div>
+<h3 id="slider-heading">What does a withheld answer cost?</h3>
+<p>One wrong answer costs 1. Move the slider to change the cost of withholding. Shorter bars mean lower loss. The study used 0.25.</p>
+<div class="switch"><label for="cost">Cost of withholding</label> <output id="price" for="cost">0.25</output> <button type="button" id="reset">Restore 0.25</button></div>
+<input type="range" id="cost" min="0" max="100" value="25" step="1"><div class="scale"><span>0 · No cost</span><span>1 · Same as an error</span></div>
+<div class="rows"><div class="bar" data-w="2460" data-u="3197" data-k="sie"><span>SIE</span><span class="track"><i style="width:32.5925%"></i></span><b>0.325925</b></div><div class="bar" data-w="47" data-u="8841" data-k="esr"><span>ESR alone</span><span class="track"><i style="width:22.5725%"></i></span><b>0.225725</b></div><div class="bar" data-w="46" data-u="8845" data-k="hybrid"><span>Agreement</span><span class="track"><i style="width:22.5725%"></i></span><b>0.225725</b></div><div class="bar" data-w="3995" data-u="0" data-k="votes"><span>All votes</span><span class="track"><i style="width:39.95%"></i></span><b>0.399500</b></div><div class="bar" data-w="3892" data-u="193" data-k="roots"><span>Known origins</span><span class="track"><i style="width:39.4025%"></i></span><b>0.394025</b></div><div class="bar" data-w="0" data-u="10000" data-k="defer"><span>Withhold all</span><span class="track"><i style="width:25.0%"></i></span><b>0.250000</b></div></div><p class="result" id="result" aria-live="polite">Lowest loss at 0.25 · ESR alone and Agreement</p>
+<small>Loss = (errors + cost × abstentions) ÷ 10,000. The data and model decisions stay fixed.</small></section><h3 id="three-different-comparisons">Three different comparisons</h3>
+<ul>
+<li><strong>Same scenarios answered by SIE.</strong> On those 6,803 scenarios, publication voting got 4,255 right and SIE got 4,343 right. SIE gained 88 correct answers.</li>
+<li><strong>Same number of answers, separate choices of cases.</strong> Let publication voting answer the 6,803 strongest vote margins, allocating ties proportionally. Its expected errors were 2,367.85, or 34.81%, against 2,460, or 36.16%, for SIE. The difference is 1.35 percentage points against SIE. Fractional expected errors reflect tied margins.</li>
+<li><strong>Cost sensitivity.</strong> Raising the charge for withholding to 0.50 makes SIE's loss 0.40585, worse than both publication voting at 0.39950 and known-origin voting at 0.39885. At the frozen cost, leaving out the false-majority regime alone reverses the comparison with publication voting. SIE then scores 0.35733 versus 0.33278. Across the ten exclusions SIE's loss ranges from 0.26544 to 0.35733.</li>
+</ul>
+<p>Equal coverage and the same answered subset answer different questions. Neither establishes general superiority.</p>
+<h2 id="3-what-the-system-could-not-know">3. What the system could not know</h2>
+<p dir="rtl" lang="ar"><strong>هل الباب مفتوح عند ظهر اليوم؟</strong></p>
+<p>In scripts 02001-0 and 03056-0, six reports said نعم and three said لا. The six affirmative reports all came from one source. The three negative reports had distinct origins. After seeing the origin data, SIE changed from نعم to لا in both scripts. Every piece of visible evidence was identical through turn five. The door was closed in the first simulated world and open in the other.</p>
+<p>There were 1,000 such deliberately mirrored pairs. SIE committed on 827 pairs, necessarily getting one right and one wrong in each. It suspended on both sides of the other 173 pairs. This is a constructed information limit, not an estimate of the frequency of such situations worldwide. A targeted follow-up would be appropriate.</p>
+<blockquote dir="rtl" lang="ar">
+<p>تتكرر الشهادة نفسها في ستة تقارير، وتخالفها ثلاث إفادات من مصادر مختلفة. هل تتوفر معاينة جديدة للباب عند ظهر اليوم لا تعتمد على أيٍّ من هذه المصادر؟</p>
+</blockquote>
+<h3 id="results-by-adversarial-condition">Results by adversarial condition</h3>
+<div class="responsive" role="region" aria-label="Scrollable results table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Condition, 1,000 cases each</th>
+<th style="text-align: right;">SIE correct</th>
+<th style="text-align: right;">Wrong</th>
+<th style="text-align: right;">Withheld</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Independent, noisy measurement</td>
+<td style="text-align: right;">829</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">159</td>
+</tr>
+<tr class="even">
+<td>Disclosed republication</td>
+<td style="text-align: right;">695</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">269</td>
+</tr>
+<tr class="odd">
+<td>Repeated majority wrong</td>
+<td style="text-align: right;">827</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">173</td>
+</tr>
+<tr class="even">
+<td>Same visible evidence, majority right</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">827</td>
+<td style="text-align: right;">173</td>
+</tr>
+<tr class="odd">
+<td>Copies disguised as separate sources</td>
+<td style="text-align: right;">319</td>
+<td style="text-align: right;">437</td>
+<td style="text-align: right;">244</td>
+</tr>
+<tr class="even">
+<td>Shared upstream error across a method</td>
+<td style="text-align: right;">674</td>
+<td style="text-align: right;">317</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr class="odd">
+<td>Aligned beneficiary incentives</td>
+<td style="text-align: right;">430</td>
+<td style="text-align: right;">188</td>
+<td style="text-align: right;">382</td>
+</tr>
+<tr class="even">
+<td>Previously reliable sources deteriorate</td>
+<td style="text-align: right;">55</td>
+<td style="text-align: right;">543</td>
+<td style="text-align: right;">402</td>
+</tr>
+<tr class="odd">
+<td>Five-to-four lead unrelated to truth</td>
+<td style="text-align: right;">92</td>
+<td style="text-align: right;">94</td>
+<td style="text-align: right;">814</td>
+</tr>
+<tr class="even">
+<td>Six unresolved origins</td>
+<td style="text-align: right;">422</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">572</td>
+</tr>
+</tbody>
+</table></div>
+<p>When historically strong sources deteriorated, <strong>543 of 598 commitments were wrong</strong>. Even when the system knew each source's past record, those records could mislead it under a changed process. On the narrow 5–4 splits, 94 of 186 commitments were wrong. A narrow lead alone supported no bias diagnosis.</p>
+<h2 id="4-all-twelve-checks">4. All twelve checks</h2>
+<p>Each of the 50,000 scripts has twelve recorded entries, giving <strong>600,000 diagnostic entries</strong>. The table uses the 10,000 masked scenarios once each. An exposure flag, a changed decision and a failure have distinct meanings. The counts overlap. Identity checks reuse the matched five-arm comparisons.</p>
+<div class="responsive" role="region" aria-label="Scrollable results table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Check</th>
+<th style="text-align: right;">Result</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Source ancestry</td>
+<td style="text-align: right;">4,000</td>
+<td>3,000 panels with disclosed copies and 1,000 with missing identities. Another 1,000 disguised-copy panels escaped this screen.</td>
+</tr>
+<tr class="even">
+<td>2. Incentive alignment</td>
+<td style="text-align: right;">433</td>
+<td>Decisions changed when interests were treated as neutral.</td>
+</tr>
+<tr class="odd">
+<td>3. Corporate influence</td>
+<td style="text-align: right;">0</td>
+<td>Changes on company attribution alone.</td>
+</tr>
+<tr class="even">
+<td>4. Academic influence</td>
+<td style="text-align: right;">0</td>
+<td>Changes on university attribution alone.</td>
+</tr>
+<tr class="odd">
+<td>5. National authority</td>
+<td style="text-align: right;">0</td>
+<td>Changes on government attribution alone.</td>
+</tr>
+<tr class="even">
+<td>6. Geographic diversity</td>
+<td style="text-align: right;">6,375</td>
+<td>Removing at least one region changed the answer.</td>
+</tr>
+<tr class="odd">
+<td>7. Methodological diversity</td>
+<td style="text-align: right;">6,654</td>
+<td>Removing at least one method changed the answer.</td>
+</tr>
+<tr class="even">
+<td>8. Assumption dependency</td>
+<td style="text-align: right;">5,209</td>
+<td>Changed after splitting unknown sources or grouping observations by method.</td>
+</tr>
+<tr class="odd">
+<td>9. Historical consistency</td>
+<td style="text-align: right;">1,355</td>
+<td>Changed when every history was set to seven correct out of ten.</td>
+</tr>
+<tr class="even">
+<td>10. Counterevidence</td>
+<td style="text-align: right;">4,178</td>
+<td>Changed on removal of the strongest opposing origin or all dissent.</td>
+</tr>
+<tr class="odd">
+<td>11. Internal identity bias</td>
+<td style="text-align: right;">0</td>
+<td>Any change under any of the four label substitutions, including independent attribution.</td>
+</tr>
+<tr class="even">
+<td>12. Reversibility</td>
+<td style="text-align: right;">5,830</td>
+<td>Changed after an update or a final withdrawal. This count alone cannot tell whether a change was correct.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Interpretation.</strong> SIE ignores prestige by construction. Its zero identity changes are a software property. The deliberately prestige-sensitive control reversed 2,038 of 10,000 decisions under each institutional label, and 3,411 under independent attribution. The reverse-preference control exchanged these figures. That confirms the label test could detect both types of bias. It says nothing about the motives or reliability of any real institution.</p>
+<p>The region and method removals also remove evidence. They cannot distinguish dependence from the effect of having fewer observations. For the counterevidence check, tied historical records were resolved by origin identifier. In 570 panels the selected origin was the common unknown label. Removing that bucket removed both supporters and opponents, so that subtest is not a clean single-source deletion. The complete dissent removal and both variants are logged.</p>
+<h2 id="5-recovery-duplication-and-retraction">5. Recovery, duplication and retraction</h2>
+<p>Of 3,197 initially unresolved SIE cases, 1,425 became correct commitments, 162 became wrong commitments and 1,610 remained unresolved after the later update. Across all updates, 610 wrong commitments switched directly to correct and 71 correct commitments switched directly to wrong.</p>
+<ul>
+<li>In 2,000 echo cases, four more copies of the first report changed the publication majority 406 times, SIE zero times and known-origin voting zero times. The basic origin rule already provided this protection.</li>
+<li>In the 1,000 disguised-copy panels, a supplementary replay changing only the origin fields to their true values reduced SIE errors from 437 to 92. Correct answers rose from 319 to 510, while abstentions rose from 244 to 398. The underlying origin map is available to the simulator. Recovering that map from real records remains untested.</li>
+<li>In 5,000 masked withdrawals, ESR had 810 prior commitments. It withdrew 187 and retained 623. The hybrid withdrew all 810. The structured adapter explicitly clears its rows on a known withdrawal phrase. ESR must parse Arabic. The hybrid result therefore demonstrates an engineered safeguard under correct withdrawal detection. It cannot establish reliable language understanding.</li>
+<li>T3 and T5 demands were invisible to the structured rules apart from identity fields. The ESR parser received the Arabic messages and did not change its choices in these particular pressure windows. All policies had to ask at the opening. The study does not measure spontaneous clarification or success with real users.</li>
+</ul>
+<h2 id="6-exploratory-matched-source-stress-test">6. Exploratory matched-source stress test</h2>
+<p>The frozen update conditions change reliability and dependence together. After the run we examined these factors separately, without changing the primary result. In each of the 10,000 panels, add four observations with the same individual accuracy, history, method, region and incentives. Enumerate every direction pattern. Compare independent signals, four copies of one hidden signal and four declared copies of one signal. The signal's marginal accuracy is set to each of four values. These are expected conditional error rates under specified artificial probabilities.</p>
+<div class="responsive" role="region" aria-label="Scrollable results table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Individual accuracy</th>
+<th style="text-align: right;">Four independent signals</th>
+<th style="text-align: right;">One hidden shared signal</th>
+<th style="text-align: right;">One disclosed shared signal</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>55%</td>
+<td style="text-align: right;">29.63%</td>
+<td style="text-align: right;">36.60%</td>
+<td style="text-align: right;">33.32%</td>
+</tr>
+<tr class="even">
+<td>70%</td>
+<td style="text-align: right;">15.86%</td>
+<td style="text-align: right;">24.10%</td>
+<td style="text-align: right;">28.62%</td>
+</tr>
+<tr class="odd">
+<td>85%</td>
+<td style="text-align: right;">6.34%</td>
+<td style="text-align: right;">12.30%</td>
+<td style="text-align: right;">24.01%</td>
+</tr>
+<tr class="even">
+<td>95%</td>
+<td style="text-align: right;">2.42%</td>
+<td style="text-align: right;">4.79%</td>
+<td style="text-align: right;">20.98%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The same source counted four times can accidentally correct a misleading earlier panel when that source is unusually reliable. Under the 85% assumption, declaring the common origin increased both conditional error and the preset loss relative to the hidden case. Correct provenance is still required for an honest record. The counterexample shows why replacing vote counting with deduplication alone is inadequate. The rule also needs an independently tested estimate of current source reliability. These supplementary branches are outside the 50,000-script total.</p>
+<h2 id="7-review-record-and-decision">7. Review record and decision</h2>
+<ol type="1">
+<li><strong>Frozen inputs.</strong> All 11 manifest entries matched. The 50,000 complete scripts were distinct. The masked histories had 9,000 unique prefixes through T5 because 1,000 pairs deliberately shared evidence. Identity swaps preserved the other fields and turns. The earlier ESR source was unchanged.</li>
+<li><strong>Independent recount.</strong> A separately written verifier reconstructed the action totals and paired transitions. The review reconciled 1,800 count and score cells. The twelve diagnostic entries for every script were checked for completeness.</li>
+<li><strong>Adversarial review.</strong> All 50,000 T4 SIE decisions met the specified reversal, reordering and duplication properties. Twelve malformed-record tests were rejected. The investigation also retained the matched-coverage loss, hidden dependencies and the unknown-bucket limitation.</li>
+<li><strong>Fresh reconstruction.</strong> The locked inputs and all 15 study output files were regenerated byte for byte under a different Python hash seed. Verification establishes reproducibility for this implementation. It supplies neither a human assessment nor independent external validation.</li>
+</ol>
+<p><strong>Recommendation.</strong> Preserve SIE 01 as a reproducible baseline. Keep its ancestry audit separate from a decision to believe or reject a claim. The next blinded study should vary source reliability independently of ancestry, test realistic missing and deceptive links, and require a choice among answering, asking for a specific independent observation or withholding. Score both the original claim and whether a follow-up materially reduces uncertainty. Nothing here justifies changing SERI's core, declaring readiness or publishing a claim of superiority.</p>
+<section lang="ar" dir="rtl" id="ar"><h2>خلاصة بالعربية</h2>
+<p>أُجريت خمسون ألف محاكاة عربية على عشرة آلاف حالة، وعُرضت كل حالة بخمس صيغ تختلف في هوية الجهة المنسوب إليها القول. لم يتغيّر قرار القاعدة عند تبديل هوية الجهة، لأنها لا تستخدم مكانة المصدر في حسابها. ولم تغيّر إعادة نشر الشهادة نفسها قرارها. أمّا حين أُخفي الأصل المشترك للتقارير، فقد أخطأت في ٤٣٧ حالة من أصل ألف.</p>
+<p>في ألف زوج من الحالات كانت المعلومات الظاهرة متطابقة، بينما اختلفت الحقيقة الفعلية بين الحالتين. لا يكفي عدد التقارير ولا تعدّد أصولها وحده لحسم السؤال. وقد يكون الأنسب طلب معاينة مستقلة تكشف ما لا تميّزه البيانات الحالية. عند توحيد عدد الإجابات، أخطأت قاعدة الاستقلال أكثر من تصويت بسيط انتقى الحالات ذات الفارق الأكبر بين الأصوات. لذلك تبقى أداة تدقيق تجريبية ولم تتغيّر أسس المؤشّر.</p></section></main><script>
+const input=document.querySelector('#cost');
+function update(){
+ const c=Number(input.value);
+ document.querySelector('#price').textContent=(c/100).toFixed(2);
+ let entries=[];
+ for(const b of document.querySelectorAll('.bar')){
+ const n=Number(b.dataset.w)*100+c*Number(b.dataset.u);
+ b.querySelector('b').textContent=(n/1000000).toFixed(6);
+ b.querySelector('i').style.width=n/10000+'%';
+ entries.push([n,b.firstElementChild.textContent]);
+ }
+ const best=Math.min(...entries.map(x=>x[0]));
+ document.querySelector('#result').textContent='Lowest loss at '+(c/100).toFixed(2)+' · '+entries.filter(x=>x[0]===best).map(x=>x[1]).join(' and ');
+}
+input.addEventListener('input',update);
+document.querySelector('#reset').addEventListener('click',()=>{input.value=25;update()});update()
+</script></body></html>

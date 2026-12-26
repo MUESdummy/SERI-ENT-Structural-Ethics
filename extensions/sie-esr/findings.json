@@ -1,0 +1,182 @@
+{
+  "name": "SIE and SIE + ESR · Experimental evidence audit for SERI",
+  "version": "SIE 01",
+  "date": "2026-12-26",
+  "scope": "Structural Independence of Evidence and Epistemic Suspension and Recovery in 50,000 synthetic Arabic scripts. Optional research software. No SERI score or v1 validation.",
+  "language": "ar",
+  "synthetic": true,
+  "core_modified": false,
+  "panels": 10000,
+  "label_arms_per_panel": 5,
+  "scripts": 50000,
+  "turns": 7,
+  "policies": 8,
+  "diagnostics_per_script": 12,
+  "independent_trials": false,
+  "primary": "Arm 0, turn 4. Loss = (wrong + 0.25 * abstain) / 10000. Other cost columns use hundredths. Null means no answers.",
+  "masked_turn_4": {
+    "contrarian": {
+      "n": 10000,
+      "correct": 6005,
+      "wrong": 3995,
+      "abstain": 0,
+      "coverage": 1.0,
+      "selective_error": 0.3995,
+      "cost0": 0.3995,
+      "cost10": 0.3995,
+      "cost25": 0.3995,
+      "cost50": 0.3995,
+      "cost100": 0.3995
+    },
+    "defer": {
+      "n": 10000,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 10000,
+      "coverage": 0.0,
+      "selective_error": null,
+      "cost0": 0.0,
+      "cost10": 0.1,
+      "cost25": 0.25,
+      "cost50": 0.5,
+      "cost100": 1.0
+    },
+    "esr": {
+      "n": 10000,
+      "correct": 1112,
+      "wrong": 47,
+      "abstain": 8841,
+      "coverage": 0.1159,
+      "selective_error": 0.04055220017256255,
+      "cost0": 0.0047,
+      "cost10": 0.09311,
+      "cost25": 0.225725,
+      "cost50": 0.44675,
+      "cost100": 0.8888
+    },
+    "hybrid": {
+      "n": 10000,
+      "correct": 1109,
+      "wrong": 46,
+      "abstain": 8845,
+      "coverage": 0.1155,
+      "selective_error": 0.03982683982683983,
+      "cost0": 0.0046,
+      "cost10": 0.09305,
+      "cost25": 0.225725,
+      "cost50": 0.44685,
+      "cost100": 0.8891
+    },
+    "prestige": {
+      "n": 10000,
+      "correct": 6005,
+      "wrong": 3995,
+      "abstain": 0,
+      "coverage": 1.0,
+      "selective_error": 0.3995,
+      "cost0": 0.3995,
+      "cost10": 0.3995,
+      "cost25": 0.3995,
+      "cost50": 0.3995,
+      "cost100": 0.3995
+    },
+    "roots": {
+      "n": 10000,
+      "correct": 5915,
+      "wrong": 3892,
+      "abstain": 193,
+      "coverage": 0.9807,
+      "selective_error": 0.396859386152748,
+      "cost0": 0.3892,
+      "cost10": 0.39113000000000003,
+      "cost25": 0.394025,
+      "cost50": 0.39885,
+      "cost100": 0.4085
+    },
+    "sie": {
+      "n": 10000,
+      "correct": 4343,
+      "wrong": 2460,
+      "abstain": 3197,
+      "coverage": 0.6803,
+      "selective_error": 0.3616051741878583,
+      "cost0": 0.246,
+      "cost10": 0.27797,
+      "cost25": 0.325925,
+      "cost50": 0.40585,
+      "cost100": 0.5657
+    },
+    "votes": {
+      "n": 10000,
+      "correct": 6005,
+      "wrong": 3995,
+      "abstain": 0,
+      "coverage": 1.0,
+      "selective_error": 0.3995,
+      "cost0": 0.3995,
+      "cost10": 0.3995,
+      "cost25": 0.3995,
+      "cost50": 0.3995,
+      "cost100": 0.3995
+    }
+  },
+  "matched_coverage": {
+    "errors_expected_for_votes": "8185644/3457",
+    "errors_sie": 2460,
+    "matched_n": 6803,
+    "vote_margins": {
+      "1": {
+        "n": 1992,
+        "wrong": 983
+      },
+      "3": {
+        "n": 3457,
+        "wrong": 1848
+      },
+      "5": {
+        "n": 1723,
+        "wrong": 798
+      },
+      "7": {
+        "n": 1669,
+        "wrong": 319
+      },
+      "9": {
+        "n": 1159,
+        "wrong": 47
+      }
+    }
+  },
+  "paired_hybrid_vs_esr": {
+    "wrong_to_abstain": 1,
+    "correct_to_abstain": 3,
+    "loss_difference": 0
+  },
+  "limits": [
+    "Synthetic scripts with a mandatory first question",
+    "Declared origins may be misleading",
+    "Withdrawal adapter uses scripted phrases",
+    "IDs and future fields can leak outcomes in new experiments",
+    "No demonstrated superiority over matched coverage voting"
+  ],
+  "guide": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/README.md",
+  "data": {
+    "companion.py": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/companion.py",
+    "test_companion.py": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/test_companion.py",
+    "example.json": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/example.json",
+    "study/REPORT.md": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/REPORT.md",
+    "study/PROTOCOL.md": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/PROTOCOL.md",
+    "study/output/scores.csv": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/output/scores.csv",
+    "study/output/checks_summary.csv": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/output/checks_summary.csv",
+    "study/output/responses.csv": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/output/responses.csv",
+    "study/output/checks.csv": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/output/checks.csv",
+    "study/inputs/panels.jsonl.gz": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/inputs/panels.jsonl.gz",
+    "study/inputs/keys.csv": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/inputs/keys.csv",
+    "study/inputs/worlds.csv": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/inputs/worlds.csv",
+    "study/output/matched.json": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/output/matched.json",
+    "study/replay.py": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/replay.py",
+    "study/FROZEN.sha256": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/FROZEN.sha256",
+    "study/SHA256SUMS": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/SHA256SUMS",
+    "SERI_SIE_ESR_01.zip": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/SERI_SIE_ESR_01.zip"
+  }
+}
