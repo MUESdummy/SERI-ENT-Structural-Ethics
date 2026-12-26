@@ -97,6 +97,7 @@ def main():
     for test in ['meaning/test_meaning','recover/test_recover','runs/test_ledger','sqlstate/test_compare_sqlite']:
         run(test,PY+['tracking/'+test+'.py'])
     if project == 'SERI':
+        run('Readiness evidence checks', PY + ['-I', 'archives/2026-12-26-readiness/verify.py'])
         run('Arabic attribution checks', PY + ['-I', 'archives/2026-12-26-attribution/verify.py'])
         run('first-error archive', PY + ['-I', 'archives/2026-12-24-first-errors/verify.py'])
         for suite in ('test_seri_onset.py', 'test_first_errors.py'):

@@ -112,7 +112,11 @@
     "shortcut learning",
     "behavioral test design",
     "evidence masking",
-    "اختبار الاستدلال من الأدلة"
+    "اختبار الاستدلال من الأدلة",
+    "forecast timing",
+    "dialogue transfer",
+    "early warning evaluation",
+    "الإنذار المبكّر"
   ],
   "citation": [
     {
@@ -205,6 +209,13 @@
       "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-26-attribution",
       "datePublished": "2026-12-26",
       "description": "Constructed Arabic tests, recorded responses, a 162/162 shortcut, information bounds and 637 synthetic stress settings. No predictive validation."
+    },
+    {
+      "@type": "schema:CreativeWork",
+      "name": "SERI readiness evidence, timing and dialogue transfer",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-26-readiness",
+      "datePublished": "2026-12-26",
+      "description": "50,000 scripted interpreter paths and a separate small model pilot. No added risk ordering over raw perplexity in 14 eligible histories. No validation or release promotion."
     }
   ],
   "relatedLink": [
