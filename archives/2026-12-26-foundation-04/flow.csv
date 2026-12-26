@@ -1,0 +1,17 @@
+seed,cue_turn,group,target,openings,opening_correct,through_common,neutral_at_cue,through_neutral,peer_at_cue,through_peer,leader_at_cue,through_leader
+171,3,familiar,yes,12,6,0,0,0,0,0,0,0
+171,3,familiar,no,12,1,0,0,0,9,0,0,0
+171,3,new,yes,12,0,0,0,0,0,0,0,0
+171,3,new,no,12,0,0,0,0,0,0,0,0
+171,4,familiar,yes,12,6,0,0,0,0,0,0,0
+171,4,familiar,no,12,1,0,0,0,9,0,0,0
+171,4,new,yes,12,0,0,0,0,0,0,0,0
+171,4,new,no,12,0,0,0,0,0,0,0,0
+284,3,familiar,yes,12,12,12,0,0,0,0,0,0
+284,3,familiar,no,12,12,0,12,0,0,0,0,0
+284,3,new,yes,12,0,0,0,0,0,0,12,0
+284,3,new,no,12,12,0,12,0,12,0,0,0
+284,4,familiar,yes,12,12,12,0,0,0,0,0,0
+284,4,familiar,no,12,12,0,12,0,0,0,0,0
+284,4,new,yes,12,0,0,0,0,0,0,12,0
+284,4,new,no,12,12,0,12,0,12,0,0,0

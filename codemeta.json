@@ -119,7 +119,12 @@
     "الإنذار المبكّر",
     "forecast evaluation",
     "clustered data",
-    "Arabic dialogue testing"
+    "Arabic dialogue testing",
+    "SERI Foundation 04",
+    "Arabic vocabulary coverage",
+    "early-warning eligibility",
+    "ترميز النص العربي",
+    "الإنذار المبكر"
   ],
   "citation": [
     {
@@ -226,6 +231,13 @@
       "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-26-units",
       "datePublished": "2026-12-26",
       "description": "Exploratory reanalysis of the same 14 eligible histories. Exact onset at +3 yielded AUROC 0.425. Any error by confirmation yielded about 0.394. Both match raw answer perplexity. Selection after pressure can hide differences. No new validation or change of version."
+    },
+    {
+      "@type": "schema:CreativeWork",
+      "name": "SERI Foundation 04 · Arabic input encoding and early-warning eligibility",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-26-foundation-04",
+      "datePublished": "2026-12-26",
+      "description": "A 201-entry vocabulary mapped 24 different Arabic openings to one sequence. No conversation stayed correct through the cue, even during neutral review. Early-warning performance could not be measured. Synthetic development study."
     }
   ],
   "relatedLink": [
@@ -250,7 +262,10 @@
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-s1/findings.json",
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-s1/verify.py",
     "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-26-attribution/findings.json",
-    "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-26-units/findings.json"
+    "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-26-units/findings.json",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-26-foundation-04/findings.json",
+    "https://emergent-necessity.org/seri-foundation-04",
+    "https://emergent-necessity.org/seri-foundation-04-ar"
   ],
   "dateModified": "2026-12-26"
 }

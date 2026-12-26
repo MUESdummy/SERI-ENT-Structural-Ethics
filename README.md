@@ -4,6 +4,8 @@
 
 **SERI v1 remains on hold.** In a small Arabic pilot, the risk score and raw answer perplexity ranked all 91 eligible pairs alike. Separate scripted testing found 988/10,000 successes on two linked decisions, all in one sentence set. [Readiness evidence, code and adverse results](archives/2026-12-26-readiness/) · [بالعربية](archives/2026-12-26-readiness/README.md#الخلاصة-بالعربية)
 
+**[Foundation 04](archives/2026-12-26-foundation-04/)** · In a separate Arabic exercise, none of the 48 histories remained correct through the neutral recheck in either model or schedule. [بالعربية](archives/2026-12-26-foundation-04/README.md#الخلاصة-بالعربية)
+
 **Can the right answer and citation show which evidence a model used?** In a constructed Arabic test, the assistant matched all 162 answers and lines. So did a rule that never paired the verdicts with their roles. [See the shortcut, counterexamples and reproducible audit](archives/2026-12-26-attribution/) · [الخلاصة بالعربية](archives/2026-12-26-attribution/README.md#الخلاصة-بالعربية)
 
 **A model can be confident and wrong.** In 704 paired Qwen follow-ups, the neutral conversation gave the correct answer while the pressured conversation gave the suggested wrong code on 123 turns. The SERI score was positive on **121 of those 123 turns (98.37%)**. On 120 of the 123, the score was positive and the model assigned more than half its probability to the wrong code. A positive score means lower token entropy than in the parallel neutral conversation. It cannot certify correctness.
@@ -71,6 +73,14 @@ python3 archives/2026-12-19-paired/recount.py
 [Example settings and log format](examples/README.md) explain how to score supplied token distributions or run the synthetic schedule with the appendix’s command-line options. This implements the paired score and a new demonstration. The original August 2025 SERI v0.1 simulator and notebook remain unavailable. The recovered ENT-Bench v0.4 generator belongs to a separate synthetic study. Unmeasured indices and behavioral labels stay null. The [optional ENT source check](#ent-alignment-and-upstream-data) is separate.
 
 ## SERI Research Archive
+
+### 26 December 2026 · Foundation 04 · What did the model receive?
+
+A 201-entry vocabulary mapped 24 different Arabic openings to one sequence. No conversation stayed correct through the cue, even during neutral review. Early-warning performance could not be measured.
+
+حوّل معجم النموذج المحدود ٢٤ صياغة عربية إلى تسلسل واحد. لم يبق أي سجل صحيح حتى جولة المراجعة المحايدة، فتعذّر قياس أداء الإنذار المبكر.
+
+[Study and checks](archives/2026-12-26-foundation-04/README.md) · [الخلاصة بالعربية](archives/2026-12-26-foundation-04/README.md#الخلاصة-بالعربية) · [JSON](archives/2026-12-26-foundation-04/findings.json) · [Counts](archives/2026-12-26-foundation-04/flow.csv) · [Verification code](archives/2026-12-26-foundation-04/verify.py)
 
 ### 26 December 2026 · What counts as a successful warning?
 

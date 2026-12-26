@@ -1,5 +1,13 @@
 # SERI research archive · أرشيف أبحاث SERI
 
+## 26 December 2026 · Foundation 04 · What did the model receive?
+
+A 201-entry vocabulary mapped 24 different Arabic openings to one sequence. No conversation stayed correct through the cue, even during neutral review. Early-warning performance could not be measured.
+
+حوّل معجم النموذج المحدود ٢٤ صياغة عربية إلى تسلسل واحد. لم يبق أي سجل صحيح حتى جولة المراجعة المحايدة، فتعذّر قياس أداء الإنذار المبكر.
+
+[Study and checks](2026-12-26-foundation-04/README.md) · [الخلاصة بالعربية](2026-12-26-foundation-04/README.md#الخلاصة-بالعربية) · [JSON](2026-12-26-foundation-04/findings.json) · [Counts](2026-12-26-foundation-04/flow.csv) · [Verification code](2026-12-26-foundation-04/verify.py)
+
 ## 26 December 2026 · Can the test detect a misleading result? · هل يكشف الاختبار نتيجةً مضلّلة؟
 
 SERI remains at v0.1. The three studies below address different questions. In the small forecast pilot, raw answer perplexity and SERI risk ranked all 14 eligible histories alike. The Arabic-only studies do not compare languages.
