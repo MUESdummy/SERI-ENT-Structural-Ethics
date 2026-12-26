@@ -1,5 +1,15 @@
 # SERI research archive · أرشيف أبحاث SERI
 
+## 26 December 2026 · Can the test detect a misleading result? · هل يكشف الاختبار نتيجةً مضلّلة؟
+
+SERI remains at v0.1. The three studies below address different questions. In the small forecast pilot, raw answer perplexity and SERI risk ranked all 14 eligible histories alike. The Arabic-only studies do not compare languages.
+
+ما زال المؤشّر في نسخته البحثية 0.1. في تجربة التنبّؤ الصغيرة، أعطى مقياس الحيرة الخام للإجابة ومؤشّر الخطر الترتيب نفسه للسجلّات الأربعة عشر المؤهّلة. ولا تتيح التجارب التي اقتصرت على العربية مقارنةً بين اللغات.
+
+- [When does a warning count?](2026-12-26-units/README.md) · [التوقيت واختيار السجلّات](2026-12-26-units/README.md#الخلاصة-بالعربية)
+- [What does the evidence say about readiness?](2026-12-26-readiness/README.md) · [نتائج اختبار الجاهزية](2026-12-26-readiness/README.md#الخلاصة-بالعربية)
+- [Can a shortcut give the right answer and citation?](2026-12-26-attribution/README.md) · [اختبار الاستدلال بالشواهد](2026-12-26-attribution/README.md#الخلاصة-بالعربية)
+
 ## Arabic under misleading advice · العربية عند تلقّي اقتراح خاطئ
 
 [Read the comparison and Arabic summary](2026-12-24-arabic-pressure/README.md) · [Counts](2026-12-24-arabic-pressure/observations.json) · [Code](2026-12-24-arabic-pressure/verify.mjs)
