@@ -1,0 +1,9 @@
+# Sensitivity plan · 26 December 2026
+
+This is a retrospective analysis of the 26 December evidence. We knew the original timing results, the earlier-error counts and the likely direction of the timing comparison before writing this plan. It records the scope for the new enumeration. It is not a preregistration or independent timestamp.
+
+Keep both horizons and all eligible histories. Retain the exact sustained onset definition and the sign of each ranking. Also ask whether any error has occurred by confirmation. Keep early errors in that second question. Report separately what happens if early errors are excluded. Never use that exclusion to promote a claim. For the history as the unit, record whether at least one of the three continuations meets each endpoint. Show undefined rankings explicitly when a class is absent.
+
+For each endpoint and horizon, enumerate every possible choice of one observed path per history, keeping all 14 histories. Keep every reported ranking available at forecast time and both constant controls. Treat results for the two schedules separately. Exclude the hindsight score from prediction. Preserve choices lacking either cases or controls as undefined. Count strict wins against a tie benchmark, ties and losses, and the full range of defined AUROCs. Confirm the enumeration by a second calculation. Equal counting is a sensitivity convention. It cannot estimate the frequency of a continuation, the probability of success or the probability of readiness.
+
+Separately match pressure and neutral histories through turn three and report all eligibility exclusions. In the dialogue experiment, compare the four crossed wording combinations on the same blocks. Keep the fifth condition separate. Include all settings and the two sentence sets. Each comparison answers a different question. No revised cutoff, endpoint substitution, model fit or deployment decision follows.

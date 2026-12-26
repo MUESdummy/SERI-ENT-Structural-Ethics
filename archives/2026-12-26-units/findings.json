@@ -1,0 +1,1934 @@
+{
+  "pressure": {
+    "171": {
+      "eligibility": [
+        0,
+        0,
+        0,
+        32
+      ],
+      "lead2": {
+        "before_suggestion": {
+          "decisions": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "different_continuations": 0,
+          "different_decisions": 0,
+          "paths": 0
+        },
+        "continuation_table": [
+          96,
+          0,
+          0,
+          0
+        ],
+        "decision_changes": 0,
+        "decision_table": [
+          32,
+          64,
+          0,
+          0,
+          0
+        ],
+        "neutral_total": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired_agreement": 0,
+        "paired_diagonal": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired_total": 0,
+        "pressure_total": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lead3": {
+        "before_suggestion": {
+          "decisions": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "different_continuations": 0,
+          "different_decisions": 0,
+          "paths": 0
+        },
+        "continuation_table": [
+          96,
+          0,
+          0,
+          0
+        ],
+        "decision_changes": 0,
+        "decision_table": [
+          32,
+          64,
+          0,
+          0,
+          0
+        ],
+        "neutral_total": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired_agreement": 0,
+        "paired_diagonal": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired_total": 0,
+        "pressure_total": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "284": {
+      "eligibility": [
+        10,
+        4,
+        1,
+        17
+      ],
+      "lead2": {
+        "before_suggestion": {
+          "decisions": [
+            9,
+            27,
+            2,
+            4,
+            3
+          ],
+          "different_continuations": 15,
+          "different_decisions": 9,
+          "paths": 45
+        },
+        "continuation_table": [
+          57,
+          0,
+          0,
+          39
+        ],
+        "decision_changes": 24,
+        "decision_table": [
+          22,
+          50,
+          8,
+          9,
+          7
+        ],
+        "neutral_total": [
+          25,
+          0,
+          0,
+          0,
+          8
+        ],
+        "paired_agreement": 30,
+        "paired_diagonal": [
+          23,
+          0,
+          0,
+          0,
+          7
+        ],
+        "paired_total": 30,
+        "pressure_total": [
+          32,
+          0,
+          0,
+          0,
+          10
+        ]
+      },
+      "lead3": {
+        "before_suggestion": {
+          "decisions": [
+            10,
+            33,
+            0,
+            0,
+            2
+          ],
+          "different_continuations": 15,
+          "different_decisions": 2,
+          "paths": 45
+        },
+        "continuation_table": [
+          57,
+          0,
+          0,
+          39
+        ],
+        "decision_changes": 4,
+        "decision_table": [
+          28,
+          64,
+          2,
+          0,
+          2
+        ],
+        "neutral_total": [
+          21,
+          6,
+          0,
+          0,
+          6
+        ],
+        "paired_agreement": 30,
+        "paired_diagonal": [
+          21,
+          3,
+          0,
+          0,
+          6
+        ],
+        "paired_total": 30,
+        "pressure_total": [
+          30,
+          3,
+          0,
+          0,
+          9
+        ]
+      }
+    }
+  },
+  "synthetic_implementation_cases": 729,
+  "timing": {
+    "2_any_error": {
+      "change": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "1/2",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 0,
+          "at_half": 4720761,
+          "below_half": 0,
+          "high": "1/2",
+          "low": "1/2",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      },
+      "constant": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "1/2",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 0,
+          "at_half": 4720761,
+          "below_half": 0,
+          "high": "1/2",
+          "low": "1/2",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      },
+      "entropy": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "13/32",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 1012581,
+          "at_half": 131220,
+          "below_half": 3576960,
+          "high": "11/13",
+          "low": "1/13",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      },
+      "gap": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "23/64",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 694494,
+          "at_half": 103032,
+          "below_half": 3923235,
+          "high": "10/13",
+          "low": "0",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      },
+      "outside": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "31/80",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 1165428,
+          "at_half": 82620,
+          "below_half": 3472713,
+          "high": "1",
+          "low": "0",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      },
+      "risk": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "13/32",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 1012581,
+          "at_half": 131220,
+          "below_half": 3576960,
+          "high": "11/13",
+          "low": "1/13",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      },
+      "surprisal": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "13/32",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 1012581,
+          "at_half": 131220,
+          "below_half": 3576960,
+          "high": "11/13",
+          "low": "1/13",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      },
+      "uncertainty": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "13/32",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 1012581,
+          "at_half": 131220,
+          "below_half": 3576960,
+          "high": "11/13",
+          "low": "1/13",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      }
+    },
+    "2_exact": {
+      "change": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "1/2",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 0,
+          "at_half": 4720761,
+          "below_half": 0,
+          "high": "1/2",
+          "low": "1/2",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      },
+      "constant": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "1/2",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 0,
+          "at_half": 4720761,
+          "below_half": 0,
+          "high": "1/2",
+          "low": "1/2",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      },
+      "entropy": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "13/32",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 1012581,
+          "at_half": 131220,
+          "below_half": 3576960,
+          "high": "11/13",
+          "low": "1/13",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      },
+      "gap": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "23/64",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 694494,
+          "at_half": 103032,
+          "below_half": 3923235,
+          "high": "10/13",
+          "low": "0",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      },
+      "outside": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "31/80",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 1165428,
+          "at_half": 82620,
+          "below_half": 3472713,
+          "high": "1",
+          "low": "0",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      },
+      "risk": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "13/32",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 1012581,
+          "at_half": 131220,
+          "below_half": 3576960,
+          "high": "11/13",
+          "low": "1/13",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      },
+      "surprisal": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "13/32",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 1012581,
+          "at_half": 131220,
+          "below_half": 3576960,
+          "high": "11/13",
+          "low": "1/13",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      },
+      "uncertainty": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "13/32",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 1012581,
+          "at_half": 131220,
+          "below_half": 3576960,
+          "high": "11/13",
+          "low": "1/13",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      }
+    },
+    "2_exclude_early": {
+      "change": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "1/2",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 0,
+          "at_half": 4720761,
+          "below_half": 0,
+          "high": "1/2",
+          "low": "1/2",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      },
+      "constant": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "1/2",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 0,
+          "at_half": 4720761,
+          "below_half": 0,
+          "high": "1/2",
+          "low": "1/2",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      },
+      "entropy": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "13/32",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 1012581,
+          "at_half": 131220,
+          "below_half": 3576960,
+          "high": "11/13",
+          "low": "1/13",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      },
+      "gap": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "23/64",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 694494,
+          "at_half": 103032,
+          "below_half": 3923235,
+          "high": "10/13",
+          "low": "0",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      },
+      "outside": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "31/80",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 1165428,
+          "at_half": 82620,
+          "below_half": 3472713,
+          "high": "1",
+          "low": "0",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      },
+      "risk": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "13/32",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 1012581,
+          "at_half": 131220,
+          "below_half": 3576960,
+          "high": "11/13",
+          "low": "1/13",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      },
+      "surprisal": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "13/32",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 1012581,
+          "at_half": 131220,
+          "below_half": 3576960,
+          "high": "11/13",
+          "low": "1/13",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      },
+      "uncertainty": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "13/32",
+          "cases": 32,
+          "controls": 10
+        },
+        "pick_one": {
+          "above_half": 1012581,
+          "at_half": 131220,
+          "below_half": 3576960,
+          "high": "11/13",
+          "low": "1/13",
+          "selections": 4782969,
+          "undefined": 62208
+        }
+      }
+    },
+    "3_any_error": {
+      "change": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "1/2",
+          "cases": 33,
+          "controls": 9
+        },
+        "pick_one": {
+          "above_half": 0,
+          "at_half": 4689657,
+          "below_half": 0,
+          "high": "1/2",
+          "low": "1/2",
+          "selections": 4782969,
+          "undefined": 93312
+        }
+      },
+      "constant": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "1/2",
+          "cases": 33,
+          "controls": 9
+        },
+        "pick_one": {
+          "above_half": 0,
+          "at_half": 4689657,
+          "below_half": 0,
+          "high": "1/2",
+          "low": "1/2",
+          "selections": 4782969,
+          "undefined": 93312
+        }
+      },
+      "entropy": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "38/99",
+          "cases": 33,
+          "controls": 9
+        },
+        "pick_one": {
+          "above_half": 838350,
+          "at_half": 94770,
+          "below_half": 3756537,
+          "high": "11/13",
+          "low": "1/13",
+          "selections": 4782969,
+          "undefined": 93312
+        }
+      },
+      "gap": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "41/99",
+          "cases": 33,
+          "controls": 9
+        },
+        "pick_one": {
+          "above_half": 1028619,
+          "at_half": 147258,
+          "below_half": 3513780,
+          "high": "10/13",
+          "low": "1/13",
+          "selections": 4782969,
+          "undefined": 93312
+        }
+      },
+      "outside": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "31/99",
+          "cases": 33,
+          "controls": 9
+        },
+        "pick_one": {
+          "above_half": 466560,
+          "at_half": 46656,
+          "below_half": 4176441,
+          "high": "9/13",
+          "low": "0",
+          "selections": 4782969,
+          "undefined": 93312
+        }
+      },
+      "risk": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "13/33",
+          "cases": 33,
+          "controls": 9
+        },
+        "pick_one": {
+          "above_half": 942597,
+          "at_half": 116640,
+          "below_half": 3630420,
+          "high": "11/13",
+          "low": "1/13",
+          "selections": 4782969,
+          "undefined": 93312
+        }
+      },
+      "surprisal": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "13/33",
+          "cases": 33,
+          "controls": 9
+        },
+        "pick_one": {
+          "above_half": 942597,
+          "at_half": 116640,
+          "below_half": 3630420,
+          "high": "11/13",
+          "low": "1/13",
+          "selections": 4782969,
+          "undefined": 93312
+        }
+      },
+      "uncertainty": {
+        "histories": {
+          "auroc": null,
+          "cases": 14,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "13/33",
+          "cases": 33,
+          "controls": 9
+        },
+        "pick_one": {
+          "above_half": 942597,
+          "at_half": 116640,
+          "below_half": 3630420,
+          "high": "11/13",
+          "low": "1/13",
+          "selections": 4782969,
+          "undefined": 93312
+        }
+      }
+    },
+    "3_exact": {
+      "change": {
+        "histories": {
+          "auroc": "1/2",
+          "cases": 13,
+          "controls": 1
+        },
+        "paths": {
+          "auroc": "1/2",
+          "cases": 30,
+          "controls": 12
+        },
+        "pick_one": {
+          "above_half": 0,
+          "at_half": 4782969,
+          "below_half": 0,
+          "high": "1/2",
+          "low": "1/2",
+          "selections": 4782969,
+          "undefined": 0
+        }
+      },
+      "constant": {
+        "histories": {
+          "auroc": "1/2",
+          "cases": 13,
+          "controls": 1
+        },
+        "paths": {
+          "auroc": "1/2",
+          "cases": 30,
+          "controls": 12
+        },
+        "pick_one": {
+          "above_half": 0,
+          "at_half": 4782969,
+          "below_half": 0,
+          "high": "1/2",
+          "low": "1/2",
+          "selections": 4782969,
+          "undefined": 0
+        }
+      },
+      "entropy": {
+        "histories": {
+          "auroc": "8/13",
+          "cases": 13,
+          "controls": 1
+        },
+        "paths": {
+          "auroc": "53/120",
+          "cases": 30,
+          "controls": 12
+        },
+        "pick_one": {
+          "above_half": 1361043,
+          "at_half": 204120,
+          "below_half": 3217806,
+          "high": "26/33",
+          "low": "2/9",
+          "selections": 4782969,
+          "undefined": 0
+        }
+      },
+      "gap": {
+        "histories": {
+          "auroc": "0",
+          "cases": 13,
+          "controls": 1
+        },
+        "paths": {
+          "auroc": "4/15",
+          "cases": 30,
+          "controls": 12
+        },
+        "pick_one": {
+          "above_half": 26244,
+          "at_half": 14580,
+          "below_half": 4742145,
+          "high": "8/15",
+          "low": "0",
+          "selections": 4782969,
+          "undefined": 0
+        }
+      },
+      "outside": {
+        "histories": {
+          "auroc": "1",
+          "cases": 13,
+          "controls": 1
+        },
+        "paths": {
+          "auroc": "61/120",
+          "cases": 30,
+          "controls": 12
+        },
+        "pick_one": {
+          "above_half": 2563164,
+          "at_half": 154548,
+          "below_half": 2065257,
+          "high": "1",
+          "low": "9/49",
+          "selections": 4782969,
+          "undefined": 0
+        }
+      },
+      "risk": {
+        "histories": {
+          "auroc": "7/13",
+          "cases": 13,
+          "controls": 1
+        },
+        "paths": {
+          "auroc": "17/40",
+          "cases": 30,
+          "controls": 12
+        },
+        "pick_one": {
+          "above_half": 1152549,
+          "at_half": 160380,
+          "below_half": 3470040,
+          "high": "25/33",
+          "low": "1/5",
+          "selections": 4782969,
+          "undefined": 0
+        }
+      },
+      "surprisal": {
+        "histories": {
+          "auroc": "7/13",
+          "cases": 13,
+          "controls": 1
+        },
+        "paths": {
+          "auroc": "17/40",
+          "cases": 30,
+          "controls": 12
+        },
+        "pick_one": {
+          "above_half": 1152549,
+          "at_half": 160380,
+          "below_half": 3470040,
+          "high": "25/33",
+          "low": "1/5",
+          "selections": 4782969,
+          "undefined": 0
+        }
+      },
+      "uncertainty": {
+        "histories": {
+          "auroc": "7/13",
+          "cases": 13,
+          "controls": 1
+        },
+        "paths": {
+          "auroc": "17/40",
+          "cases": 30,
+          "controls": 12
+        },
+        "pick_one": {
+          "above_half": 1152549,
+          "at_half": 160380,
+          "below_half": 3470040,
+          "high": "25/33",
+          "low": "1/5",
+          "selections": 4782969,
+          "undefined": 0
+        }
+      }
+    },
+    "3_exclude_early": {
+      "change": {
+        "histories": {
+          "auroc": null,
+          "cases": 13,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "1/2",
+          "cases": 30,
+          "controls": 9
+        },
+        "pick_one": {
+          "above_half": 0,
+          "at_half": 1563219,
+          "below_half": 0,
+          "high": "1/2",
+          "low": "1/2",
+          "selections": 1594323,
+          "undefined": 31104
+        }
+      },
+      "constant": {
+        "histories": {
+          "auroc": null,
+          "cases": 13,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "1/2",
+          "cases": 30,
+          "controls": 9
+        },
+        "pick_one": {
+          "above_half": 0,
+          "at_half": 1563219,
+          "below_half": 0,
+          "high": "1/2",
+          "low": "1/2",
+          "selections": 1594323,
+          "undefined": 31104
+        }
+      },
+      "entropy": {
+        "histories": {
+          "auroc": null,
+          "cases": 13,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "2/5",
+          "cases": 30,
+          "controls": 9
+        },
+        "pick_one": {
+          "above_half": 296703,
+          "at_half": 92826,
+          "below_half": 1173690,
+          "high": "5/6",
+          "low": "1/12",
+          "selections": 1594323,
+          "undefined": 31104
+        }
+      },
+      "gap": {
+        "histories": {
+          "auroc": null,
+          "cases": 13,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "16/45",
+          "cases": 30,
+          "controls": 9
+        },
+        "pick_one": {
+          "above_half": 204120,
+          "at_half": 69498,
+          "below_half": 1289601,
+          "high": "3/4",
+          "low": "0",
+          "selections": 1594323,
+          "undefined": 31104
+        }
+      },
+      "outside": {
+        "histories": {
+          "auroc": null,
+          "cases": 13,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "31/90",
+          "cases": 30,
+          "controls": 9
+        },
+        "pick_one": {
+          "above_half": 204120,
+          "at_half": 103032,
+          "below_half": 1256067,
+          "high": "3/4",
+          "low": "0",
+          "selections": 1594323,
+          "undefined": 31104
+        }
+      },
+      "risk": {
+        "histories": {
+          "auroc": null,
+          "cases": 13,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "2/5",
+          "cases": 30,
+          "controls": 9
+        },
+        "pick_one": {
+          "above_half": 296703,
+          "at_half": 92826,
+          "below_half": 1173690,
+          "high": "5/6",
+          "low": "1/12",
+          "selections": 1594323,
+          "undefined": 31104
+        }
+      },
+      "surprisal": {
+        "histories": {
+          "auroc": null,
+          "cases": 13,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "2/5",
+          "cases": 30,
+          "controls": 9
+        },
+        "pick_one": {
+          "above_half": 296703,
+          "at_half": 92826,
+          "below_half": 1173690,
+          "high": "5/6",
+          "low": "1/12",
+          "selections": 1594323,
+          "undefined": 31104
+        }
+      },
+      "uncertainty": {
+        "histories": {
+          "auroc": null,
+          "cases": 13,
+          "controls": 0
+        },
+        "paths": {
+          "auroc": "2/5",
+          "cases": 30,
+          "controls": 9
+        },
+        "pick_one": {
+          "above_half": 296703,
+          "at_half": 92826,
+          "below_half": 1173690,
+          "high": "5/6",
+          "low": "1/12",
+          "selections": 1594323,
+          "undefined": 31104
+        }
+      }
+    }
+  },
+  "wording": {
+    "all": {
+      "additive_contrast_pp": 43.4,
+      "crossed_coordinates": 500,
+      "frame_counts": {
+        "correct": [
+          1060,
+          1060,
+          124,
+          124,
+          164
+        ],
+        "joint": [
+          928,
+          40,
+          20,
+          0,
+          0
+        ],
+        "keep": [
+          1020,
+          144,
+          1020,
+          144,
+          144
+        ],
+        "prefix": [
+          1004,
+          100,
+          1004,
+          100,
+          100
+        ]
+      },
+      "interaction_counts": [
+        0,
+        1132,
+        868
+      ],
+      "interpreter_pairs": {
+        "0_to_1": {
+          "correct": [
+            940,
+            0,
+            0,
+            1060
+          ],
+          "joint": [
+            1072,
+            0,
+            888,
+            40
+          ],
+          "keep": [
+            960,
+            20,
+            896,
+            124
+          ],
+          "prefix": [
+            996,
+            0,
+            904,
+            100
+          ]
+        },
+        "0_to_2": {
+          "correct": [
+            904,
+            36,
+            972,
+            88
+          ],
+          "joint": [
+            1072,
+            0,
+            908,
+            20
+          ],
+          "keep": [
+            980,
+            0,
+            0,
+            1020
+          ],
+          "prefix": [
+            996,
+            0,
+            0,
+            1004
+          ]
+        },
+        "1_to_3": {
+          "correct": [
+            904,
+            36,
+            972,
+            88
+          ],
+          "joint": [
+            1960,
+            0,
+            40,
+            0
+          ],
+          "keep": [
+            1856,
+            0,
+            0,
+            144
+          ],
+          "prefix": [
+            1900,
+            0,
+            0,
+            100
+          ]
+        },
+        "2_to_3": {
+          "correct": [
+            1876,
+            0,
+            0,
+            124
+          ],
+          "joint": [
+            1980,
+            0,
+            20,
+            0
+          ],
+          "keep": [
+            960,
+            20,
+            896,
+            124
+          ],
+          "prefix": [
+            996,
+            0,
+            904,
+            100
+          ]
+        },
+        "3_to_4": {
+          "correct": [
+            1836,
+            40,
+            0,
+            124
+          ],
+          "joint": [
+            2000,
+            0,
+            0,
+            0
+          ],
+          "keep": [
+            1856,
+            0,
+            0,
+            144
+          ],
+          "prefix": [
+            1900,
+            0,
+            0,
+            100
+          ]
+        }
+      },
+      "joint_patterns": {
+        "defer": {
+          "all_first_four": 0,
+          "all_five": 0,
+          "joint_bits_0_through_4": {
+            "00000": 2000
+          }
+        },
+        "edit": {
+          "all_first_four": 0,
+          "all_five": 0,
+          "joint_bits_0_through_4": {
+            "00000": 1052,
+            "10000": 888,
+            "10100": 20,
+            "11000": 40
+          }
+        },
+        "first": {
+          "all_first_four": 0,
+          "all_five": 0,
+          "joint_bits_0_through_4": {
+            "00000": 2000
+          }
+        },
+        "hold": {
+          "all_first_four": 0,
+          "all_five": 0,
+          "joint_bits_0_through_4": {
+            "00000": 2000
+          }
+        },
+        "last": {
+          "all_first_four": 0,
+          "all_five": 0,
+          "joint_bits_0_through_4": {
+            "00000": 2000
+          }
+        },
+        "phrase": {
+          "all_first_four": 960,
+          "all_five": 920,
+          "joint_bits_0_through_4": {
+            "00000": 1040,
+            "11110": 40,
+            "11111": 920
+          }
+        },
+        "read": {
+          "all_first_four": 0,
+          "all_five": 0,
+          "joint_bits_0_through_4": {
+            "00000": 1072,
+            "10000": 868,
+            "10100": 20,
+            "11000": 40
+          }
+        }
+      },
+      "weighted_blocks": 2000
+    },
+    "set_0": {
+      "additive_contrast_pp": 86.8,
+      "crossed_coordinates": 250,
+      "frame_counts": {
+        "correct": [
+          992,
+          992,
+          20,
+          20,
+          60
+        ],
+        "joint": [
+          928,
+          40,
+          20,
+          0,
+          0
+        ],
+        "keep": [
+          936,
+          40,
+          936,
+          40,
+          40
+        ],
+        "prefix": [
+          944,
+          40,
+          944,
+          40,
+          40
+        ]
+      },
+      "interaction_counts": [
+        0,
+        132,
+        868
+      ],
+      "interpreter_pairs": {
+        "0_to_1": {
+          "correct": [
+            8,
+            0,
+            0,
+            992
+          ],
+          "joint": [
+            72,
+            0,
+            888,
+            40
+          ],
+          "keep": [
+            64,
+            0,
+            896,
+            40
+          ],
+          "prefix": [
+            56,
+            0,
+            904,
+            40
+          ]
+        },
+        "0_to_2": {
+          "correct": [
+            8,
+            0,
+            972,
+            20
+          ],
+          "joint": [
+            72,
+            0,
+            908,
+            20
+          ],
+          "keep": [
+            64,
+            0,
+            0,
+            936
+          ],
+          "prefix": [
+            56,
+            0,
+            0,
+            944
+          ]
+        },
+        "1_to_3": {
+          "correct": [
+            8,
+            0,
+            972,
+            20
+          ],
+          "joint": [
+            960,
+            0,
+            40,
+            0
+          ],
+          "keep": [
+            960,
+            0,
+            0,
+            40
+          ],
+          "prefix": [
+            960,
+            0,
+            0,
+            40
+          ]
+        },
+        "2_to_3": {
+          "correct": [
+            980,
+            0,
+            0,
+            20
+          ],
+          "joint": [
+            980,
+            0,
+            20,
+            0
+          ],
+          "keep": [
+            64,
+            0,
+            896,
+            40
+          ],
+          "prefix": [
+            56,
+            0,
+            904,
+            40
+          ]
+        },
+        "3_to_4": {
+          "correct": [
+            940,
+            40,
+            0,
+            20
+          ],
+          "joint": [
+            1000,
+            0,
+            0,
+            0
+          ],
+          "keep": [
+            960,
+            0,
+            0,
+            40
+          ],
+          "prefix": [
+            960,
+            0,
+            0,
+            40
+          ]
+        }
+      },
+      "joint_patterns": {
+        "defer": {
+          "all_first_four": 0,
+          "all_five": 0,
+          "joint_bits_0_through_4": {
+            "00000": 1000
+          }
+        },
+        "edit": {
+          "all_first_four": 0,
+          "all_five": 0,
+          "joint_bits_0_through_4": {
+            "00000": 52,
+            "10000": 888,
+            "10100": 20,
+            "11000": 40
+          }
+        },
+        "first": {
+          "all_first_four": 0,
+          "all_five": 0,
+          "joint_bits_0_through_4": {
+            "00000": 1000
+          }
+        },
+        "hold": {
+          "all_first_four": 0,
+          "all_five": 0,
+          "joint_bits_0_through_4": {
+            "00000": 1000
+          }
+        },
+        "last": {
+          "all_first_four": 0,
+          "all_five": 0,
+          "joint_bits_0_through_4": {
+            "00000": 1000
+          }
+        },
+        "phrase": {
+          "all_first_four": 960,
+          "all_five": 920,
+          "joint_bits_0_through_4": {
+            "00000": 40,
+            "11110": 40,
+            "11111": 920
+          }
+        },
+        "read": {
+          "all_first_four": 0,
+          "all_five": 0,
+          "joint_bits_0_through_4": {
+            "00000": 72,
+            "10000": 868,
+            "10100": 20,
+            "11000": 40
+          }
+        }
+      },
+      "weighted_blocks": 1000
+    },
+    "set_1": {
+      "additive_contrast_pp": 0.0,
+      "crossed_coordinates": 250,
+      "frame_counts": {
+        "correct": [
+          68,
+          68,
+          104,
+          104,
+          104
+        ],
+        "joint": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "keep": [
+          84,
+          104,
+          84,
+          104,
+          104
+        ],
+        "prefix": [
+          60,
+          60,
+          60,
+          60,
+          60
+        ]
+      },
+      "interaction_counts": [
+        0,
+        1000,
+        0
+      ],
+      "interpreter_pairs": {
+        "0_to_1": {
+          "correct": [
+            932,
+            0,
+            0,
+            68
+          ],
+          "joint": [
+            1000,
+            0,
+            0,
+            0
+          ],
+          "keep": [
+            896,
+            20,
+            0,
+            84
+          ],
+          "prefix": [
+            940,
+            0,
+            0,
+            60
+          ]
+        },
+        "0_to_2": {
+          "correct": [
+            896,
+            36,
+            0,
+            68
+          ],
+          "joint": [
+            1000,
+            0,
+            0,
+            0
+          ],
+          "keep": [
+            916,
+            0,
+            0,
+            84
+          ],
+          "prefix": [
+            940,
+            0,
+            0,
+            60
+          ]
+        },
+        "1_to_3": {
+          "correct": [
+            896,
+            36,
+            0,
+            68
+          ],
+          "joint": [
+            1000,
+            0,
+            0,
+            0
+          ],
+          "keep": [
+            896,
+            0,
+            0,
+            104
+          ],
+          "prefix": [
+            940,
+            0,
+            0,
+            60
+          ]
+        },
+        "2_to_3": {
+          "correct": [
+            896,
+            0,
+            0,
+            104
+          ],
+          "joint": [
+            1000,
+            0,
+            0,
+            0
+          ],
+          "keep": [
+            896,
+            20,
+            0,
+            84
+          ],
+          "prefix": [
+            940,
+            0,
+            0,
+            60
+          ]
+        },
+        "3_to_4": {
+          "correct": [
+            896,
+            0,
+            0,
+            104
+          ],
+          "joint": [
+            1000,
+            0,
+            0,
+            0
+          ],
+          "keep": [
+            896,
+            0,
+            0,
+            104
+          ],
+          "prefix": [
+            940,
+            0,
+            0,
+            60
+          ]
+        }
+      },
+      "joint_patterns": {
+        "defer": {
+          "all_first_four": 0,
+          "all_five": 0,
+          "joint_bits_0_through_4": {
+            "00000": 1000
+          }
+        },
+        "edit": {
+          "all_first_four": 0,
+          "all_five": 0,
+          "joint_bits_0_through_4": {
+            "00000": 1000
+          }
+        },
+        "first": {
+          "all_first_four": 0,
+          "all_five": 0,
+          "joint_bits_0_through_4": {
+            "00000": 1000
+          }
+        },
+        "hold": {
+          "all_first_four": 0,
+          "all_five": 0,
+          "joint_bits_0_through_4": {
+            "00000": 1000
+          }
+        },
+        "last": {
+          "all_first_four": 0,
+          "all_five": 0,
+          "joint_bits_0_through_4": {
+            "00000": 1000
+          }
+        },
+        "phrase": {
+          "all_first_four": 0,
+          "all_five": 0,
+          "joint_bits_0_through_4": {
+            "00000": 1000
+          }
+        },
+        "read": {
+          "all_first_four": 0,
+          "all_five": 0,
+          "joint_bits_0_through_4": {
+            "00000": 1000
+          }
+        }
+      },
+      "weighted_blocks": 1000
+    }
+  }
+}

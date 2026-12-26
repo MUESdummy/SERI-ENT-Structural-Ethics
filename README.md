@@ -72,6 +72,12 @@ python3 archives/2026-12-19-paired/recount.py
 
 ## SERI Research Archive
 
+### 26 December 2026 · What counts as a successful warning?
+
+At three turns ahead, the same forecasts scored 0.425 on exact sustained onset and about 0.394 on any error by confirmation. All 14 eligible histories had a failure on at least one continuation. The risk score and raw perplexity ranked the histories alike under every selection of one recorded continuation per history. This retrospective check leaves the original test and v0.1 status intact.
+
+[Timing and results](archives/2026-12-26-units/) · [Pressure and selection](archives/2026-12-26-units/paired.md) · [Wording and joint success](archives/2026-12-26-units/factorial.md) · [Reproduce](archives/2026-12-26-units/verify.py) · [بالعربية](archives/2026-12-26-units/README.md#الخلاصة-بالعربية)
+
 ### 26 December 2026 · Warning time and Arabic dialogue transfer
 
 [Methods and decision](archives/2026-12-26-readiness/) · [All pilot rankings](archives/2026-12-26-readiness/timing.md) · [50,000 scripted conversations](archives/2026-12-26-readiness/transfer.md) · [Offline verification](archives/2026-12-26-readiness/verify.py)

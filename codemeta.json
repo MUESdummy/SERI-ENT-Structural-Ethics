@@ -116,7 +116,10 @@
     "forecast timing",
     "dialogue transfer",
     "early warning evaluation",
-    "الإنذار المبكّر"
+    "الإنذار المبكّر",
+    "forecast evaluation",
+    "clustered data",
+    "Arabic dialogue testing"
   ],
   "citation": [
     {
@@ -216,6 +219,13 @@
       "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-26-readiness",
       "datePublished": "2026-12-26",
       "description": "50,000 scripted interpreter paths and a separate small model pilot. No added risk ordering over raw perplexity in 14 eligible histories. No validation or release promotion."
+    },
+    {
+      "@type": "schema:CreativeWork",
+      "name": "What counts as a successful warning?",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-26-units",
+      "datePublished": "2026-12-26",
+      "description": "Exploratory reanalysis of the same 14 eligible histories. Exact onset at +3 yielded AUROC 0.425. Any error by confirmation yielded about 0.394. Both match raw answer perplexity. Selection after pressure can hide differences. No new validation or change of version."
     }
   ],
   "relatedLink": [
@@ -239,7 +249,8 @@
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-s1/losses.csv",
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-s1/findings.json",
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-s1/verify.py",
-    "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-26-attribution/findings.json"
+    "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-26-attribution/findings.json",
+    "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-26-units/findings.json"
   ],
   "dateModified": "2026-12-26"
 }
