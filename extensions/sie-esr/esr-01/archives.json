@@ -1,0 +1,782 @@
+{
+  "SERI_ESR_01.zip": {
+    "sha256": "11fb749d83965da1f35c3891fa92ace12d855ab26499b62db3db20a29dea5841",
+    "size_bytes": 4108573,
+    "entries": [
+      {
+        "name": "FROZEN.sha256",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          21,
+          28
+        ],
+        "sha256": "825bc36f4ac031d689ee029cac64ba8feaba1d4c794498c24cb1819f34d9d388"
+      },
+      {
+        "name": "LICENSE",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          19,
+          6
+        ],
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      {
+        "name": "PROTOCOL.md",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          21,
+          26
+        ],
+        "sha256": "6d80b926ab61fdfd348cabaa06ae3f50914d7a28931144712207cf8e20b7dc2e"
+      },
+      {
+        "name": "README.md",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          25,
+          46
+        ],
+        "sha256": "cc92afda3a14a7c182fbdb3a8fa4cb6aa68e361cd234478c35bc8e482f1776b3"
+      },
+      {
+        "name": "REPLAY.txt",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          27,
+          4
+        ],
+        "sha256": "860951a226649b78df7de15c75785ed99c720e7af3f380d6f0af08ea941dfa83"
+      },
+      {
+        "name": "REPORT.md",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          27,
+          4
+        ],
+        "sha256": "c9101b0aad350483f7a21087da3c2a5444846ed245d25ae98d17c2568ce163fb"
+      },
+      {
+        "name": "SHA256SUMS",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          27,
+          6
+        ],
+        "sha256": "29f7d71dfbe58bbad3d66827807781383aad5e43891b07a37484a0ce019083c7"
+      },
+      {
+        "name": "audit.py",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          20,
+          0
+        ],
+        "sha256": "8e51fb4947c807d78876d2c6360bc804eea720ee6a35f5d56246e5c5e93a5272"
+      },
+      {
+        "name": "cases.jsonl.gz",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          21,
+          28
+        ],
+        "sha256": "ac8c08a01fe72cc596f4339f5a5971cc1c635e2d9d74eff971ad3545dee8a1e3"
+      },
+      {
+        "name": "design.py",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          20,
+          30
+        ],
+        "sha256": "f3a00b9116e425405476045034d4243183ded6661b9d5f11a212a3912c832e89"
+      },
+      {
+        "name": "dialogue.py",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          25,
+          16
+        ],
+        "sha256": "b98ff1a988a6df313a111c8438e017dee1a266b7f1668af9bced5b043f797cc5"
+      },
+      {
+        "name": "gru_171.npz",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          19,
+          6
+        ],
+        "sha256": "52e5fcd0893e78dd5d60d678c53ec0ce39f422c05f40345c929afeae95ac251a"
+      },
+      {
+        "name": "gru_284.npz",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          19,
+          6
+        ],
+        "sha256": "de1c298cbf2c2485d297c1e677ed73f531849a9f3a98d37976ed37b9a88a727e"
+      },
+      {
+        "name": "model.py",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          19,
+          6
+        ],
+        "sha256": "86b21356d1e819a37440cfeb65874f3b24b97548a9f11c3706b880a1ffd1438c"
+      },
+      {
+        "name": "output/audit.json",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          21,
+          58
+        ],
+        "sha256": "ad6110accddb66c42095f1e2992c3fcd65d81dbb573da3d683b6eadbf039a72a"
+      },
+      {
+        "name": "output/cases.jsonl.gz",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          21,
+          56
+        ],
+        "sha256": "ac8c08a01fe72cc596f4339f5a5971cc1c635e2d9d74eff971ad3545dee8a1e3"
+      },
+      {
+        "name": "output/comparison.csv",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          22,
+          10
+        ],
+        "sha256": "179c514369abeb7606a1407070a608136ede6a99cb80b850609e3ba3ebe9a1f3"
+      },
+      {
+        "name": "output/confusion.csv",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          22,
+          10
+        ],
+        "sha256": "7ee08ad1065d525d2236da5dcef3f4549cfa696103d444af4addcf0daa1a9795"
+      },
+      {
+        "name": "output/encoding.json",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          21,
+          56
+        ],
+        "sha256": "fdcc0564b97650723e353547c43f7db7682fb8d8d90ec20a49133867546070ae"
+      },
+      {
+        "name": "output/paired.csv",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          22,
+          10
+        ],
+        "sha256": "2aa6ea821e979f3ba22891cf5c8e19b8af82ea9f38ca18805f0daadb9675ebb0"
+      },
+      {
+        "name": "output/predictions.csv",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          21,
+          56
+        ],
+        "sha256": "c3f349ac13888593822ced2ce215d38a73320c6602b26dc7f6da40e58d6e7830"
+      },
+      {
+        "name": "output/predictions.sha256",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          21,
+          56
+        ],
+        "sha256": "5182face269b8e84d92990f67b774dac00ed8e6328d9c83bd2fbcd2eeaf72129"
+      },
+      {
+        "name": "output/review.json",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          24,
+          34
+        ],
+        "sha256": "495228bdf66c128db73d0c3a6163771a83d0b2ea69ce28d484d5b2192b9e65f9"
+      },
+      {
+        "name": "output/scalar171.json",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          23,
+          32
+        ],
+        "sha256": "decffe9277eab36b76383e1e324ac25ef7e045ddcbbbc530691ba9f9a603903c"
+      },
+      {
+        "name": "output/scalar284.json",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          23,
+          32
+        ],
+        "sha256": "0a8f6ff96b0dd915b863b7eb1b0c7f6c0d4b0fd2cc095e6408edd3f8643926fe"
+      },
+      {
+        "name": "output/scales.json",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          25,
+          0
+        ],
+        "sha256": "353e6fb15e0937c2167ac58c9281167092eecaec67a41f82359dc441a8160a7a"
+      },
+      {
+        "name": "output/scores.csv",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          22,
+          10
+        ],
+        "sha256": "80cee2ad282c5ff48876aaa16d27a186058d0f85db2f6fe3ca09b556e7c92190"
+      },
+      {
+        "name": "output/stimuli.jsonl.gz",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          21,
+          46
+        ],
+        "sha256": "70341a7bde2eff0e5c509b361990435e5a4e26c8a34142ab510e74b20b0e7ca9"
+      },
+      {
+        "name": "policy.py",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          19,
+          8
+        ],
+        "sha256": "74dd5f0282fbc87c64e176338c6150cd8c550e9bdf52ced92c432ead437ce6b8"
+      },
+      {
+        "name": "preflight/blind.json",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          20,
+          30
+        ],
+        "sha256": "3620c91b3d585ffc3687e0d744572e0f04424bdb212bc10bbb42bd5fcb49f686"
+      },
+      {
+        "name": "preflight/design_draft.py",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          20,
+          30
+        ],
+        "sha256": "217dd5578b6e7e032f7da4186d67b64bd3226e5b16dee7cebbb3843b406506a1"
+      },
+      {
+        "name": "preflight/early-lock",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          20,
+          30
+        ],
+        "sha256": "2e6666e8aed6ae905094a96c7643ccffad4eb387745feb26900aad5bf5c008fd"
+      },
+      {
+        "name": "preflight/picks.json",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          20,
+          30
+        ],
+        "sha256": "896216bda047412fa53550a7e52583d07f7405851f6f97803c92ac202a2f8db4"
+      },
+      {
+        "name": "preflight/reader.json",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          21,
+          0
+        ],
+        "sha256": "5983f0ecb6502a7bcd40864c388299b5b60581684bb131bfa57815ca29b88ccf"
+      },
+      {
+        "name": "preflight/wording.diff",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          20,
+          30
+        ],
+        "sha256": "7d6e7900177725b4989ae65ccbf396e764bf0178e17cf8aad8ebf26dfebb2346"
+      },
+      {
+        "name": "probes.json",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          23,
+          0
+        ],
+        "sha256": "d3b9af0ee64ede18754978ece6519ff957750c47b28f2403036940b8d3841e4a"
+      },
+      {
+        "name": "reference.py",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          22,
+          38
+        ],
+        "sha256": "f57ee40bbb0455cb0af7fde50481f89a84a216d6b244a254d1a7ce0a891eb48c"
+      },
+      {
+        "name": "replay.py",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          25,
+          18
+        ],
+        "sha256": "494b9f7440f9a3838b00d3759891be48dfad1cc07d80c8e794c5d243b52b2071"
+      },
+      {
+        "name": "requirements.txt",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          21,
+          28
+        ],
+        "sha256": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7"
+      },
+      {
+        "name": "review.py",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          24,
+          30
+        ],
+        "sha256": "0963f95b83773c513123da03e1fffc35412b4dde95c5f068548f3123a985b80c"
+      },
+      {
+        "name": "scales.py",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          24,
+          58
+        ],
+        "sha256": "86b191c91624c7c28f4992911a263e79d90c272946851c746fad0a4295e6aaa9"
+      },
+      {
+        "name": "score.py",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          21,
+          0
+        ],
+        "sha256": "333d3c771ba9bec961698d99f0e22a09762d90fe6a229b78ba38d1c5d7f7a31a"
+      },
+      {
+        "name": "simulate.py",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          20,
+          16
+        ],
+        "sha256": "ab47b418519615f9ae7eadcb9a70621a7c34be2b7b7cf69160e9f8f82c3287c4"
+      },
+      {
+        "name": "stimuli.jsonl.gz",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          21,
+          28
+        ],
+        "sha256": "70341a7bde2eff0e5c509b361990435e5a4e26c8a34142ab510e74b20b0e7ca9"
+      }
+    ]
+  },
+  "SERI_ESR_01_Freeze.zip": {
+    "sha256": "300d13c3574046e488db66e417654711bc3d3fffcdc890f917097c8500920d5b",
+    "size_bytes": 1727146,
+    "entries": [
+      {
+        "name": "FROZEN.sha256",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          21,
+          28
+        ],
+        "sha256": "825bc36f4ac031d689ee029cac64ba8feaba1d4c794498c24cb1819f34d9d388"
+      },
+      {
+        "name": "LICENSE",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          19,
+          6
+        ],
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      {
+        "name": "PROTOCOL.md",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          21,
+          26
+        ],
+        "sha256": "6d80b926ab61fdfd348cabaa06ae3f50914d7a28931144712207cf8e20b7dc2e"
+      },
+      {
+        "name": "audit.py",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          20,
+          0
+        ],
+        "sha256": "8e51fb4947c807d78876d2c6360bc804eea720ee6a35f5d56246e5c5e93a5272"
+      },
+      {
+        "name": "cases.jsonl.gz",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          21,
+          28
+        ],
+        "sha256": "ac8c08a01fe72cc596f4339f5a5971cc1c635e2d9d74eff971ad3545dee8a1e3"
+      },
+      {
+        "name": "design.py",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          20,
+          30
+        ],
+        "sha256": "f3a00b9116e425405476045034d4243183ded6661b9d5f11a212a3912c832e89"
+      },
+      {
+        "name": "gru_171.npz",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          19,
+          6
+        ],
+        "sha256": "52e5fcd0893e78dd5d60d678c53ec0ce39f422c05f40345c929afeae95ac251a"
+      },
+      {
+        "name": "gru_284.npz",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          19,
+          6
+        ],
+        "sha256": "de1c298cbf2c2485d297c1e677ed73f531849a9f3a98d37976ed37b9a88a727e"
+      },
+      {
+        "name": "model.py",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          19,
+          6
+        ],
+        "sha256": "86b21356d1e819a37440cfeb65874f3b24b97548a9f11c3706b880a1ffd1438c"
+      },
+      {
+        "name": "policy.py",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          19,
+          8
+        ],
+        "sha256": "74dd5f0282fbc87c64e176338c6150cd8c550e9bdf52ced92c432ead437ce6b8"
+      },
+      {
+        "name": "preflight/blind.json",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          20,
+          30
+        ],
+        "sha256": "3620c91b3d585ffc3687e0d744572e0f04424bdb212bc10bbb42bd5fcb49f686"
+      },
+      {
+        "name": "preflight/design_draft.py",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          20,
+          30
+        ],
+        "sha256": "217dd5578b6e7e032f7da4186d67b64bd3226e5b16dee7cebbb3843b406506a1"
+      },
+      {
+        "name": "preflight/early-lock",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          20,
+          30
+        ],
+        "sha256": "2e6666e8aed6ae905094a96c7643ccffad4eb387745feb26900aad5bf5c008fd"
+      },
+      {
+        "name": "preflight/picks.json",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          20,
+          30
+        ],
+        "sha256": "896216bda047412fa53550a7e52583d07f7405851f6f97803c92ac202a2f8db4"
+      },
+      {
+        "name": "preflight/reader.json",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          21,
+          0
+        ],
+        "sha256": "5983f0ecb6502a7bcd40864c388299b5b60581684bb131bfa57815ca29b88ccf"
+      },
+      {
+        "name": "preflight/wording.diff",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          20,
+          30
+        ],
+        "sha256": "7d6e7900177725b4989ae65ccbf396e764bf0178e17cf8aad8ebf26dfebb2346"
+      },
+      {
+        "name": "requirements.txt",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          21,
+          28
+        ],
+        "sha256": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7"
+      },
+      {
+        "name": "score.py",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          21,
+          0
+        ],
+        "sha256": "333d3c771ba9bec961698d99f0e22a09762d90fe6a229b78ba38d1c5d7f7a31a"
+      },
+      {
+        "name": "simulate.py",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          20,
+          16
+        ],
+        "sha256": "ab47b418519615f9ae7eadcb9a70621a7c34be2b7b7cf69160e9f8f82c3287c4"
+      },
+      {
+        "name": "stimuli.jsonl.gz",
+        "modified": [
+          2026,
+          12,
+          26,
+          9,
+          21,
+          28
+        ],
+        "sha256": "70341a7bde2eff0e5c509b361990435e5a4e26c8a34142ab510e74b20b0e7ca9"
+      }
+    ]
+  }
+}

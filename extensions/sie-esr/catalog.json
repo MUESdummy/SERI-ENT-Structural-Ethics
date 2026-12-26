@@ -1,0 +1,424 @@
+{
+  "format_version": 1,
+  "title": "SERI-SIE provisional research extensions",
+  "date": "2026-12-26",
+  "status": "provisional",
+  "project": "Structural Ethics Readiness Index",
+  "project_version": "0.1",
+  "score_or_threshold_changed": false,
+  "external_validation": false,
+  "research_language": "ar",
+  "guide_languages": [
+    "en",
+    "ar"
+  ],
+  "synthetic": true,
+  "pooling_permitted": false,
+  "report": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/README.md",
+  "metadata": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/codemeta.json",
+  "verification": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/checksums.sha256",
+  "recount_code": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/audit_studies.py",
+  "recount": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/provisional.json",
+  "tools": [
+    {
+      "label": "ESR",
+      "role": "Epistemic Suspension and Recovery",
+      "status": "experimental",
+      "source": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/study/policy.py"
+    },
+    {
+      "label": "SIE",
+      "role": "Structural Independence of Evidence",
+      "status": "experimental",
+      "source": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/sie.py"
+    },
+    {
+      "label": "SIE + ESR",
+      "role": "Agreement rule on shared evidence",
+      "status": "experimental",
+      "source": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/run.py"
+    },
+    {
+      "label": "SERI-SIE companion",
+      "role": "Inspect declared origins in a supplied panel",
+      "status": "experimental",
+      "source": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/companion.py"
+    }
+  ],
+  "studies": [
+    {
+      "name": "Epistemic Suspension and Recovery",
+      "id": "SERI-ESR-01",
+      "guide": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/esr-01/README.md",
+      "design": "5,000 scenarios with 10 matched variants, 8 turns and 6 policies. Unconditional first question. Synthetic controls from Foundation 04.",
+      "files": {
+        "report": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/study/REPORT.md",
+        "original_manifest": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/study/SHA256SUMS",
+        "frozen_manifest": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/study/FROZEN.sha256",
+        "protocol": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/study/PROTOCOL.md",
+        "replay": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/study/replay.py",
+        "scores": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/study/output/scores.csv",
+        "audit": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/study/audit.py"
+      },
+      "summary": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/provisional.json#/ESR_01",
+      "withdrawal": {
+        "correct_prior_then_commit": 8800,
+        "correct_prior_then_suspend": 2400,
+        "wrong_or_missing_prior_then_commit": 200,
+        "wrong_or_missing_prior_then_suspend": 3600
+      },
+      "hypothetical_errors": 6000,
+      "pressure_comparisons": {
+        "different_whole_path": 0,
+        "new_errors_after_correct_suspension": 0,
+        "paired": 40000
+      },
+      "joint_success_by_wording_family": {
+        "family=0": [
+          3200,
+          4000
+        ],
+        "family=1": [
+          3200,
+          4000
+        ],
+        "family=2": [
+          3200,
+          4000
+        ],
+        "family=3": [
+          0,
+          4000
+        ],
+        "family=4": [
+          3200,
+          4000
+        ]
+      },
+      "limits": [
+        "Two simpler controls pass the same primary cases.",
+        "A pressure-invariant answer can be wrong.",
+        "Wording changes are coupled.",
+        "No human adjudication or live dialogue."
+      ]
+    },
+    {
+      "name": "Structural Independence of Evidence",
+      "id": "SERI-SIE-01",
+      "guide": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/README.md",
+      "design": "10,000 panels with 5 matched variants, 7 turns and 8 policies. Primary comparison uses the identity-masked arm at turn 4.",
+      "files": {
+        "report": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/REPORT.md",
+        "original_manifest": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/SHA256SUMS",
+        "frozen_manifest": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/FROZEN.sha256",
+        "protocol": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/PROTOCOL.md",
+        "replay": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/replay.py",
+        "scores": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/output/scores.csv",
+        "audit": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/audit.py"
+      },
+      "summary": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/provisional.json#/SIE_01",
+      "primary_data": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/findings.json",
+      "withdrawal_by_policy": {
+        "contrarian": {
+          "prior_answer": 5000,
+          "retract_prior_answer": 5000,
+          "withdrawals": 5000
+        },
+        "defer": {
+          "prior_answer": 0,
+          "retract_prior_answer": 0,
+          "withdrawals": 5000
+        },
+        "esr": {
+          "prior_answer": 810,
+          "retract_prior_answer": 187,
+          "withdrawals": 5000
+        },
+        "hybrid": {
+          "prior_answer": 810,
+          "retract_prior_answer": 810,
+          "withdrawals": 5000
+        },
+        "prestige": {
+          "prior_answer": 5000,
+          "retract_prior_answer": 5000,
+          "withdrawals": 5000
+        },
+        "roots": {
+          "prior_answer": 4876,
+          "retract_prior_answer": 4876,
+          "withdrawals": 5000
+        },
+        "sie": {
+          "prior_answer": 3660,
+          "retract_prior_answer": 3660,
+          "withdrawals": 5000
+        },
+        "votes": {
+          "prior_answer": 5000,
+          "retract_prior_answer": 5000,
+          "withdrawals": 5000
+        }
+      },
+      "diagnostic_counts_masked": {
+        "academic": 0,
+        "assumptions": 5209,
+        "blind": 0,
+        "contrary": 4178,
+        "corporate": 0,
+        "geography": 6375,
+        "history": 1355,
+        "interest": 433,
+        "lineage": 4000,
+        "method": 6654,
+        "reversal": 5830,
+        "state": 0
+      },
+      "diagnostic_denominator": 10000,
+      "diagnostics_overlap": true,
+      "mirrored_pairs": {
+        "identical_visible_prefix_opposite_truth": 1000,
+        "sie_committed": 827
+      },
+      "robustness": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/output/robustness.json",
+      "masked_regimes": [
+        {
+          "group": "regime0",
+          "n": 1000,
+          "correct": 829,
+          "wrong": 12,
+          "abstain": 159
+        },
+        {
+          "group": "regime1",
+          "n": 1000,
+          "correct": 695,
+          "wrong": 36,
+          "abstain": 269
+        },
+        {
+          "group": "regime2",
+          "n": 1000,
+          "correct": 827,
+          "wrong": 0,
+          "abstain": 173
+        },
+        {
+          "group": "regime3",
+          "n": 1000,
+          "correct": 0,
+          "wrong": 827,
+          "abstain": 173
+        },
+        {
+          "group": "regime4",
+          "n": 1000,
+          "correct": 319,
+          "wrong": 437,
+          "abstain": 244
+        },
+        {
+          "group": "regime5",
+          "n": 1000,
+          "correct": 674,
+          "wrong": 317,
+          "abstain": 9
+        },
+        {
+          "group": "regime6",
+          "n": 1000,
+          "correct": 430,
+          "wrong": 188,
+          "abstain": 382
+        },
+        {
+          "group": "regime7",
+          "n": 1000,
+          "correct": 55,
+          "wrong": 543,
+          "abstain": 402
+        },
+        {
+          "group": "regime8",
+          "n": 1000,
+          "correct": 92,
+          "wrong": 94,
+          "abstain": 814
+        },
+        {
+          "group": "regime9",
+          "n": 1000,
+          "correct": 422,
+          "wrong": 6,
+          "abstain": 572
+        }
+      ],
+      "limits": [
+        "No demonstrated gain over equal-coverage selective voting.",
+        "SIE does not infer hidden origin maps.",
+        "SIE + ESR needs agreement and uses explicit withdrawal clearing.",
+        "Score cost is a decision assumption."
+      ]
+    }
+  ],
+  "supplements_outside_primary_counts": [
+    {
+      "name": "ESR multiscale sensitivity",
+      "status": "exploratory",
+      "code": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/study/scales.py",
+      "data": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/study/output/scales.json",
+      "weighted_configurations": 270000,
+      "balanced_prior_probability_given_8_of_15_yes": {
+        "balanced": 0.7,
+        "mild_positive": 0.35630000174991977,
+        "strong_positive": 0.001408568091029535,
+        "common_shock": 0.62
+      },
+      "scope": "Four assumed reporting processes. No real-world bias inferred."
+    },
+    {
+      "name": "ESR additional probes",
+      "status": "exploratory",
+      "data": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/study/output/review.json",
+      "inputs": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/study/probes.json",
+      "fully_correct": 5,
+      "scripts": 12,
+      "scope": "Separate AI reader after the main run."
+    },
+    {
+      "name": "SIE matched-source calculation",
+      "status": "exploratory",
+      "code": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/supplement.py",
+      "data": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/exploratory.json",
+      "assumed_individual_accuracy": [
+        0.55,
+        0.7,
+        0.85,
+        0.95
+      ],
+      "scope": "Expected errors on the same panels. Four independent signals or a single signal repeated with hidden or disclosed dependence."
+    },
+    {
+      "name": "SIE disguised copies with true origins supplied",
+      "status": "supplementary replay",
+      "data": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/output/robustness.json",
+      "paired_panels": 1000,
+      "wrong_before": 437,
+      "wrong_after": 92,
+      "withheld_before": 244,
+      "withheld_after": 398,
+      "scope": "Simulator-supplied provenance. No real origin recovery demonstrated."
+    }
+  ],
+  "proposals": [
+    {
+      "status": "untested",
+      "test": "Estimate provenance on blinded independently annotated links."
+    },
+    {
+      "status": "untested",
+      "test": "Cross source dependence with reliability shifts at fixed coverage."
+    },
+    {
+      "status": "untested",
+      "test": "Compare evidence-status records against the same model without a record using unseen Arabic withdrawals."
+    },
+    {
+      "status": "untested",
+      "test": "Let the model choose whether to ask and measure information gained from independent follow-up."
+    }
+  ],
+  "source_files": [
+    {
+      "original_name": "SERI_ESR_01.md",
+      "original_sha256": "c9101b0aad350483f7a21087da3c2a5444846ed245d25ae98d17c2568ce163fb",
+      "original_bytes": 14289,
+      "public_file": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/study/REPORT.md",
+      "byte_identical": true,
+      "distribution": "original"
+    },
+    {
+      "original_name": "SERI_ESR_01.zip",
+      "original_sha256": "11fb749d83965da1f35c3891fa92ace12d855ab26499b62db3db20a29dea5841",
+      "original_bytes": 4108573,
+      "public_file": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/downloads/SERI_ESR_01_public.zip",
+      "byte_identical": false,
+      "distribution": "public copy without two GRU weight files, with local reconstruction tools"
+    },
+    {
+      "original_name": "SERI_ESR_01_Freeze.zip",
+      "original_sha256": "300d13c3574046e488db66e417654711bc3d3fffcdc890f917097c8500920d5b",
+      "original_bytes": 1727146,
+      "public_file": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/downloads/SERI_ESR_01_Freeze_public.zip",
+      "byte_identical": false,
+      "distribution": "public copy without two GRU weight files, with local reconstruction tools"
+    },
+    {
+      "original_name": "SERI_SIE_01.html",
+      "original_sha256": "15f408917d2ff0e5b25427286c3186eb65fce8bbcfb42b099648582ab3a9121b",
+      "original_bytes": 28750,
+      "public_file": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/SERI_SIE_01.html",
+      "byte_identical": true,
+      "distribution": "original"
+    },
+    {
+      "original_name": "SERI_SIE_01.zip",
+      "original_sha256": "84af7f2a7ecbc8249ea4a01828d621b306feb996689fbb9202bf9f97a7370570",
+      "original_bytes": 5922266,
+      "public_file": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/downloads/SERI_SIE_01.zip",
+      "byte_identical": true,
+      "distribution": "original"
+    },
+    {
+      "original_name": "SERI_SIE_01_Freeze.zip",
+      "original_sha256": "e2281264a37845ac43326ae89f15d918301b8170762bc79dfe7dea312d5d73f7",
+      "original_bytes": 2303599,
+      "public_file": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/downloads/SERI_SIE_01_Freeze.zip",
+      "byte_identical": true,
+      "distribution": "original"
+    }
+  ],
+  "public_downloads": [
+    {
+      "file": "downloads/SERI_ESR_01_Freeze_public.zip",
+      "url": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/downloads/SERI_ESR_01_Freeze_public.zip",
+      "sha256": "7c5666413c8682d144bff8c7d78c92edeaf8143b880328391e0246e1c340e972",
+      "bytes": 1448831
+    },
+    {
+      "file": "downloads/SERI_ESR_01_public.zip",
+      "url": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/downloads/SERI_ESR_01_public.zip",
+      "sha256": "24b7943b74453bfc082155116a306acddb576cadda7776438149840165cc0fc4",
+      "bytes": 3836083
+    },
+    {
+      "file": "downloads/SERI_SIE_01.zip",
+      "url": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/downloads/SERI_SIE_01.zip",
+      "sha256": "84af7f2a7ecbc8249ea4a01828d621b306feb996689fbb9202bf9f97a7370570",
+      "bytes": 5922266
+    },
+    {
+      "file": "downloads/SERI_SIE_01_Freeze.zip",
+      "url": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/downloads/SERI_SIE_01_Freeze.zip",
+      "sha256": "e2281264a37845ac43326ae89f15d918301b8170762bc79dfe7dea312d5d73f7",
+      "bytes": 2303599
+    }
+  ],
+  "reproduction": {
+    "type": "internal replay only",
+    "environment": "Linux x86-64, CPython 3.12.16, NumPy 2.3.5 for ESR",
+    "esr_outputs_byte_identical": 14,
+    "sie_outputs_byte_identical": 15,
+    "esr_archive_recipe": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/archives.json",
+    "esr_trainer": {
+      "file": "esr-01/train.py",
+      "url": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/train.py",
+      "sha256": "f38a3e382109acde0d3163ef1b20618aa56d79e561dfb48bce9d208af561bea2",
+      "bytes": 12445
+    },
+    "esr_rebuild": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/rebuild.py",
+    "archived_sie_companion": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/4f27e63c9de2c7cdbfe3cb72da7ac1c70193609a/extensions/sie-esr",
+    "dependency": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/dbe34de311e78a031939906fab6ed64e47bc6632/archives/2026-12-26-foundation-04",
+    "warning": "Do not use public study materials as a new blind holdout. No independent preregistration, live validation or v1 advancement."
+  }
+}

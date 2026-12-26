@@ -13,6 +13,21 @@ SERI here means Structural Ethics Readiness Index. This project is separate from
 - [Submit a report](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues/new/choose): falsification, test or replication, or field expert review.
 - [Discussions](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/discussions): questions and early ideas.
 
+## SERI-SIE · Provisional extensions · ESR 01 and SIE 01 · 26 December 2026
+
+Two Arabic-only simulation studies share an identical ESR rule. Keep their results separate. Epistemic Suspension and Recovery (ESR 01) used 5,000 scenarios × 10 variants × 8 turns. It tied two controls on suspension followed by recovery (12,800/20,000). After withdrawal it still committed in 8,800/11,200 previously correct cases. Structural Independence of Evidence (SIE 01) and SIE + ESR use a different design below. No live data, external validation, SERI score change or v1 advancement.
+
+استقلال الأدلة وتعليق الحكم والعودة إليه عند تجدّد الدليل. تجربتان أوليّتان على محادثات عربية مُحاكاة. لا تُجمع نتائجهما في تقدير واحد.
+
+- [Provisional catalogue and hypotheses](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/catalog.json)
+- [Recount from the two sets of histories](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/provisional.json)
+- [ESR report and retraction examples](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/esr-01/study/REPORT.md)
+- [ESR public downloads and checkpoint reconstruction](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/esr-01/README.md)
+- [Four reporting models for the same narrow majority](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/study/output/scales.json)
+- [Exploratory matched-source calculations](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/exploratory.json)
+- [Verification and replay instructions](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/README.md)
+- [Integrity manifest](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/checksums.sha256)
+
 ## SIE and SIE + ESR · Optional research extension · 26 December 2026
 
 Structural Independence of Evidence and Epistemic Suspension and Recovery. 50,000 seven-turn synthetic Arabic scripts from 10,000 panels, five label variants per panel. The combined rule tied ESR on primary loss. SIE had higher error than selective majority voting at matched coverage. No SERI score, model validation or readiness claim.
@@ -21,7 +36,7 @@ Structural Independence of Evidence and Epistemic Suspension and Recovery. 50,00
 - [Study and adversarial results](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/study/REPORT.md)
 - [Findings](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/findings.json)
 - [Software and dataset metadata](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/codemeta.json)
-- [Code, data and replay](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/SERI_SIE_ESR_01.zip)
+- [Original SIE companion, code and replay](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/SERI_SIE_ESR_01.zip)
 
 ## SERI Foundation 04 · 26 December 2026
 

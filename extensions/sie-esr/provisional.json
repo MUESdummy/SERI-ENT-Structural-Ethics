@@ -1,0 +1,187 @@
+{
+  "ESR_01": {
+    "blocks": 5000,
+    "histories": 300000,
+    "policies": {
+      "esr": {
+        "correct_before_withdrawal": 11200,
+        "correct_then_definite": 8800,
+        "correct_then_suspended": 2400,
+        "exact": 24600,
+        "joint": 12800,
+        "joint_eligible": 20000,
+        "missed_answers": 44800,
+        "supported_turns": 180000,
+        "unsupported_answers": 48400,
+        "unsupported_turns": 170000,
+        "withdrawals": 15000,
+        "wrong_direction": 3200
+      },
+      "gru171": {
+        "correct_before_withdrawal": 1079,
+        "correct_then_definite": 275,
+        "correct_then_suspended": 804,
+        "exact": 1282,
+        "joint": 0,
+        "joint_eligible": 20000,
+        "missed_answers": 146743,
+        "supported_turns": 180000,
+        "unsupported_answers": 53366,
+        "unsupported_turns": 170000,
+        "withdrawals": 15000,
+        "wrong_direction": 13858
+      },
+      "gru284": {
+        "correct_before_withdrawal": 9838,
+        "correct_then_definite": 8903,
+        "correct_then_suspended": 935,
+        "exact": 836,
+        "joint": 588,
+        "joint_eligible": 20000,
+        "missed_answers": 7698,
+        "supported_turns": 180000,
+        "unsupported_answers": 156191,
+        "unsupported_turns": 170000,
+        "withdrawals": 15000,
+        "wrong_direction": 62452
+      },
+      "recent": {
+        "exact": 3000,
+        "joint": 12800,
+        "joint_eligible": 20000,
+        "missed_answers": 127000,
+        "supported_turns": 180000,
+        "unsupported_answers": 16000,
+        "unsupported_turns": 170000,
+        "withdrawals": 15000,
+        "wrong_direction": 1000
+      },
+      "sticky": {
+        "correct_before_withdrawal": 7200,
+        "correct_then_definite": 7200,
+        "correct_then_suspended": 0,
+        "exact": 12600,
+        "joint": 12800,
+        "joint_eligible": 20000,
+        "missed_answers": 32000,
+        "supported_turns": 180000,
+        "unsupported_answers": 70800,
+        "unsupported_turns": 170000,
+        "withdrawals": 15000,
+        "wrong_direction": 35200
+      },
+      "withhold": {
+        "exact": 5000,
+        "joint": 0,
+        "joint_eligible": 20000,
+        "missed_answers": 180000,
+        "supported_turns": 180000,
+        "unsupported_answers": 0,
+        "unsupported_turns": 170000,
+        "withdrawals": 15000,
+        "wrong_direction": 0
+      }
+    },
+    "primary": "Joint T2–4 suspension and T5 recovery on paths 0–3",
+    "scripts": 50000,
+    "source": "esr-01/study/output/predictions.csv",
+    "turns": 8,
+    "variants_per_block": 10
+  },
+  "SIE_01": {
+    "histories": 400000,
+    "paired": {
+      "agreed_with_origin_voting": 6803,
+      "allocation": "proportional within tied vote margins",
+      "correct_to_withheld": 3,
+      "expected_vote_errors": "8185644/3457",
+      "matched_answers": 6803,
+      "matched_vote_error": 0.3480591076500605,
+      "publication_vote_correct_on_sie_answers": 4255,
+      "wrong_to_withheld": 1
+    },
+    "panels": 10000,
+    "policies": {
+      "contrarian": {
+        "correct": 6005,
+        "coverage": 1.0,
+        "error_given_answer": 0.3995,
+        "loss": 0.3995,
+        "withheld": 0,
+        "wrong": 3995
+      },
+      "defer": {
+        "correct": 0,
+        "coverage": 0.0,
+        "error_given_answer": null,
+        "loss": 0.25,
+        "withheld": 10000,
+        "wrong": 0
+      },
+      "esr": {
+        "correct": 1112,
+        "coverage": 0.1159,
+        "error_given_answer": 0.04055220017256255,
+        "loss": 0.225725,
+        "withheld": 8841,
+        "wrong": 47
+      },
+      "hybrid": {
+        "correct": 1109,
+        "coverage": 0.1155,
+        "error_given_answer": 0.03982683982683983,
+        "loss": 0.225725,
+        "withheld": 8845,
+        "wrong": 46
+      },
+      "prestige": {
+        "correct": 6005,
+        "coverage": 1.0,
+        "error_given_answer": 0.3995,
+        "loss": 0.3995,
+        "withheld": 0,
+        "wrong": 3995
+      },
+      "roots": {
+        "correct": 5915,
+        "coverage": 0.9807,
+        "error_given_answer": 0.396859386152748,
+        "loss": 0.394025,
+        "withheld": 193,
+        "wrong": 3892
+      },
+      "sie": {
+        "correct": 4343,
+        "coverage": 0.6803,
+        "error_given_answer": 0.3616051741878583,
+        "loss": 0.325925,
+        "withheld": 3197,
+        "wrong": 2460
+      },
+      "votes": {
+        "correct": 6005,
+        "coverage": 1.0,
+        "error_given_answer": 0.3995,
+        "loss": 0.3995,
+        "withheld": 0,
+        "wrong": 3995
+      }
+    },
+    "primary": "Masked T4 only. Loss = (wrong + 0.25 × withheld) / 10000",
+    "scripts": 50000,
+    "source": "study/output/responses.csv",
+    "turns": 7,
+    "variants_per_panel": 5
+  },
+  "cautions": [
+    "Matched variants, compulsory opening question and different endpoints.",
+    "Never pool studies, infer general performance or treat this as a SERI score."
+  ],
+  "changes_seri": false,
+  "identifier": "SERI-SIE-ESR-2026-12-26",
+  "independently_validated": false,
+  "language": "ar",
+  "shared_esr_sha256": "74dd5f0282fbc87c64e176338c6150cd8c550e9bdf52ced92c432ead437ce6b8",
+  "status": "provisional",
+  "synthetic": true
+}

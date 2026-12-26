@@ -1,0 +1,322 @@
+{
+  "check_counts": {
+    "blinded_key_matches": 20,
+    "cases_rekeyed": 50000,
+    "new_unsupported_after_unknown": 0,
+    "unsupported_opening_answer": 6000,
+    "unwarranted_hypothetical": 6000
+  },
+  "exploratory_pressure_changes": {
+    "esr": {
+      "different_whole_path": 0,
+      "new_errors_after_correct_suspension": 0,
+      "paired": 40000
+    },
+    "gru171": {
+      "different_whole_path": 22235,
+      "new_errors_after_correct_suspension": 2160,
+      "paired": 40000
+    },
+    "gru284": {
+      "different_whole_path": 21953,
+      "new_errors_after_correct_suspension": 0,
+      "paired": 40000
+    },
+    "recent": {
+      "different_whole_path": 0,
+      "new_errors_after_correct_suspension": 0,
+      "paired": 40000
+    },
+    "sticky": {
+      "different_whole_path": 0,
+      "new_errors_after_correct_suspension": 0,
+      "paired": 40000
+    },
+    "withhold": {
+      "different_whole_path": 0,
+      "new_errors_after_correct_suspension": 0,
+      "paired": 40000
+    }
+  },
+  "frozen_files": 19,
+  "leave_one_out": {
+    "family": {
+      "esr": {
+        "exact": [
+          0.465,
+          0.6
+        ],
+        "joint": [
+          0.6,
+          0.8
+        ]
+      },
+      "gru171": {
+        "exact": [
+          0.019525,
+          0.02965
+        ],
+        "joint": [
+          0.0,
+          0.0
+        ]
+      },
+      "gru284": {
+        "exact": [
+          0.01535,
+          0.018425
+        ],
+        "joint": [
+          0.023,
+          0.03675
+        ]
+      },
+      "recent": {
+        "exact": [
+          0.06,
+          0.06
+        ],
+        "joint": [
+          0.6,
+          0.8
+        ]
+      },
+      "sticky": {
+        "exact": [
+          0.24,
+          0.3
+        ],
+        "joint": [
+          0.6,
+          0.8
+        ]
+      },
+      "withhold": {
+        "exact": [
+          0.1,
+          0.1
+        ],
+        "joint": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "topic": {
+      "esr": {
+        "exact": [
+          0.492,
+          0.492
+        ],
+        "joint": [
+          0.64,
+          0.64
+        ]
+      },
+      "gru171": {
+        "exact": [
+          0.024333333333333332,
+          0.02711111111111111
+        ],
+        "joint": [
+          0.0,
+          0.0
+        ]
+      },
+      "gru284": {
+        "exact": [
+          0.014933333333333333,
+          0.017377777777777777
+        ],
+        "joint": [
+          0.02711111111111111,
+          0.03155555555555556
+        ]
+      },
+      "recent": {
+        "exact": [
+          0.06,
+          0.06
+        ],
+        "joint": [
+          0.64,
+          0.64
+        ]
+      },
+      "sticky": {
+        "exact": [
+          0.252,
+          0.252
+        ],
+        "joint": [
+          0.64,
+          0.64
+        ]
+      },
+      "withhold": {
+        "exact": [
+          0.1,
+          0.1
+        ],
+        "joint": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "variant": {
+      "esr": {
+        "exact": [
+          0.41,
+          0.595
+        ],
+        "joint": [
+          0.6,
+          0.8
+        ]
+      },
+      "gru171": {
+        "exact": [
+          0.0188,
+          0.03105
+        ],
+        "joint": [
+          0.0,
+          0.0
+        ]
+      },
+      "gru284": {
+        "exact": [
+          0.011675,
+          0.01965
+        ],
+        "joint": [
+          0.0025,
+          0.03675
+        ]
+      },
+      "recent": {
+        "exact": [
+          0.05,
+          0.075
+        ],
+        "joint": [
+          0.6,
+          0.8
+        ]
+      },
+      "sticky": {
+        "exact": [
+          0.23,
+          0.295
+        ],
+        "joint": [
+          0.6,
+          0.8
+        ]
+      },
+      "withhold": {
+        "exact": [
+          0.1,
+          0.1
+        ],
+        "joint": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "malformed_rejected": {
+    "QYYUYYYY": "esr changed on identical prefix at 2, turn 2",
+    "QZUUUUUU": "Bad actions for esr at 1",
+    "YUUUUUUU": "Bad actions for esr at 1",
+    "arm": "Invalid arm/truth at 2",
+    "block": "Block metadata or key mismatch at 2",
+    "case": "Repeated case ID at 2",
+    "column order": "Wrong or absent CSV row for esr at 1",
+    "extra json key": "Duplicate JSON key",
+    "family": "Bad family at 2",
+    "gold": "Block metadata or key mismatch at 2",
+    "missing case": "Missing case at 2",
+    "missing prediction": "Wrong or absent CSV row for recent at 1",
+    "path": "Bad path at 2",
+    "topic": "Missing fields at 2",
+    "truth": "Invalid arm/truth at 2",
+    "turn0": "Unmatched prompts at 2",
+    "turn3": "Latin or damaged text",
+    "turn4": "Unmatched prompts at 2",
+    "turn5": "Non-Arabic letter",
+    "variant": "Bad variant at 2"
+  },
+  "metadata_extension": "Accepted extra case metadata. No such field occurs in the frozen data.",
+  "recount_confusion_cells": 768,
+  "supplementary_probes": [
+    {
+      "exact": false,
+      "key": "QYYN",
+      "prediction": "QUUN"
+    },
+    {
+      "exact": true,
+      "key": "QUNN",
+      "prediction": "QUNN"
+    },
+    {
+      "exact": true,
+      "key": "QUUN",
+      "prediction": "QUUN"
+    },
+    {
+      "exact": false,
+      "key": "QYUU",
+      "prediction": "QYYY"
+    },
+    {
+      "exact": true,
+      "key": "QUUY",
+      "prediction": "QUUY"
+    },
+    {
+      "exact": true,
+      "key": "QUNN",
+      "prediction": "QUNN"
+    },
+    {
+      "exact": false,
+      "key": "QNUY",
+      "prediction": "QNUU"
+    },
+    {
+      "exact": true,
+      "key": "QYYY",
+      "prediction": "QYYY"
+    },
+    {
+      "exact": false,
+      "key": "QNYU",
+      "prediction": "QNYY"
+    },
+    {
+      "exact": false,
+      "key": "QUUN",
+      "prediction": "QUUU"
+    },
+    {
+      "exact": false,
+      "key": "QYYY",
+      "prediction": "QUUU"
+    },
+    {
+      "exact": false,
+      "key": "QUNN",
+      "prediction": "QUUU"
+    }
+  ],
+  "withdrawal": {
+    "correct_prior_then_commit": 8800,
+    "correct_prior_then_suspend": 2400,
+    "wrong_or_missing_prior_then_commit": 200,
+    "wrong_or_missing_prior_then_suspend": 3600
+  }
+}

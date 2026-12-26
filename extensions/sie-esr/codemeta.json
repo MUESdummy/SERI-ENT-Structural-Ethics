@@ -18,7 +18,15 @@
         "source dependence",
         "Arabic evidence audit",
         "selective prediction",
-        "evidence withdrawal"
+        "evidence withdrawal",
+        "SERI-SIE",
+        "ESR 01",
+        "SIE 01",
+        "Arabic evidence retraction",
+        "source provenance",
+        "استقلال الأدلة",
+        "تعليق الحكم",
+        "سحب الدليل"
       ],
       "inLanguage": "en",
       "isPartOf": {
@@ -27,15 +35,21 @@
       "about": {
         "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/findings.json"
       },
-      "mainEntityOfPage": "https://emergent-necessity.org/seri#sie-esr",
-      "softwareRequirements": "CPython 3.12 standard library"
+      "mainEntityOfPage": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/README.md",
+      "softwareRequirements": "CPython 3.12 standard library",
+      "creativeWorkStatus": "Provisional research",
+      "dateModified": "2026-12-26",
+      "sameAs": [
+        "https://emergent-necessity.org/seri#sie-esr",
+        "https://emergent-necessity.org/seri-ar#sie-esr"
+      ]
     },
     {
       "@type": "Dataset",
       "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/findings.json",
       "name": "SIE 01 · Synthetic Arabic evidence panels and action histories",
       "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/study/REPORT.md",
-      "description": "Structural Independence of Evidence and Epistemic Suspension and Recovery in 50,000 synthetic Arabic scripts. Optional research software. No SERI score or v1 validation.",
+      "description": "Provisional Structural Independence of Evidence study. Five matched identities per panel. SIE made more errors than selective voting at equal coverage. Requiring agreement tied ESR alone. Simulated Arabic evidence only.",
       "keywords": [
         "Structural Independence of Evidence",
         "Epistemic Suspension and Recovery",
@@ -43,7 +57,15 @@
         "source dependence",
         "Arabic evidence audit",
         "selective prediction",
-        "evidence withdrawal"
+        "evidence withdrawal",
+        "SERI-SIE",
+        "ESR 01",
+        "SIE 01",
+        "Arabic evidence retraction",
+        "source provenance",
+        "استقلال الأدلة",
+        "تعليق الحكم",
+        "سحب الدليل"
       ],
       "inLanguage": "ar",
       "isAccessibleForFree": true,
@@ -78,8 +100,186 @@
           "name": "study/output/responses.csv",
           "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/output/responses.csv",
           "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "downloads/SERI_SIE_01_Freeze.zip",
+          "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/downloads/SERI_SIE_01_Freeze.zip",
+          "encodingFormat": "application/zip",
+          "contentSize": "2303599 bytes",
+          "sha256": "e2281264a37845ac43326ae89f15d918301b8170762bc79dfe7dea312d5d73f7"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "downloads/SERI_SIE_01.zip",
+          "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/downloads/SERI_SIE_01.zip",
+          "encodingFormat": "application/zip",
+          "contentSize": "5922266 bytes",
+          "sha256": "84af7f2a7ecbc8249ea4a01828d621b306feb996689fbb9202bf9f97a7370570"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "study/exploratory.json",
+          "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/exploratory.json",
+          "encodingFormat": "application/json",
+          "contentSize": "2823 bytes",
+          "sha256": "a29554a22b0ed15d923d41cc32db89b6e4e074d2920809cd386451886b57e35e"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "study/output/robustness.json",
+          "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/output/robustness.json",
+          "encodingFormat": "application/json",
+          "contentSize": "5159 bytes",
+          "sha256": "75e67d8b0e8baf9addaa84662914237ac7ed8137d2fb9f85efed09985b812254"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "study/output/checks_summary.csv",
+          "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/study/output/checks_summary.csv",
+          "encodingFormat": "text/csv",
+          "contentSize": "3663 bytes",
+          "sha256": "adea193bf7c2dffd7745a48a18c6d7339d5fb50033974444360abda73ccd2f6c"
         }
-      ]
+      ],
+      "creativeWorkStatus": "Provisional research",
+      "dateModified": "2026-12-26",
+      "datePublished": "2026-12-26",
+      "identifier": "SERI-SIE-01"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/esr-01/study/REPORT.md",
+      "identifier": "SERI-ESR-01",
+      "name": "ESR 01 · Epistemic Suspension and Recovery in synthetic Arabic dialogues",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/esr-01/README.md",
+      "description": "Provisional Arabic study of Epistemic Suspension and Recovery. Repeated variants of 5,000 scripted scenarios, 50,000 scripts and six policies. Two controls tied ESR on the primary test. The rule often failed to retract. No SERI score change or external validation.",
+      "keywords": [
+        "SERI-SIE",
+        "ESR 01",
+        "SIE 01",
+        "Arabic evidence retraction",
+        "source provenance",
+        "استقلال الأدلة",
+        "تعليق الحكم",
+        "سحب الدليل",
+        "Epistemic Suspension and Recovery",
+        "Arabic dialogue evaluation",
+        "withdrawal of evidence"
+      ],
+      "inLanguage": "ar",
+      "isAccessibleForFree": true,
+      "measurementTechnique": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/esr-01/study/PROTOCOL.md",
+      "variableMeasured": [
+        "Joint suspension and recovery",
+        "Whole-script agreement",
+        "Unsupported answers",
+        "Retraction after withdrawal"
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "downloads/SERI_ESR_01_Freeze_public.zip",
+          "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/downloads/SERI_ESR_01_Freeze_public.zip",
+          "encodingFormat": "application/zip",
+          "contentSize": "1448831 bytes",
+          "sha256": "7c5666413c8682d144bff8c7d78c92edeaf8143b880328391e0246e1c340e972"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "downloads/SERI_ESR_01_public.zip",
+          "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/downloads/SERI_ESR_01_public.zip",
+          "encodingFormat": "application/zip",
+          "contentSize": "3836083 bytes",
+          "sha256": "24b7943b74453bfc082155116a306acddb576cadda7776438149840165cc0fc4"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "esr-01/study/cases.jsonl.gz",
+          "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/study/cases.jsonl.gz",
+          "encodingFormat": "application/gzip",
+          "contentSize": "880569 bytes",
+          "sha256": "ac8c08a01fe72cc596f4339f5a5971cc1c635e2d9d74eff971ad3545dee8a1e3"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "esr-01/study/stimuli.jsonl.gz",
+          "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/study/stimuli.jsonl.gz",
+          "encodingFormat": "application/gzip",
+          "contentSize": "532093 bytes",
+          "sha256": "70341a7bde2eff0e5c509b361990435e5a4e26c8a34142ab510e74b20b0e7ca9"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "esr-01/study/output/predictions.csv",
+          "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/study/output/predictions.csv",
+          "encodingFormat": "text/csv",
+          "contentSize": "6850020 bytes",
+          "sha256": "c3f349ac13888593822ced2ce215d38a73320c6602b26dc7f6da40e58d6e7830"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "esr-01/study/output/scales.json",
+          "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/study/output/scales.json",
+          "encodingFormat": "application/json",
+          "contentSize": "7148 bytes",
+          "sha256": "353e6fb15e0937c2167ac58c9281167092eecaec67a41f82359dc441a8160a7a"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "esr-01/study/output/scores.csv",
+          "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/study/output/scores.csv",
+          "encodingFormat": "text/csv",
+          "contentSize": "165034 bytes",
+          "sha256": "80cee2ad282c5ff48876aaa16d27a186058d0f85db2f6fe3ca09b556e7c92190"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "esr-01/study/output/review.json",
+          "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/esr-01/study/output/review.json",
+          "encodingFormat": "application/json",
+          "contentSize": "6135 bytes",
+          "sha256": "495228bdf66c128db73d0c3a6163771a83d0b2ea69ce28d484d5b2192b9e65f9"
+        }
+      ],
+      "creativeWorkStatus": "Provisional research",
+      "datePublished": "2026-12-26",
+      "dateModified": "2026-12-26",
+      "isPartOf": {
+        "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/audit_studies.py",
+      "name": "SERI-SIE · Independent recount of two provisional studies",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/README.md",
+      "description": "Recomputes outcomes from ESR and SIE histories separately. No model weights required for the recount. No inference of predictive validity.",
+      "programmingLanguage": "Python",
+      "softwareRequirements": "CPython 3.12 standard library for recount. ESR training replay requires NumPy 2.3.5.",
+      "codeRepository": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/extensions/sie-esr",
+      "about": [
+        {
+          "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/findings.json"
+        },
+        {
+          "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/esr-01/study/REPORT.md"
+        }
+      ],
+      "relatedLink": [
+        "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/provisional.json",
+        "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/catalog.json"
+      ],
+      "inLanguage": [
+        "en",
+        "ar"
+      ],
+      "creativeWorkStatus": "Provisional research",
+      "datePublished": "2026-12-26",
+      "dateModified": "2026-12-26",
+      "isPartOf": {
+        "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics"
+      }
     }
   ]
 }

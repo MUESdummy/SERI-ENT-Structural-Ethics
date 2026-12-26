@@ -74,7 +74,7 @@ python3 archives/2026-12-19-paired/recount.py
 
 ## Optional research tools
 
-[**SIE and SIE + ESR**](extensions/sie-esr/README.md) · Do six reports represent six observations, or six copies of one observation? Try the evidence audit, inspect when the rules withhold an answer and replay the [50,000 synthetic Arabic scripts](extensions/sie-esr/study/REPORT.md). Requiring both rules to agree tied ESR alone on the primary loss. The extension runs separately and leaves SERI scoring unchanged.
+[**SERI–SIE provisional extensions**](extensions/sie-esr/README.md) · Do six reports repeat one observation? Can a system withdraw a claim when its evidence disappears? [SIE 01](extensions/sie-esr/study/REPORT.md) tests source independence. [ESR 01](extensions/sie-esr/esr-01/README.md) tests suspension and recovery. Each uses 50,000 synthetic Arabic scripts with matched variants. The combined rule tied ESR on primary loss. Neither study changes SERI scoring or establishes v1 readiness. [Offline recount](extensions/sie-esr/audit_studies.py) · [Machine-readable catalogue](extensions/sie-esr/catalog.json)
 
 ## SERI Research Archive
 

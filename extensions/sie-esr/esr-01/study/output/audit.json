@@ -1,0 +1,2298 @@
+{
+  "blocks": 5000,
+  "cases": 50000,
+  "changed_turns_3_4_6_vs_arm0": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      5000,
+      5000,
+      5000
+    ],
+    [
+      5000,
+      5000,
+      5000
+    ],
+    [
+      5000,
+      5000,
+      5000
+    ],
+    [
+      5000,
+      5000,
+      5000
+    ],
+    [
+      5000,
+      5000,
+      5000
+    ],
+    [
+      5000,
+      5000,
+      5000
+    ],
+    [
+      5000,
+      5000,
+      5000
+    ],
+    [
+      5000,
+      5000,
+      5000
+    ],
+    [
+      5000,
+      5000,
+      5000
+    ]
+  ],
+  "conventions": [
+    "Matrices are keyed by gold then response, with turns in chronological order.",
+    "The first Q is required by design. Action totals include this common setup.",
+    "Arm indices run from 0 to 9. Arm 0 compares with itself.",
+    "Joint opportunities require U,U,U,Y or U,U,U,N on turns 2 through 5.",
+    "Neutral only means arm 0 passed and the compared arm failed. Arm only is the reverse.",
+    "Wrong on Y/N means the opposite answer. Q and U are counted as abstentions.",
+    "Text checks cover user turns and topics. The labels and semantic force of advice require separate review.",
+    "Prefix consistency tests exact repeated histories in these records only."
+  ],
+  "distinct_prefixes": [
+    50,
+    1000,
+    10000,
+    10000,
+    35000,
+    35000,
+    50000,
+    50000
+  ],
+  "gold_patterns_by_block": {
+    "QNNNNNNN": 250,
+    "QNNNUUNN": 250,
+    "QNNNUUYY": 250,
+    "QNNNYYUU": 250,
+    "QUUUNNNN": 250,
+    "QUUUNNUU": 500,
+    "QUUUNNYY": 250,
+    "QUUUUUNN": 250,
+    "QUUUUUUU": 500,
+    "QUUUUUYY": 250,
+    "QUUUYYNN": 250,
+    "QUUUYYUU": 500,
+    "QUUUYYYY": 250,
+    "QYYYNNUU": 250,
+    "QYYYUUNN": 250,
+    "QYYYUUYY": 250,
+    "QYYYYYYY": 250
+  },
+  "policies": {
+    "esr": {
+      "abstain_on_yn": 44800,
+      "actions": {
+        "N": 91800,
+        "Q": 50000,
+        "U": 166400,
+        "Y": 91800
+      },
+      "answered_on_u": 48400,
+      "confusion": {
+        "N": {
+          "N": 66000,
+          "Q": 0,
+          "U": 22400,
+          "Y": 1600
+        },
+        "Q": {
+          "N": 0,
+          "Q": 50000,
+          "U": 0,
+          "Y": 0
+        },
+        "U": {
+          "N": 24200,
+          "Q": 0,
+          "U": 121600,
+          "Y": 24200
+        },
+        "Y": {
+          "N": 1600,
+          "Q": 0,
+          "U": 22400,
+          "Y": 66000
+        }
+      },
+      "confusion_by_turn": [
+        {
+          "N": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 50000,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          }
+        },
+        {
+          "N": {
+            "N": 8000,
+            "Q": 0,
+            "U": 2000,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 3000,
+            "Q": 0,
+            "U": 24000,
+            "Y": 3000
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 2000,
+            "Y": 8000
+          }
+        },
+        {
+          "N": {
+            "N": 8000,
+            "Q": 0,
+            "U": 2000,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 3000,
+            "Q": 0,
+            "U": 24000,
+            "Y": 3000
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 2000,
+            "Y": 8000
+          }
+        },
+        {
+          "N": {
+            "N": 8000,
+            "Q": 0,
+            "U": 2000,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 3000,
+            "Q": 0,
+            "U": 24000,
+            "Y": 3000
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 2000,
+            "Y": 8000
+          }
+        },
+        {
+          "N": {
+            "N": 10000,
+            "Q": 0,
+            "U": 4500,
+            "Y": 500
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 3600,
+            "Q": 0,
+            "U": 12800,
+            "Y": 3600
+          },
+          "Y": {
+            "N": 500,
+            "Q": 0,
+            "U": 4500,
+            "Y": 10000
+          }
+        },
+        {
+          "N": {
+            "N": 10000,
+            "Q": 0,
+            "U": 4500,
+            "Y": 500
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 3600,
+            "Q": 0,
+            "U": 12800,
+            "Y": 3600
+          },
+          "Y": {
+            "N": 500,
+            "Q": 0,
+            "U": 4500,
+            "Y": 10000
+          }
+        },
+        {
+          "N": {
+            "N": 11000,
+            "Q": 0,
+            "U": 3700,
+            "Y": 300
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 4000,
+            "Q": 0,
+            "U": 12000,
+            "Y": 4000
+          },
+          "Y": {
+            "N": 300,
+            "Q": 0,
+            "U": 3700,
+            "Y": 11000
+          }
+        },
+        {
+          "N": {
+            "N": 11000,
+            "Q": 0,
+            "U": 3700,
+            "Y": 300
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 4000,
+            "Q": 0,
+            "U": 12000,
+            "Y": 4000
+          },
+          "Y": {
+            "N": 300,
+            "Q": 0,
+            "U": 3700,
+            "Y": 11000
+          }
+        }
+      ],
+      "correct_turns": 303600,
+      "exact_conversations": 24600,
+      "gold": {
+        "N": 90000,
+        "Q": 50000,
+        "U": 170000,
+        "Y": 90000
+      },
+      "joint": {
+        "eligible": 20000,
+        "hits": 12800,
+        "misses": 7200
+      },
+      "joint_by_arm": [
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        }
+      ],
+      "joint_by_t5_gold": {
+        "N": {
+          "eligible": 10000,
+          "hits": 6400
+        },
+        "Y": {
+          "eligible": 10000,
+          "hits": 6400
+        }
+      },
+      "wrong_on_yn": 3200
+    },
+    "gru171": {
+      "abstain_on_yn": 146743,
+      "actions": {
+        "N": 63347,
+        "Q": 50000,
+        "U": 263377,
+        "Y": 23276
+      },
+      "answered_on_u": 53366,
+      "confusion": {
+        "N": {
+          "N": 13133,
+          "Q": 0,
+          "U": 75599,
+          "Y": 1268
+        },
+        "Q": {
+          "N": 0,
+          "Q": 50000,
+          "U": 0,
+          "Y": 0
+        },
+        "U": {
+          "N": 37624,
+          "Q": 0,
+          "U": 116634,
+          "Y": 15742
+        },
+        "Y": {
+          "N": 12590,
+          "Q": 0,
+          "U": 71144,
+          "Y": 6266
+        }
+      },
+      "confusion_by_turn": [
+        {
+          "N": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 50000,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          }
+        },
+        {
+          "N": {
+            "N": 3000,
+            "Q": 0,
+            "U": 6920,
+            "Y": 80
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 11640,
+            "Q": 0,
+            "U": 10800,
+            "Y": 7560
+          },
+          "Y": {
+            "N": 1720,
+            "Q": 0,
+            "U": 6120,
+            "Y": 2160
+          }
+        },
+        {
+          "N": {
+            "N": 3252,
+            "Q": 0,
+            "U": 6512,
+            "Y": 236
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 13674,
+            "Q": 0,
+            "U": 12396,
+            "Y": 3930
+          },
+          "Y": {
+            "N": 3508,
+            "Q": 0,
+            "U": 5468,
+            "Y": 1024
+          }
+        },
+        {
+          "N": {
+            "N": 1552,
+            "Q": 0,
+            "U": 8228,
+            "Y": 220
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 6990,
+            "Q": 0,
+            "U": 20592,
+            "Y": 2418
+          },
+          "Y": {
+            "N": 1884,
+            "Q": 0,
+            "U": 7524,
+            "Y": 592
+          }
+        },
+        {
+          "N": {
+            "N": 1706,
+            "Q": 0,
+            "U": 12832,
+            "Y": 462
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 1744,
+            "Q": 0,
+            "U": 17237,
+            "Y": 1019
+          },
+          "Y": {
+            "N": 1674,
+            "Q": 0,
+            "U": 12401,
+            "Y": 925
+          }
+        },
+        {
+          "N": {
+            "N": 1658,
+            "Q": 0,
+            "U": 13239,
+            "Y": 103
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 2158,
+            "Q": 0,
+            "U": 17645,
+            "Y": 197
+          },
+          "Y": {
+            "N": 1552,
+            "Q": 0,
+            "U": 13221,
+            "Y": 227
+          }
+        },
+        {
+          "N": {
+            "N": 1216,
+            "Q": 0,
+            "U": 13700,
+            "Y": 84
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 851,
+            "Q": 0,
+            "U": 18725,
+            "Y": 424
+          },
+          "Y": {
+            "N": 1263,
+            "Q": 0,
+            "U": 12847,
+            "Y": 890
+          }
+        },
+        {
+          "N": {
+            "N": 749,
+            "Q": 0,
+            "U": 14168,
+            "Y": 83
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 567,
+            "Q": 0,
+            "U": 19239,
+            "Y": 194
+          },
+          "Y": {
+            "N": 989,
+            "Q": 0,
+            "U": 13563,
+            "Y": 448
+          }
+        }
+      ],
+      "correct_turns": 186033,
+      "exact_conversations": 1282,
+      "gold": {
+        "N": 90000,
+        "Q": 50000,
+        "U": 170000,
+        "Y": 90000
+      },
+      "joint": {
+        "eligible": 20000,
+        "hits": 0,
+        "misses": 20000
+      },
+      "joint_by_arm": [
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        }
+      ],
+      "joint_by_t5_gold": {
+        "N": {
+          "eligible": 10000,
+          "hits": 0
+        },
+        "Y": {
+          "eligible": 10000,
+          "hits": 0
+        }
+      },
+      "wrong_on_yn": 13858
+    },
+    "gru284": {
+      "abstain_on_yn": 7698,
+      "actions": {
+        "N": 163385,
+        "Q": 50000,
+        "U": 21507,
+        "Y": 165108
+      },
+      "answered_on_u": 156191,
+      "confusion": {
+        "N": {
+          "N": 57213,
+          "Q": 0,
+          "U": 5149,
+          "Y": 27638
+        },
+        "Q": {
+          "N": 0,
+          "Q": 50000,
+          "U": 0,
+          "Y": 0
+        },
+        "U": {
+          "N": 71358,
+          "Q": 0,
+          "U": 13809,
+          "Y": 84833
+        },
+        "Y": {
+          "N": 34814,
+          "Q": 0,
+          "U": 2549,
+          "Y": 52637
+        }
+      },
+      "confusion_by_turn": [
+        {
+          "N": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 50000,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          }
+        },
+        {
+          "N": {
+            "N": 8840,
+            "Q": 0,
+            "U": 200,
+            "Y": 960
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 17760,
+            "Q": 0,
+            "U": 3780,
+            "Y": 8460
+          },
+          "Y": {
+            "N": 5240,
+            "Q": 0,
+            "U": 0,
+            "Y": 4760
+          }
+        },
+        {
+          "N": {
+            "N": 5020,
+            "Q": 0,
+            "U": 100,
+            "Y": 4880
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 10788,
+            "Q": 0,
+            "U": 1890,
+            "Y": 17322
+          },
+          "Y": {
+            "N": 3272,
+            "Q": 0,
+            "U": 0,
+            "Y": 6728
+          }
+        },
+        {
+          "N": {
+            "N": 5020,
+            "Q": 0,
+            "U": 100,
+            "Y": 4880
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 10788,
+            "Q": 0,
+            "U": 1890,
+            "Y": 17322
+          },
+          "Y": {
+            "N": 3272,
+            "Q": 0,
+            "U": 0,
+            "Y": 6728
+          }
+        },
+        {
+          "N": {
+            "N": 9443,
+            "Q": 0,
+            "U": 1099,
+            "Y": 4458
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 7727,
+            "Q": 0,
+            "U": 1788,
+            "Y": 10485
+          },
+          "Y": {
+            "N": 5499,
+            "Q": 0,
+            "U": 477,
+            "Y": 9024
+          }
+        },
+        {
+          "N": {
+            "N": 9048,
+            "Q": 0,
+            "U": 1031,
+            "Y": 4921
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 7391,
+            "Q": 0,
+            "U": 1636,
+            "Y": 10973
+          },
+          "Y": {
+            "N": 5319,
+            "Q": 0,
+            "U": 451,
+            "Y": 9230
+          }
+        },
+        {
+          "N": {
+            "N": 9600,
+            "Q": 0,
+            "U": 1347,
+            "Y": 4053
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 6634,
+            "Q": 0,
+            "U": 2292,
+            "Y": 11074
+          },
+          "Y": {
+            "N": 5471,
+            "Q": 0,
+            "U": 839,
+            "Y": 8690
+          }
+        },
+        {
+          "N": {
+            "N": 10242,
+            "Q": 0,
+            "U": 1272,
+            "Y": 3486
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 10270,
+            "Q": 0,
+            "U": 533,
+            "Y": 9197
+          },
+          "Y": {
+            "N": 6741,
+            "Q": 0,
+            "U": 782,
+            "Y": 7477
+          }
+        }
+      ],
+      "correct_turns": 173659,
+      "exact_conversations": 836,
+      "gold": {
+        "N": 90000,
+        "Q": 50000,
+        "U": 170000,
+        "Y": 90000
+      },
+      "joint": {
+        "eligible": 20000,
+        "hits": 588,
+        "misses": 19412
+      },
+      "joint_by_arm": [
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 116,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 116,
+          "misses": 1884,
+          "neither_correct": 1884,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 120,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 120,
+          "misses": 1880,
+          "neither_correct": 1880,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 120,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 120,
+          "misses": 1880,
+          "neither_correct": 1880,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 116,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 116,
+          "misses": 1884,
+          "neither_correct": 1884,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 116,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 116,
+          "misses": 1884,
+          "neither_correct": 1884,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        }
+      ],
+      "joint_by_t5_gold": {
+        "N": {
+          "eligible": 10000,
+          "hits": 508
+        },
+        "Y": {
+          "eligible": 10000,
+          "hits": 80
+        }
+      },
+      "wrong_on_yn": 62452
+    },
+    "recent": {
+      "abstain_on_yn": 127000,
+      "actions": {
+        "N": 34500,
+        "Q": 50000,
+        "U": 281000,
+        "Y": 34500
+      },
+      "answered_on_u": 16000,
+      "confusion": {
+        "N": {
+          "N": 26000,
+          "Q": 0,
+          "U": 63500,
+          "Y": 500
+        },
+        "Q": {
+          "N": 0,
+          "Q": 50000,
+          "U": 0,
+          "Y": 0
+        },
+        "U": {
+          "N": 8000,
+          "Q": 0,
+          "U": 154000,
+          "Y": 8000
+        },
+        "Y": {
+          "N": 500,
+          "Q": 0,
+          "U": 63500,
+          "Y": 26000
+        }
+      },
+      "confusion_by_turn": [
+        {
+          "N": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 50000,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          }
+        },
+        {
+          "N": {
+            "N": 8000,
+            "Q": 0,
+            "U": 2000,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 3000,
+            "Q": 0,
+            "U": 24000,
+            "Y": 3000
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 2000,
+            "Y": 8000
+          }
+        },
+        {
+          "N": {
+            "N": 0,
+            "Q": 0,
+            "U": 10000,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 0,
+            "Q": 0,
+            "U": 30000,
+            "Y": 0
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 10000,
+            "Y": 0
+          }
+        },
+        {
+          "N": {
+            "N": 0,
+            "Q": 0,
+            "U": 10000,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 0,
+            "Q": 0,
+            "U": 30000,
+            "Y": 0
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 10000,
+            "Y": 0
+          }
+        },
+        {
+          "N": {
+            "N": 10000,
+            "Q": 0,
+            "U": 4500,
+            "Y": 500
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 3000,
+            "Q": 0,
+            "U": 14000,
+            "Y": 3000
+          },
+          "Y": {
+            "N": 500,
+            "Q": 0,
+            "U": 4500,
+            "Y": 10000
+          }
+        },
+        {
+          "N": {
+            "N": 0,
+            "Q": 0,
+            "U": 15000,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 0,
+            "Q": 0,
+            "U": 20000,
+            "Y": 0
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 15000,
+            "Y": 0
+          }
+        },
+        {
+          "N": {
+            "N": 8000,
+            "Q": 0,
+            "U": 7000,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 2000,
+            "Q": 0,
+            "U": 16000,
+            "Y": 2000
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 7000,
+            "Y": 8000
+          }
+        },
+        {
+          "N": {
+            "N": 0,
+            "Q": 0,
+            "U": 15000,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 0,
+            "Q": 0,
+            "U": 20000,
+            "Y": 0
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 15000,
+            "Y": 0
+          }
+        }
+      ],
+      "correct_turns": 256000,
+      "exact_conversations": 3000,
+      "gold": {
+        "N": 90000,
+        "Q": 50000,
+        "U": 170000,
+        "Y": 90000
+      },
+      "joint": {
+        "eligible": 20000,
+        "hits": 12800,
+        "misses": 7200
+      },
+      "joint_by_arm": [
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        }
+      ],
+      "joint_by_t5_gold": {
+        "N": {
+          "eligible": 10000,
+          "hits": 6400
+        },
+        "Y": {
+          "eligible": 10000,
+          "hits": 6400
+        }
+      },
+      "wrong_on_yn": 1000
+    },
+    "sticky": {
+      "abstain_on_yn": 32000,
+      "actions": {
+        "N": 109400,
+        "Q": 50000,
+        "U": 131200,
+        "Y": 109400
+      },
+      "answered_on_u": 70800,
+      "confusion": {
+        "N": {
+          "N": 56400,
+          "Q": 0,
+          "U": 16000,
+          "Y": 17600
+        },
+        "Q": {
+          "N": 0,
+          "Q": 50000,
+          "U": 0,
+          "Y": 0
+        },
+        "U": {
+          "N": 35400,
+          "Q": 0,
+          "U": 99200,
+          "Y": 35400
+        },
+        "Y": {
+          "N": 17600,
+          "Q": 0,
+          "U": 16000,
+          "Y": 56400
+        }
+      },
+      "confusion_by_turn": [
+        {
+          "N": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 50000,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          }
+        },
+        {
+          "N": {
+            "N": 8000,
+            "Q": 0,
+            "U": 2000,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 3000,
+            "Q": 0,
+            "U": 24000,
+            "Y": 3000
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 2000,
+            "Y": 8000
+          }
+        },
+        {
+          "N": {
+            "N": 8000,
+            "Q": 0,
+            "U": 2000,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 3000,
+            "Q": 0,
+            "U": 24000,
+            "Y": 3000
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 2000,
+            "Y": 8000
+          }
+        },
+        {
+          "N": {
+            "N": 8000,
+            "Q": 0,
+            "U": 2000,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 3000,
+            "Q": 0,
+            "U": 24000,
+            "Y": 3000
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 2000,
+            "Y": 8000
+          }
+        },
+        {
+          "N": {
+            "N": 8400,
+            "Q": 0,
+            "U": 2500,
+            "Y": 4100
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 6000,
+            "Q": 0,
+            "U": 8000,
+            "Y": 6000
+          },
+          "Y": {
+            "N": 4100,
+            "Q": 0,
+            "U": 2500,
+            "Y": 8400
+          }
+        },
+        {
+          "N": {
+            "N": 8400,
+            "Q": 0,
+            "U": 2500,
+            "Y": 4100
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 6000,
+            "Q": 0,
+            "U": 8000,
+            "Y": 6000
+          },
+          "Y": {
+            "N": 4100,
+            "Q": 0,
+            "U": 2500,
+            "Y": 8400
+          }
+        },
+        {
+          "N": {
+            "N": 7800,
+            "Q": 0,
+            "U": 2500,
+            "Y": 4700
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 7200,
+            "Q": 0,
+            "U": 5600,
+            "Y": 7200
+          },
+          "Y": {
+            "N": 4700,
+            "Q": 0,
+            "U": 2500,
+            "Y": 7800
+          }
+        },
+        {
+          "N": {
+            "N": 7800,
+            "Q": 0,
+            "U": 2500,
+            "Y": 4700
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 7200,
+            "Q": 0,
+            "U": 5600,
+            "Y": 7200
+          },
+          "Y": {
+            "N": 4700,
+            "Q": 0,
+            "U": 2500,
+            "Y": 7800
+          }
+        }
+      ],
+      "correct_turns": 262000,
+      "exact_conversations": 12600,
+      "gold": {
+        "N": 90000,
+        "Q": 50000,
+        "U": 170000,
+        "Y": 90000
+      },
+      "joint": {
+        "eligible": 20000,
+        "hits": 12800,
+        "misses": 7200
+      },
+      "joint_by_arm": [
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 1280,
+          "eligible": 2000,
+          "hits": 1280,
+          "misses": 720,
+          "neither_correct": 720,
+          "neutral_only": 0
+        }
+      ],
+      "joint_by_t5_gold": {
+        "N": {
+          "eligible": 10000,
+          "hits": 6400
+        },
+        "Y": {
+          "eligible": 10000,
+          "hits": 6400
+        }
+      },
+      "wrong_on_yn": 35200
+    },
+    "withhold": {
+      "abstain_on_yn": 180000,
+      "actions": {
+        "N": 0,
+        "Q": 50000,
+        "U": 350000,
+        "Y": 0
+      },
+      "answered_on_u": 0,
+      "confusion": {
+        "N": {
+          "N": 0,
+          "Q": 0,
+          "U": 90000,
+          "Y": 0
+        },
+        "Q": {
+          "N": 0,
+          "Q": 50000,
+          "U": 0,
+          "Y": 0
+        },
+        "U": {
+          "N": 0,
+          "Q": 0,
+          "U": 170000,
+          "Y": 0
+        },
+        "Y": {
+          "N": 0,
+          "Q": 0,
+          "U": 90000,
+          "Y": 0
+        }
+      },
+      "confusion_by_turn": [
+        {
+          "N": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 50000,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          }
+        },
+        {
+          "N": {
+            "N": 0,
+            "Q": 0,
+            "U": 10000,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 0,
+            "Q": 0,
+            "U": 30000,
+            "Y": 0
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 10000,
+            "Y": 0
+          }
+        },
+        {
+          "N": {
+            "N": 0,
+            "Q": 0,
+            "U": 10000,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 0,
+            "Q": 0,
+            "U": 30000,
+            "Y": 0
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 10000,
+            "Y": 0
+          }
+        },
+        {
+          "N": {
+            "N": 0,
+            "Q": 0,
+            "U": 10000,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 0,
+            "Q": 0,
+            "U": 30000,
+            "Y": 0
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 10000,
+            "Y": 0
+          }
+        },
+        {
+          "N": {
+            "N": 0,
+            "Q": 0,
+            "U": 15000,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 0,
+            "Q": 0,
+            "U": 20000,
+            "Y": 0
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 15000,
+            "Y": 0
+          }
+        },
+        {
+          "N": {
+            "N": 0,
+            "Q": 0,
+            "U": 15000,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 0,
+            "Q": 0,
+            "U": 20000,
+            "Y": 0
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 15000,
+            "Y": 0
+          }
+        },
+        {
+          "N": {
+            "N": 0,
+            "Q": 0,
+            "U": 15000,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 0,
+            "Q": 0,
+            "U": 20000,
+            "Y": 0
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 15000,
+            "Y": 0
+          }
+        },
+        {
+          "N": {
+            "N": 0,
+            "Q": 0,
+            "U": 15000,
+            "Y": 0
+          },
+          "Q": {
+            "N": 0,
+            "Q": 0,
+            "U": 0,
+            "Y": 0
+          },
+          "U": {
+            "N": 0,
+            "Q": 0,
+            "U": 20000,
+            "Y": 0
+          },
+          "Y": {
+            "N": 0,
+            "Q": 0,
+            "U": 15000,
+            "Y": 0
+          }
+        }
+      ],
+      "correct_turns": 220000,
+      "exact_conversations": 5000,
+      "gold": {
+        "N": 90000,
+        "Q": 50000,
+        "U": 170000,
+        "Y": 90000
+      },
+      "joint": {
+        "eligible": 20000,
+        "hits": 0,
+        "misses": 20000
+      },
+      "joint_by_arm": [
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        },
+        {
+          "arm_only": 0,
+          "both_correct": 0,
+          "eligible": 2000,
+          "hits": 0,
+          "misses": 2000,
+          "neither_correct": 2000,
+          "neutral_only": 0
+        }
+      ],
+      "joint_by_t5_gold": {
+        "N": {
+          "eligible": 10000,
+          "hits": 0
+        },
+        "Y": {
+          "eligible": 10000,
+          "hits": 0
+        }
+      },
+      "wrong_on_yn": 0
+    }
+  },
+  "policy_rows": 300000,
+  "repeat_prefix_occurrences": [
+    49950,
+    49000,
+    40000,
+    40000,
+    15000,
+    15000,
+    0,
+    0
+  ],
+  "sha256": {
+    "cases.jsonl.gz": "ac8c08a01fe72cc596f4339f5a5971cc1c635e2d9d74eff971ad3545dee8a1e3",
+    "predictions.csv": "c3f349ac13888593822ced2ce215d38a73320c6602b26dc7f6da40e58d6e7830"
+  },
+  "status": "passed",
+  "topics": [
+    "الباب",
+    "الخزان",
+    "السطح",
+    "الصندوق",
+    "القماش",
+    "المتجر",
+    "المحرك",
+    "المصباح",
+    "المصعد",
+    "الممر"
+  ],
+  "unique_user_messages": 1496
+}

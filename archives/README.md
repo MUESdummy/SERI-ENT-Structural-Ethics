@@ -1,5 +1,11 @@
 # SERI research archive · أرشيف أبحاث SERI
 
+## 26 December 2026 · ESR 01 · Provisional extension
+
+[Epistemic Suspension and Recovery](../extensions/sie-esr/esr-01/README.md) · [Report](../extensions/sie-esr/esr-01/study/REPORT.md) · [Recount both studies](../extensions/sie-esr/provisional.json) · [Dataset catalogue](../extensions/sie-esr/catalog.json). The standalone eight-turn study tied two simple controls on the primary endpoint. ESR continued answering in 8,800 of 11,200 previously correct cases after the evidence was withdrawn. The seven-turn SIE study below reused the same rule on different inputs.
+
+بعد سحب الدليل، استمرّت القاعدة في الجزم في ٨٬٨٠٠ حالة من أصل ١١٬٢٠٠ كان جوابها فيها صحيحًا قبل السحب. [نتائج التجربتين وحدودهما](../extensions/sie-esr/README.md#خلاصة-بالعربية)
+
 ## 26 December 2026 · SIE 01 · Experimental extension
 
 [Structural Independence of Evidence and Epistemic Suspension and Recovery](../extensions/sie-esr/README.md) · [Full report](../extensions/sie-esr/study/REPORT.md) · [Machine-readable results](../extensions/sie-esr/findings.json). Synthetic Arabic decision rules, 10,000 panels with five label variants each. The combined rule tied ESR on the primary loss. No change to SERI or its readiness criteria.

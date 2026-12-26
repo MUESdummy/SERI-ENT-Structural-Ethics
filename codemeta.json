@@ -131,7 +131,15 @@
     "source dependence",
     "Arabic evidence audit",
     "selective prediction",
-    "evidence withdrawal"
+    "evidence withdrawal",
+    "SERI-SIE",
+    "ESR 01",
+    "SIE 01",
+    "Arabic evidence retraction",
+    "source provenance",
+    "استقلال الأدلة",
+    "تعليق الحكم",
+    "سحب الدليل"
   ],
   "citation": [
     {
@@ -252,6 +260,14 @@
       "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/README.md",
       "datePublished": "2026-12-26",
       "description": "Structural Independence of Evidence and Epistemic Suspension and Recovery in 50,000 synthetic Arabic scripts. Optional research software. No SERI score or v1 validation."
+    },
+    {
+      "@type": "schema:Dataset",
+      "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/esr-01/study/REPORT.md",
+      "name": "ESR 01 · Arabic evidence withdrawal, suspension and recovery",
+      "datePublished": "2026-12-26",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/esr-01/README.md",
+      "description": "Provisional Arabic study of Epistemic Suspension and Recovery. Repeated variants of 5,000 scripted scenarios, 50,000 scripts and six policies. Two controls tied ESR on the primary test. The rule often failed to retract. No SERI score change or external validation."
     }
   ],
   "relatedLink": [
@@ -282,7 +298,11 @@
     "https://emergent-necessity.org/seri-foundation-04-ar",
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/findings.json",
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/codemeta.json",
-    "https://emergent-necessity.org/seri#sie-esr"
+    "https://emergent-necessity.org/seri#sie-esr",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/catalog.json",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/provisional.json",
+    "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/audit_studies.py",
+    "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/esr-01/README.md"
   ],
   "dateModified": "2026-12-26"
 }

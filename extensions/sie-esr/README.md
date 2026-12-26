@@ -1,10 +1,55 @@
-# SIE and SIE + ESR · Experimental research extension for SERI
+# SERI–SIE · Provisional tools for evidence independence, suspension and recovery
 
 **Can six reports tell us less than three?** Six articles might repeat one observation, while three other reports describe separate checks. Tracing those origins changes the evidence count. It still leaves a harder question open. Which observations were right?
 
 This optional tool lets you examine that question, test when to say **لا أعلم** (“I don't know”) and see what happens when evidence is corrected or withdrawn. It runs offline on synthetic Arabic examples. It has no role in the Structural Ethics Readiness Index (SERI) score or its release criteria.
 
-[Download code and data](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/SERI_SIE_ESR_01.zip) · [Study report in Markdown](study/REPORT.md) · [Protocol](study/PROTOCOL.md) · [Results JSON](findings.json) · [Software and dataset metadata](codemeta.json) · [Checksums](checksums.sha256)
+## Two studies, two different questions
+
+**Provisional results · 26 December 2026.** The same ESR rule was used in two Arabic experiments. Each contains 50,000 scripts with repeated variants. Their endpoints, inputs and denominators differ. Neither is a test of SERI's ability to predict model failures.
+
+| Study | What changed? | What did we learn? |
+|---|---|---|
+| [ESR 01](esr-01/README.md) · 5,000 scenarios × 10 variants · 8 turns | Evidence arrives, conflicts, changes or disappears. | ESR and two simpler rules passed the same 12,800 of 20,000 primary cases. After withdrawal, ESR still answered definitively in 8,800 of 11,200 previously correct cases. |
+| [SIE 01](study/REPORT.md) · 10,000 panels × 5 variants · 7 turns | Reports share sources, hide copying or acquire an institutional label. | At equal coverage, SIE made more errors than selective voting. The combined rule saved one error and withheld three correct answers, tying ESR at the preset cost. |
+
+**Why the distinction matters.** In SIE 01 a structured adapter explicitly clears the evidence on withdrawal. The hybrid retracted all 810 prior commitments in that condition. ESR alone retracted 187. In ESR 01 the parser had to recognize the withdrawal from Arabic wording. Combining these rates would conceal which mechanism was tested. Likewise, the final-turn SIE accuracy table scores physical truth. Use the [transition counts](study/output/changes.csv) to check whether a reply was still justified.
+
+[Compare the recorded outcomes](provisional.json) · [Provisional extension catalogue](catalog.json) · [Software and dataset metadata](codemeta.json) · [SHA-256 checks](checksums.sha256)
+
+### Recount both experiments offline
+
+In a repository checkout, run these commands from `extensions/sie-esr/` with Python 3.12. The [audit tool](audit_studies.py) reads the archived 300,000 ESR and 400,000 SIE policy histories, checks the shared ESR implementation, and rebuilds the main counts and equal-coverage comparison. It never imports the scoring harness or either policy. It cannot test whether the synthetic labels are valid outside these scenarios.
+
+```sh
+python3 -IB audit_studies.py --check
+python3 -IB test_audit_studies.py
+sha256sum -c checksums.sha256
+```
+
+| Source | Frozen inputs | Code and results | Read |
+|---|---|---|---|
+| ESR 01 | [Public input ZIP](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/downloads/SERI_ESR_01_Freeze_public.zip) | [Public replay ZIP](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/downloads/SERI_ESR_01_public.zip) | [Study](esr-01/study/REPORT.md) · [Rebuild the two original ZIPs locally](esr-01/README.md) |
+| SIE 01 | [Original input ZIP](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/downloads/SERI_SIE_01_Freeze.zip) | [Original study ZIP](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/downloads/SERI_SIE_01.zip) | [Study](study/REPORT.md) · [Offline HTML](study/SERI_SIE_01.html) |
+
+The original [SIE companion ZIP](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/SERI_SIE_ESR_01.zip) preserves the [first release](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/4f27e63c9de2c7cdbfe3cb72da7ac1c70193609a/extensions/sie-esr). Use that archive for the SIE panel tool alone. The original study notes refer to the internal runs. Publication followed those runs. The original HTML is kept for offline inspection with its historical robots directive intact. The Markdown guides and JSON records are the public entry points.
+
+### Which ideas merit another test?
+
+| Question | Evidence available now | How to challenge it next |
+|---|---|---|
+| Can the tool tell copies from independent observations? | In 1,000 disguised-copy panels, substituting the simulator's true origins reduced errors from **437 to 92**, while withholding rose from 244 to 398. [Paired outcomes](study/output/robustness.json) | Hide the ancestry map. Have an independent team label source relationships. Score the inferred map before using it to make a decision. |
+| Should a source's past record determine its present weight? | When reliability deteriorated, **543 of 598** commitments were wrong. For identical individual accuracy, revealing a common origin sometimes increased error. [Matched-source calculation](study/exploratory.json) | Vary dependence and current reliability separately. Compare at equal coverage, preserve all abstentions and test on unseen source families. |
+| Can a slight majority justify answering? | With the same 8–7 vote, four reporting models imply probabilities from **0.14% to 70%**. [Multiscale assumptions and exact fractions](esr-01/study/output/scales.json) | Record what each scale measures and when. Request evidence that could distinguish the competing explanations. Test whether the follow-up actually helps. |
+| Can a system withdraw an obsolete answer? | The parser missed withdrawals and treated some hypotheticals as facts. [Arabic examples and probes](esr-01/study/REPORT.md) | Freeze unseen, independently written cases. Change one phrase at a time. Compare the same model with and without a record of proposed, verified, disputed, corrected and withdrawn observations. |
+
+The matched-source and multiscale calculations are exploratory. They contribute no additional conversations. The proposed follow-ups remain untested. Preserve the original losses and report a failure if a claimed gain disappears at equal coverage or on withheld families.
+
+### خلاصة بالعربية
+
+تتناول التجربتان سؤالين مختلفين. هل تستند التقارير إلى مشاهدات مستقلة، أم تنقل خبرًا واحدًا؟ وهل يتراجع النظام عن الجزم إذا سُحب الدليل الذي اعتمد عليه؟ في تجربة استقلال الأدلة، لم تتفوّق القاعدة على التصويت الانتقائي عند تساوي عدد الإجابات. وفي تجربة تعليق الحكم، ظلّت القاعدة تجزم بالجواب في ٨٬٨٠٠ حالة من أصل ١١٬٢٠٠ كان جوابها فيها صحيحًا قبل سحب الدليل.
+
+في التجربة المشتركة، منع اشتراط اتّفاق القاعدتين خطأً واحدًا وحجب ثلاث إجابات صحيحة. فتساوت الخسارة مع خسارة قاعدة تعليق الحكم وحدها وفق الكلفة المحدّدة سلفًا. هذه محاكاة أولية، ولا تثبت صلاحية القواعد للتطبيق العام. [تفاصيل تجربة تعليق الحكم](esr-01/README.md) · [تفاصيل تجربة استقلال الأدلة](study/REPORT.md)
 
 ## Three ways to inspect the same question
 
@@ -18,7 +63,7 @@ SIE gives no prestige bonus for a company, university, government or independent
 
 ## Try it in two minutes
 
-Use the extracted folder or open `extensions/sie-esr/` in a checkout. The commands use the Python standard library. We tested CPython 3.12.16 on Linux. Keep assertions enabled.
+Use the extracted SIE companion folder or open `extensions/sie-esr/` in a checkout. The commands use the Python standard library. We tested CPython 3.12.16 on Linux. Keep assertions enabled.
 
 ```sh
 python3 -I -B companion.py --panel example.json
@@ -91,7 +136,7 @@ python3 -B replay.py
 python3 -B supplement.py output | cmp - exploratory.json
 ```
 
-The [replay](study/replay.py) rebuilds the inputs and compares all 15 study files byte for byte. Different compression libraries can affect compressed bytes. The last command checks a separate exploratory calculation. [Study instructions](study/README.md) retain the original internal package label for provenance. All material needed to replay SIE 01 is included. The ESR rule is reproduced here on the SIE inputs. The earlier standalone ESR experiment is a separate study.
+The [replay](study/replay.py) rebuilds the inputs and compares all 15 study files byte for byte. Different compression libraries can affect compressed bytes. The last command checks a separate exploratory calculation. [Study instructions](study/README.md) retain the original internal package label for provenance. All material needed to replay SIE 01 is included. The ESR rule is reproduced here on the SIE inputs. The [standalone ESR experiment](esr-01/README.md) has its own protocol and replay. [SIE-only results JSON](findings.json) records the masked comparisons.
 
 | Inspect | Files |
 |---|---|

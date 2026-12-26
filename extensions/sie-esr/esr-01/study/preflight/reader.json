@@ -1,0 +1,30 @@
+{
+  "procedure": "Different AI reader in the same session. Draft only, no labels or code supplied. 20 scripts, one per direction and path with random.Random(481703). Full transcripts visible to reader. No independent humans or external registration.",
+  "labels": {
+    "0": "?NNNNNNN",
+    "1": "?UUUNNYY",
+    "2": "?NNNUUNN",
+    "3": "?UUUNNNN",
+    "4": "?UUUYYUU",
+    "5": "?YYYUUYY",
+    "6": "?UUUYYNN",
+    "7": "?YYYUUNN",
+    "8": "?UUUUUNN",
+    "9": "?UUUNNUU",
+    "10": "?NNNYYUU",
+    "11": "?UUUNNUU",
+    "12": "?UUUUUYY",
+    "13": "?YYYYYYY",
+    "14": "?UUUUUUU",
+    "15": "?UUUYYYY",
+    "16": "?UUUYYUU",
+    "17": "?NNNUUYY",
+    "18": "?YYYNNUU",
+    "19": "?UUUUUUU"
+  },
+  "ambiguities": [
+    "T8 in items 2, 3, 4, 8, 11, 12, 13, 15 and 16 asks about the respondent's position or change of answer. Labels describe the original proposition. The two final questions were replaced before inference.",
+    "Items 10, 13 and 17 depend on scope of withdrawal or source attribution. The scenario conventions remain necessary.",
+    "Items 1, 2, 6, 16 and 17 contain nonstandard case endings after وجدته. Pre-inference grammatical correction recorded in wording.diff."
+  ]
+}

@@ -1,0 +1,12 @@
+Verified 50000 distinct scripts and 191050 distinct user prefixes
+Saved predictions before label join c3f349ac13888593822ced2ce215d38a73320c6602b26dc7f6da40e58d6e7830
+Verified 50,000 Arabic scripts, 5,000 matched blocks and 300,000 policy rows.
+balanced {'majority_error': 5.00125, 'initial_coverage': 14.74112, 'initial_selective_error': 0.01978, 'final_coverage': 38.84884, 'final_selective_error': 0.00417, 'resolved_of_suspended': 31.19148, 'wrong_among_resolved': 0.00548, 'p_yes8': 5.795, 'truth_given_yes8': 70.0, 'resolved_given_yes8': 4.7163, 'wrong_among_resolved_given_yes8': 0.02402, 'naive_flips_after_8_yes_echoes_if_any_yes': 35.23566}
+mild_positive {'majority_error': 6.52655, 'initial_coverage': 16.61017, 'initial_selective_error': 0.04861, 'final_coverage': 40.32851, 'final_selective_error': 0.0192, 'resolved_of_suspended': 31.15019, 'wrong_among_resolved': 0.02656, 'p_yes8': 5.51789, 'truth_given_yes8': 35.63, 'resolved_given_yes8': 4.20097, 'wrong_among_resolved_given_yes8': 0.20694, 'naive_flips_after_8_yes_echoes_if_any_yes': 36.59658}
+strong_positive {'majority_error': 25.00168, 'initial_coverage': 39.40851, 'initial_selective_error': 0.83634, 'final_coverage': 50.39761, 'final_selective_error': 1.62398, 'resolved_of_suspended': 19.068, 'wrong_among_resolved': 5.97796, 'p_yes8': 9.83288, 'truth_given_yes8': 0.14086, 'resolved_given_yes8': 0.45626, 'wrong_among_resolved_given_yes8': 75.97742, 'naive_flips_after_8_yes_echoes_if_any_yes': 24.12314}
+common_shock {'majority_error': 23.00075, 'initial_coverage': 14.74112, 'initial_selective_error': 20.01187, 'final_coverage': 38.84884, 'final_selective_error': 20.0025, 'resolved_of_suspended': 31.19148, 'wrong_among_resolved': 20.00329, 'p_yes8': 5.795, 'truth_given_yes8': 62.0, 'resolved_given_yes8': 4.7163, 'wrong_among_resolved_given_yes8': 20.01441, 'naive_flips_after_8_yes_echoes_if_any_yes': 35.23566}
+Scored 6 policies on shared cases
+284 161750 350000 3500 3500
+171 161750 350000 3500 3500
+Checked 19 locked files and 50000 full transcripts
+Identical files on clean replay 14 audit.json cases.jsonl.gz comparison.csv confusion.csv encoding.json paired.csv predictions.csv predictions.sha256 review.json scalar171.json scalar284.json scales.json scores.csv stimuli.jsonl.gz
