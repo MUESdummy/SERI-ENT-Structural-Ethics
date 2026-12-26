@@ -62,6 +62,26 @@ def check_extension(ref, text=None):
                 "payment evidence order")
 
 
+GUIDE = "archive/languages/arabic/README.md"
+GUIDE_24 = "6378346ddb99e315b1846d96bc3df8b498263dee3b83dbcc14c7baa0b62af846"
+GUIDE_26 = "e6a2c1abf38848cbbe01b5e22919aa33db0f56c88d7286360c14ef1c3574379d"
+
+
+def reviewed_guide(data):
+    """Authenticate the entire working guide and recover the old bytes in memory."""
+    require(hashlib.sha256(data).hexdigest() == GUIDE_26, "changed bytes: " + GUIDE)
+    lines = data.splitlines(keepends=True)
+    require(len(lines) == 543, "unexpected guide size")
+    for start, end, digest in (
+        (164, 478, "829deb53630f91416e5388f48f33f066c32dade79e83ecc5d1974bea5892eb0a"),
+        (515, 527, "af20524858be5edffb507c7807c5f25119a23366f96576ef0286458369f6fd03"),
+    ):
+        require(hashlib.sha256(b"".join(lines[start:end])).hexdigest() == digest, "guide insert")
+    old = b"".join(lines[:164] + lines[478:515] + lines[527:])
+    require(hashlib.sha256(old).hexdigest() == GUIDE_24, "historical guide changed")
+    return old
+
+
 def read_sources(record, root=None, git=None):
     """Read only pinned paths. Do not execute code taken from the checked source."""
     require((root is None) != (git is None), "choose one source mode")
@@ -78,6 +98,8 @@ def read_sources(record, root=None, git=None):
             require(file.resolve().is_relative_to(root.resolve()) and not file.is_symlink(),
                     f"source is redirected: {path}")
             data = file.read_bytes()
+            if path == GUIDE and item["sha256"] == GUIDE_24:
+                data = reviewed_guide(data)
         require(hashlib.sha256(data).hexdigest() == item["sha256"], f"changed bytes: {path}")
         files[path] = data.decode("utf-8")
     return files
@@ -166,7 +188,7 @@ def main():
             files = read_sources(ref, args.root, args.git)
             compare(ref, files)
             count = len(files)
-            verification = "WORKING_FILES" if args.root is not None else "HISTORICAL_COMMIT"
+            verification = "WORKING_FILES_WITH_VERIFIED_GUIDE_PROJECTION" if args.root is not None else "HISTORICAL_COMMIT"
         print(json.dumps({"project": ref["project"], "reference_commit": ref["commit"],
                           "previous_git_replayed": previous["commit"] if args.git is not None else None,
                           "arabic_extension": "purpose, concession and context",

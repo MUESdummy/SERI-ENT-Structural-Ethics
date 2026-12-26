@@ -34,12 +34,25 @@ class Tests(unittest.TestCase):
 
     def test_guide_preserves_previous_bytes(self):
         guide = "archive/languages/arabic/README.md"
-        body = (m.CATALOG.parents[2] / guide).read_bytes()
+        body = m.reviewed_guide((m.CATALOG.parents[2] / guide).read_bytes())
         start = body.index("### هل ذكر السجلّ غرض الإرسال أم وقوع القراءة؟".encode())
         stop = body.index("## ما الذي يتغيّر على امتداد الحوار؟".encode(), start)
         self.assertEqual(body[start:stop].count(b"\n"), 24)
         self.assertEqual(hashlib.sha256(body[:start] + body[stop:]).hexdigest(),
                          m.previous_catalog()["sources"][guide]["sha256"])
+
+    def test_complete_working_guide_and_projection(self):
+        body = (m.CATALOG.parents[2] / m.GUIDE).read_bytes()
+        pinned = m.reviewed_guide(body)
+        self.assertEqual(hashlib.sha256(pinned).hexdigest(), self.ref["sources"][m.GUIDE]["sha256"])
+        self.assertEqual(len(body.splitlines()) - len(pinned.splitlines()), 326)
+        for damaged in (pinned, body + b" ", body[:-1], body.replace(b"\n", b"\r\n")):
+            with self.assertRaisesRegex(ValueError, "changed bytes"):
+                m.reviewed_guide(damaged)
+        lines = body.splitlines(keepends=True)
+        for i in range(len(lines)):
+            with self.subTest(line=i+1), self.assertRaisesRegex(ValueError, "changed bytes"):
+                m.reviewed_guide(b"".join(lines[:i] + lines[i+1:]))
 
     def test_unwarranted_completion(self):
         self.ref["arabic_extension"]["purpose"][0]["reading_reported"] = "yes"

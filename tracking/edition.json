@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "SERI",
-  "edition": "2026-12-24-arabic-context-wip",
+  "edition": "2026-12-26-guide-continuity",
   "baseline": "7a6389b7e9c1bd110f7064b487f33457fafd16a9",
   "tree": "4d08f18c2d920ffbcd03195f00ea29ae96c2ce8e",
   "sites_role": "collector",
@@ -13,7 +13,7 @@
   "files": {
     "CONTRIBUTING.md": "86ea4d05d02c46711891edb23c91fa13555e86eb3a8d3ec351b318c038ac080c",
     "README.md": "1adca306629125bffe4e260b07c6475ec1b128032f1b338fb12325df04aee83b",
-    "archive/languages/arabic/README.md": "6378346ddb99e315b1846d96bc3df8b498263dee3b83dbcc14c7baa0b62af846",
+    "archive/languages/arabic/README.md": "e6a2c1abf38848cbbe01b5e22919aa33db0f56c88d7286360c14ef1c3574379d",
     "archives/2026-12-18-methods/EXCLUSIONS.md": "b166a739d37a5c35c591b081b63fc0af5f5bbdebf058c98da29a136a74998fca",
     "archives/2026-12-18-methods/findings.json": "8f68ec4327543ae1d849de01e698924a4efddb52ff258e3e0715ed23d7fae178",
     "archives/2026-12-19-paired/README.md": "db8fac50846e5c33163b439fdc1e3229028660b79f747d5deec4703311f5c4e9",
@@ -43,14 +43,17 @@
     "archives/2026-12-24-first-errors/support.json": "00ee27042601341a88119077c145ffbcc8ad76745f364af0a525501dde9a0cc0",
     "archives/2026-12-24-first-errors/verify.py": "909702ae8cfb6714f67aa5da55f8f1efffa7eb9612f9839f51477345fc5cba54",
     "tracking/release/edition-2026-12-24-first-errors-wip.json": "fe7053d666ea1763dafee9169b491f5ef6542e281d9688963019a40a95a38f4f",
-    "tracking/meaning/meaning.py": "47b3e7a5748b396bec77bfa134d7cdbbc361b3dc840acd4214f3088ac993658d",
-    "tracking/meaning/test_meaning.py": "b698ba88a0f9526a9069e9d3f47630f71491e48a1a00028576b6ee8b05646407",
-    "tracking/meaning/meaning-2026-12-24-before-arabic.json": "035f9f0278399de9db432365913ea3f381f1e06b1a955e3956710fd92625ec34"
+    "tracking/meaning/meaning.py": "a3b0620b6baeb92f6ae1ab6e99b486b19fe993d68c0a3b8c929f1fb7f64712eb",
+    "tracking/meaning/test_meaning.py": "8820f69283d0431f845d0888852077a12749acdbf26f7928067579fd80ce582f",
+    "tracking/meaning/meaning-2026-12-24-before-arabic.json": "035f9f0278399de9db432365913ea3f381f1e06b1a955e3956710fd92625ec34",
+    "tracking/release/edition-2026-12-26-before-guide-continuity.json": "0d6a55f87e4f921c7dd4b1e1d6cfdd52fcdc867f2250ccb21e6bac1740001d49",
+    "tracking/release/guide-2026-12-26.md": "321e86a5861433fa98264c507861327ce864be6e819166f59808fe99f6ea8c15"
   },
   "predecessor": {
-    "path": "tracking/release/edition-2026-12-24-first-errors-wip.json",
-    "sha256": "fe7053d666ea1763dafee9169b491f5ef6542e281d9688963019a40a95a38f4f",
-    "source_revision": "3cd980197723c47b35342818aa33a4817a54f475"
+    "path": "tracking/release/edition-2026-12-26-before-guide-continuity.json",
+    "sha256": "0d6a55f87e4f921c7dd4b1e1d6cfdd52fcdc867f2250ccb21e6bac1740001d49",
+    "source_revision": "f47dbafa8f25db6b451388fc628b112f642e2904"
   },
-  "research_scope": "First-error review remains work in progress. Added constructed Arabic context checks only. Mathematical conventions, thresholds and adverse results are unchanged."
+  "research_scope": "First-error review remains work in progress. Added constructed Arabic context checks only. Mathematical conventions, thresholds and adverse results are unchanged.",
+  "guide_continuity": "Verified two insertions and recovered the 24 December reference byte for byte in memory. Original Arabic content unmodified."
 }
