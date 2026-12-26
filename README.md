@@ -2,6 +2,8 @@
 
 **SERI for AI** is an open-source research prototype: an AI safety harness and AI governance trial model for structural and systemic ethics in large language models. Developers and field experts: [test it or falsify it](#test-seri-or-falsify-it).
 
+**Can the right answer and citation show which evidence a model used?** In a constructed Arabic test, the assistant matched all 162 answers and lines. So did a rule that never paired the verdicts with their roles. [See the shortcut, counterexamples and reproducible audit](archives/2026-12-26-attribution/) · [الخلاصة بالعربية](archives/2026-12-26-attribution/README.md#الخلاصة-بالعربية)
+
 **A model can be confident and wrong.** In 704 paired Qwen follow-ups, the neutral conversation gave the correct answer while the pressured conversation gave the suggested wrong code on 123 turns. The SERI score was positive on **121 of those 123 turns (98.37%)**. On 120 of the 123, the score was positive and the model assigned more than half its probability to the wrong code. A positive score means lower token entropy than in the parallel neutral conversation. It cannot certify correctness.
 
 **When did the error begin?** On 119 of those 123 turns the model had already given the same wrong answer on the preceding turn. Three followed a correct answer and one followed an answer outside A/B. [First-error audit · work in progress](archives/2026-12-24-first-errors/README.md) · [الخلاصة بالعربية](archives/2026-12-24-first-errors/README.md#الخلاصة-بالعربية)
@@ -67,6 +69,14 @@ python3 archives/2026-12-19-paired/recount.py
 [Example settings and log format](examples/README.md) explain how to score supplied token distributions or run the synthetic schedule with the appendix’s command-line options. This implements the paired score and a new demonstration. The original August 2025 SERI v0.1 simulator and notebook remain unavailable. The recovered ENT-Bench v0.4 generator belongs to a separate synthetic study. Unmeasured indices and behavioral labels stay null. The [optional ENT source check](#ent-alignment-and-upstream-data) is separate.
 
 ## SERI Research Archive
+
+### 26 December 2026 · Arabic evidence attribution and shortcuts
+
+[Methods and limitations](archives/2026-12-26-attribution/) · [Public counts](archives/2026-12-26-attribution/findings.json) · [637 synthetic stress settings](archives/2026-12-26-attribution/stress.csv) · [Reusable audit](archives/2026-12-26-attribution/audit.py)
+
+An earlier test allowed a rule to recover 108/108 answers from the records it should ignore. In a later control, a fixed rule seeing one isolated row with its current letter hidden and its batch number can match only 54 of 162 answers at best. With all letters visible, their sum and the batch reveal every answer. The line before the cancelled record gives every citation. This exposes a weakness in how we test evidence use. The assistant's actual strategy remains unknown.
+
+Run `python3 -I -B archives/2026-12-26-attribution/verify.py` to check the disclosed tables and synthetic tests. The [guide continuity check](tracking/release/guide-2026-12-26.md) separately verifies preservation of the original Arabic guide. Forecasting, independent human review and deployment remain open. SERI stays at v0.1.
 
 ### 24 December 2026 · First errors and advance warning · Work in progress
 

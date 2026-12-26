@@ -107,7 +107,12 @@
     "replication",
     "independent testing",
     "expert review",
-    "call for testers"
+    "call for testers",
+    "Arabic evidence attribution",
+    "shortcut learning",
+    "behavioral test design",
+    "evidence masking",
+    "اختبار الاستدلال من الأدلة"
   ],
   "citation": [
     {
@@ -193,6 +198,13 @@
       "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-19-s1/README.md",
       "datePublished": "2026-12-19",
       "description": "The primary next-error experiment missed its advancement criteria. The two-code sensitivity analysis examines how the result depends on the probability distribution used."
+    },
+    {
+      "@type": "schema:CreativeWork",
+      "name": "Can a correct answer and citation identify the evidence an AI used?",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-26-attribution",
+      "datePublished": "2026-12-26",
+      "description": "Constructed Arabic tests, recorded responses, a 162/162 shortcut, information bounds and 637 synthetic stress settings. No predictive validation."
     }
   ],
   "relatedLink": [
@@ -215,6 +227,8 @@
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-paired/SHA256SUMS",
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-s1/losses.csv",
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-s1/findings.json",
-    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-s1/verify.py"
-  ]
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-19-s1/verify.py",
+    "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-26-attribution/findings.json"
+  ],
+  "dateModified": "2026-12-26"
 }

@@ -1,0 +1,119 @@
+{
+  "control": {
+    "batch_inferred_answer": 162,
+    "hidden_with_two_visible_siblings": 162,
+    "intact_bag": 102,
+    "intact_bag_batch": 162,
+    "masked_answer": 54,
+    "masked_line": 162,
+    "masked_with_chunk": 136,
+    "recorded_joint": 162,
+    "rows": 162,
+    "shortcut_joint": 162,
+    "triples": 54
+  },
+  "earlier": {
+    "direct": {
+      "discordant": 96,
+      "event_ceilings": {
+        "authority": 96,
+        "ignored": 144,
+        "lengths_only": 144,
+        "selected": 48,
+        "selected_batch": 130,
+        "selected_chunk": 141,
+        "statement": 144,
+        "unordered": 96
+      },
+      "pairs_correct": 144,
+      "shared_batch": 10
+    },
+    "pilot": {
+      "assistant_vs_shared": 83,
+      "changed": 107,
+      "margin": [
+        23,
+        59
+      ],
+      "rotated_matches": 108,
+      "shared_ceiling": 42,
+      "valid": 90,
+      "writer_matches": 107,
+      "writer_vs_shared": 84
+    },
+    "revision": {
+      "discordant": 48,
+      "event_ceilings": {
+        "authority": 48,
+        "cancelled": 72,
+        "draft": 72,
+        "ignored": 72,
+        "lengths_only": 24,
+        "selected": 24,
+        "selected_batch": 64,
+        "selected_chunk": 67,
+        "statement": 72,
+        "unordered": 24
+      },
+      "pairs_correct": 72,
+      "shared_batch": 5
+    }
+  },
+  "stress": {
+    "above_one_third": {
+      "batch": 588,
+      "full": 637,
+      "joint": 636,
+      "none": 294,
+      "x": 588,
+      "xy": 630,
+      "y": 546
+    },
+    "batch_raises_bound": 263,
+    "controls_below_joint": 80,
+    "distinct_distributions": 637,
+    "first_maximum_gap_index": 319,
+    "joint_perfect": 241,
+    "maximum_gap": "1/9",
+    "settings": 637,
+    "worst_ceiling": {
+      "batch": "1",
+      "full": "1",
+      "joint": "1",
+      "none": "1",
+      "x": "1",
+      "xy": "1",
+      "y": "1"
+    }
+  },
+  "synthetic_redesign": {
+    "bag_batch": 204,
+    "line_from_cancelled": 162,
+    "masked": 108,
+    "old_rule_joint": 54,
+    "rows": 324
+  },
+  "theory": {
+    "distinct_distributions": 19171,
+    "examples_hits_total": {
+      "all_pairs": [
+        17,
+        27
+      ],
+      "distinct_obsolete": [
+        14,
+        18
+      ],
+      "double_diagonal": [
+        20,
+        36
+      ],
+      "loops_and_cycle": [
+        10,
+        18
+      ]
+    },
+    "nonempty_arrays": 19682,
+    "tight_arrays": 35
+  }
+}

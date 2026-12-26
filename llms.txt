@@ -13,6 +13,12 @@ SERI here means Structural Ethics Readiness Index. This project is separate from
 - [Submit a report](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues/new/choose): falsification, test or replication, or field expert review.
 - [Discussions](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/discussions): questions and early ideas.
 
+## Arabic evidence attribution · Methods supplement · 26 December 2026
+
+- [Results and Arabic summary](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-26-attribution) document a post hoc rule matching 162/162 answers and lines without binding letters to record status. A fixed function of one isolated row with its current letter masked and batch supplied reaches at most 54/162. Actual strategy is unknown.
+- [Recount](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-26-attribution/verify.py) · [Coded rows](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-26-attribution/control.csv) · [637 synthetic settings](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-26-attribution/stress.csv). Constructed tasks, separate from predictive validation. No human labels, language comparison or advancement to v1.
+- [فحص الاستدلال من الأدلة](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-26-attribution#الخلاصة-بالعربية) يبيّن كيف يتيح ترتيب السجلات إصابة الجواب والسطر من غير ربط الرمز بحالة السجلّ.
+
 ## SERI first errors and forecast coverage · Work in progress · 24 December 2026
 
 - [First-error audit and Arabic summary](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-24-first-errors/) reuses the 704 Qwen follow-ups. Of 123 selected wrong answers, 119 immediately repeated a wrong code. The 98.37% is a same-turn conditional share. It does not estimate warning accuracy.
