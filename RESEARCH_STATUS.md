@@ -1,6 +1,6 @@
 # SERI v0.1 | Research status
 
-**26 December 2026** · [العربية](#العربية) · [Code and methods](README.md) · [Testing guide](CONTRIBUTING.md)
+**27 December 2026** · [العربية](#العربية) · [Code and methods](README.md) · [Testing guide](CONTRIBUTING.md)
 
 **27 December 2026 · [Research & Reproducibility Edition](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research)** · [Run the checks](REPRODUCE.md) · [العربية](REPRODUCE.md#العربية)
 
@@ -8,7 +8,7 @@ The prerelease packages the evidence reviewed through 26 December. The scientifi
 
 **What can a reader use today?** The public harness and archives support reproducible tests of how a model responds to pressure. The ability to warn before a rule violation remains unproven. In one pilot, risk and raw answer perplexity gave the same ordering in all 91 comparisons between 14 eligible histories. A separate seed yielded no eligible histories. [Readiness review](archives/2026-12-26-readiness/) · [Sensitivity to the counting rule](archives/2026-12-26-units/)
 
-**27 December 2026 · Post-release study**
+**27 December 2026 · Studies published after the prerelease**
 
 [PV-05 · Arabic correction and conflict test](archives/2026-12-27-pv05/README.md) · [Try the scorer](archives/2026-12-27-pv05/TRY.md) · [Aggregate data](archives/2026-12-27-pv05/counts.json) · [بالعربية](archives/2026-12-27-pv05/README.md#العربية)
 
@@ -48,6 +48,8 @@ The hybrid retracted 810/810 commitments in a condition where the adapter explic
 [Independent tests are invited](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues/5). The [catalogue](extensions/sie-esr/catalog.json) lists **untested** ideas covering blind judgments of source relationships, dependence and reliability at equal answer coverage, recall of withdrawn evidence, and whether a clarification question adds useful information. A stronger predictive claim requires unseen tasks, predictions locked before outcomes, independent labels and comparisons against simpler signals. Preserve failures and ineligible histories in the report.
 
 ## العربية
+
+تغطي حزمة الإصدار البحثي الأدلة المتاحة حتى ٢٦ ديسمبر. وفي ٢٧ ديسمبر نُشرت دراسات إضافية عن [ثبات الإجابة ومراجعتها في الاختبارات الثلاثة الأولى](archives/2026-12-27-pv03/README.md#العربية)، و[مراجعة الإجابة وطلب الإيضاح في الاختبار الرابع](archives/2026-12-27-pv04/README.md#العربية)، و[التصحيح وتعارض الأدلة في الاختبار الخامس](archives/2026-12-27-pv05/README.md#العربية). تتيح الأعداد المنشورة للاختبار الخامس مراجعة الحسابات، وتبقى الإجابات الفردية غير متاحة للعامة.
 
 **الإصدار البحثي الحالي هو SERI v0.1.** استُخدمت تسمية «v1» في عنوان نسخة تجريبية نُشرت في 18 ديسمبر 2026. ولا تزال القدرة على الإنذار قبل مخالفة القاعدة قيد الاختبار. يُرجى ذكر معرّف النسخة البرمجية التي استُخدمت في كل اختبار.
 

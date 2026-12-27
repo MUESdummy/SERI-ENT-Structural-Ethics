@@ -1,6 +1,6 @@
 # SERI research archive · أرشيف أبحاث SERI
 
-## 27 December 2026 · Post-release study
+## 27 December 2026 · Studies published after the prerelease
 
 [PV-05 · Arabic correction and conflict test](2026-12-27-pv05/README.md) · [Try the scorer](2026-12-27-pv05/TRY.md) · [Aggregate data](2026-12-27-pv05/counts.json) · [بالعربية](2026-12-27-pv05/README.md#العربية)
 

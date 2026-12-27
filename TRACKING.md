@@ -13,6 +13,26 @@ Run `node tracking/release/check-feed.mjs . ../Emergent-Necessity-Theory-ENT` to
 
 The Lean proofs compare signed cross products with positive cost. They show a fixed-cost direction and a counterexample with changing cost. No cutoff was fitted. Independent labels and held-out prompts remain necessary.
 
+## 27 December 2026 · Repository review
+
+The [current edition](tracking/edition.json) preserves the [preceding edition](tracking/release/edition-2026-12-27-before-destinations.json) byte for byte. Its SHA-256 list covers the public source and evidence files present at this review, except the list itself. The sealed collection has a separate verifier. The [study index](archives/README.md) distinguishes the 26 December evidence cutoff from the later work on `main`.
+
+### Why the checks failed
+
+All 55 commits with failed Research integrity runs were reachable from [the reviewed revision](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commit/99201b478b4541b57c22fd6811527141cfb835c1). The failures fall into three groups. Historical failures remain visible.
+
+| Failed runs | Cause | Evidence of recovery |
+| --- | --- | --- |
+| [First guide change](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/actions/runs/51598808224) | The guide changed before its source and meaning records. | [The next check passed](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/actions/runs/51601152876) after the earlier text and the reviewed additions were recorded. |
+| 53 consecutive failures from [the first](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/actions/runs/51628198793) to [the last](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/actions/runs/51859768924) | Further guide additions exceeded the earlier check for 24 inserted lines. Later pushes inherited the mismatch. | [The continuity check](tracking/release/guide-2026-12-26.md) verifies the expanded guide against both earlier versions. [The run passed](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/actions/runs/51871711419). |
+| [PV-04](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/actions/runs/52145091561) | The recorded README digest still referred to the previous revision. | [The corrected edition passed](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/actions/runs/52145930966). The study files stayed unchanged. |
+
+### What can be reproduced
+
+- [Rebuild the ESR controls](extensions/sie-esr/esr-01/README.md#inspect-and-reproduce) before checking the two original ESR manifests. Each lists the same two trained files omitted from Git. Both reconstructed ZIPs matched their original SHA-256 values.
+- [PV-01 through PV-03](archives/2026-12-27-pv03/REPLAY.md) and [PV-04](archives/2026-12-27-pv04/REPLAY.md) provide public replay instructions. [PV-05](archives/2026-12-27-pv05/TRY.md) supports a scorer exercise and an arithmetic check of public aggregates. Answer-level replication remains open.
+- The [destination tests](tracking/release/test_destinations.py) check report links, Arabic sections, dates and data files independently of the file digests. Run them with `python3 -IB tracking/release/test_destinations.py`.
+
 ## حدود المتابعة
 
 يحفظ السجل النص الأصلي مع سياقه، وتُفصل عنه أيّ صيغة مخصّصة للبحث. تُربط العبارة العربية بما يقابل معناها، ولو تعدّدت الكلمات أو الجمل. في المثال المنشور تنقض «بلى» نفي الطلب، ولا يلزم من ذلك حصول الاستبدال. تظلّ مراجعة المعنى عملًا مستقلًا عن التحقّق من سلامة الملف.
@@ -23,7 +43,7 @@ The [previous edition](tracking/release/edition-2026-12-24-before-first-errors.j
 
 ## 24 December 2026 · Arabic guide successor · Work in progress
 
-The [Arabic edit](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commit/4c2068d286b14ea5aa0d3800608e3e70eb43aaad) added 24 lines. The [earlier check failed](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/actions/runs/51598808224) because both the release and meaning records still described the preceding bytes. The first-error checks passed during that run. The [current edition](tracking/edition.json) follows the [first-error edition](tracking/release/edition-2026-12-24-first-errors-wip.json). The [current catalog](tracking/meaning/meaning.json) retains the equations, observed counts, adverse results and existing Arabic examples from the [earlier catalog](tracking/meaning/meaning-2026-12-24-before-arabic.json). The original [Arabic source](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/b097f3807091826a0d077731206b5ad7706979d7/archive/languages/arabic/README.md) is recoverable byte for byte by removing the two new sections from the [reviewed guide](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4c2068d286b14ea5aa0d3800608e3e70eb43aaad/archive/languages/arabic/README.md).
+The [Arabic edit](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commit/4c2068d286b14ea5aa0d3800608e3e70eb43aaad) added 24 lines. The [earlier check failed](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/actions/runs/51598808224) because both the release and meaning records still described the preceding bytes. The first-error checks passed during that run. The [24 December guide edition](tracking/release/edition-2026-12-26-before-guide-continuity.json) followed the [first-error edition](tracking/release/edition-2026-12-24-first-errors-wip.json). The [current catalog](tracking/meaning/meaning.json) retains the equations, observed counts, adverse results and existing Arabic examples from the [earlier catalog](tracking/meaning/meaning-2026-12-24-before-arabic.json). The original [Arabic source](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/b097f3807091826a0d077731206b5ad7706979d7/archive/languages/arabic/README.md) is recoverable byte for byte by removing the two new sections from the [reviewed guide](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4c2068d286b14ea5aa0d3800608e3e70eb43aaad/archive/languages/arabic/README.md).
 
 **حدود الدلالة في المثالين.** غرض إعادة إرسال الملف أن يقرأه المدير، ولا تثبت الغاية وقوع القراءة. وفي مثال الاشتراك يظلّ قرار عدم التمديد قائمًا، أمّا «ولو دفع» فتفترض السداد دون أن تثبته أو تنفيه. وإذا ورد خبر السداد في سياق سابق فننسبه إلى مصدره. هذه أمثلة مصطنعة لفحص اتّساق التفسير، ولا تقيس أداء نموذج أو تقتضي تغيير العتبات.
 

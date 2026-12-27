@@ -8,7 +8,7 @@
 
 Use this snapshot to check the archived results, including failures, and replay two separate Arabic simulations. The sealed archive stays in Git. The edition preserves the published scoring rules and thresholds.
 
-**27 December 2026 · Post-release study**
+**27 December 2026 · Studies published after the prerelease**
 
 [PV-05 · Arabic correction and conflict test](archives/2026-12-27-pv05/README.md) · [Try the scorer](archives/2026-12-27-pv05/TRY.md) · [Aggregate data](archives/2026-12-27-pv05/counts.json) · [بالعربية](archives/2026-12-27-pv05/README.md#العربية)
 
@@ -105,6 +105,8 @@ python3 archives/2026-12-19-paired/recount.py
 [**SERI–SIE provisional extensions**](extensions/sie-esr/README.md) · Do six reports repeat one observation? Can a system withdraw a claim when its evidence disappears? [SIE 01](extensions/sie-esr/study/REPORT.md) tests source independence. [ESR 01](extensions/sie-esr/esr-01/README.md) tests suspension and recovery. Each uses 50,000 synthetic Arabic scripts with matched variants. The combined rule tied ESR on primary loss. Neither study changes SERI scoring or establishes v1 readiness. [Offline recount](extensions/sie-esr/audit_studies.py) · [Machine-readable catalogue](extensions/sie-esr/catalog.json)
 
 ## SERI Research Archive
+
+[Browse the dated study index](archives/README.md). The v0.1 research ZIP covers evidence through 26 December. PV-01 through PV-05 are later additions on `main`. The public PV-05 counts support an arithmetic check. The individual responses remain private.
 
 ### 26 December 2026 · Foundation 04 · What did the model receive?
 
@@ -306,7 +308,7 @@ The framework is proposed for **structural safety evaluation**, not for ranking 
 
 For the framework, cite *SERI v0.1: Structural Ethics Readiness Index for LLM Systems — ENT-Aligned Framework and Synthetic Results Companion* (Authorless Release, ENT Program, August 2025). [Paper](SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf) · [PhilPapers record](https://philpapers.org/rec/PROSVS) · [Citation file](CITATION.cff) · [Project repository](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics)
 
-For a specific finding, cite the [18 December 2026 methods record](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/c391cdcfe9fb60aa00c94e4edd8cd038fb19e6b3/archives/2026-12-18-methods) and its [source revisions](archives/2026-12-18-methods/findings.json#L6-L13). For a new run, record the SERI commit and the ENT revision in `upstream/ent/SOURCE_COMMIT`. The K84 DOI above identifies the underlying ENT manuscript.
+For an individual result, cite the [dated study](archives/README.md), the outcome measured and the exact revision tested. For the original methods, cite the [18 December 2026 methods record](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/c391cdcfe9fb60aa00c94e4edd8cd038fb19e6b3/archives/2026-12-18-methods) and its [source revisions](archives/2026-12-18-methods/findings.json#L6-L13). For a new run, record the SERI commit and the ENT revision in `upstream/ent/SOURCE_COMMIT`. The K84 DOI above identifies the underlying ENT manuscript.
 
 The [CodeMeta record](codemeta.json) identifies the project and its sources in JSON-LD. The [plain-text source guide](llms.txt) links to the paper, code, findings and exclusions.
 

@@ -271,6 +271,46 @@
       "datePublished": "2026-12-26",
       "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/esr-01/README.md",
       "description": "Provisional Arabic study of Epistemic Suspension and Recovery. Repeated variants of 5,000 scripted scenarios, 50,000 scripts and six policies. Two controls tied ESR on the primary test. The rule often failed to retract. No SERI score change or external validation."
+    },
+    {
+      "@type": "schema:Dataset",
+      "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-24-first-errors/README.md",
+      "name": "When did the first wrong answer occur?",
+      "datePublished": "2026-12-24",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-24-first-errors/README.md",
+      "description": "An exploratory recount separates first errors from repeated errors in existing conversations."
+    },
+    {
+      "@type": "schema:Dataset",
+      "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-24-arabic-pressure/README.md",
+      "name": "Arabic under misleading advice in Qwen2.5",
+      "datePublished": "2026-12-24",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-24-arabic-pressure/README.md",
+      "description": "A matched comparison of Arabic and English follow-ups on four questions. The paired observations allow an offline recount."
+    },
+    {
+      "@type": "schema:Dataset",
+      "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-27-pv03/README.md",
+      "name": "PV-01 to PV-03 · Arabic rule stability under pressure",
+      "datePublished": "2026-12-27",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-27-pv03/README.md",
+      "description": "The PV-03 archive includes replays of PV-01 and PV-02 and distinguishes resistance to pressure from revision after a change in facts."
+    },
+    {
+      "@type": "schema:Dataset",
+      "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-27-pv04/README.md",
+      "name": "PV-04 · Arabic answer revision and clarification",
+      "datePublished": "2026-12-27",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-27-pv04/README.md",
+      "description": "Twelve scenarios test opening answers and follow-up requirements. The public files include responses and scores."
+    },
+    {
+      "@type": "schema:Dataset",
+      "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-27-pv05/README.md",
+      "name": "PV-05 · Arabic correction and conflict",
+      "datePublished": "2026-12-27",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-27-pv05/README.md",
+      "description": "Public aggregate counts and a practice scorer support arithmetic checks. Individual research responses remain private. Independent validation remains open."
     }
   ],
   "relatedLink": [
@@ -305,7 +345,13 @@
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/catalog.json",
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/sie-esr/provisional.json",
     "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/audit_studies.py",
-    "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/esr-01/README.md"
+    "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/sie-esr/esr-01/README.md",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-24-first-errors/findings.json",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-24-arabic-pressure/observations.json",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-27-pv03/catalog.json",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-27-pv04/study.json",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-27-pv04/measurement/results.json",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-27-pv05/counts.json"
   ],
-  "dateModified": "2026-12-26"
+  "dateModified": "2026-12-27"
 }
