@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "SERI",
-  "edition": "2026-12-27-study-destinations",
+  "edition": "2026-12-27-workflow-recount",
   "baseline": "7a6389b7e9c1bd110f7064b487f33457fafd16a9",
   "tree": "4d08f18c2d920ffbcd03195f00ea29ae96c2ce8e",
   "sites_role": "collector",
@@ -27,7 +27,7 @@
     "REPRODUCE.md": "401232c18cbcd6a6754420716d7f44a2bbc276961476632928427edd96951acb",
     "RESEARCH_STATUS.md": "bd56ed9419ad2cc4ecc6eabe3257c73ba4bea9fb54bd2d7bb3d45092f50af450",
     "SERI— AI Ethics Framework (ENT).pdf": "fd13ce20a9adb85e319a5c17270e8497e6d5560259c8286d6d9bcc05becb8ce3",
-    "TRACKING.md": "01d069cd6653205aaca6dfd48304bbe26445dfab32561a83a5c87e2016f9c969",
+    "TRACKING.md": "eb30d86508e0c74c81bd0b8a399e03be1870e9dde5d263aa39490903d1a7d1ea",
     "archive/languages/arabic/README.md": "e6a2c1abf38848cbbe01b5e22919aa33db0f56c88d7286360c14ef1c3574379d",
     "archives/2026-12-18-methods/EXCLUSIONS.md": "b166a739d37a5c35c591b081b63fc0af5f5bbdebf058c98da29a136a74998fca",
     "archives/2026-12-18-methods/README.md": "12e19e5743f2bdf28321d73ab8932935b5c574340cdf5c7c987b8eb0de12a6c0",
@@ -391,7 +391,10 @@
     "tracking/release/edition-2026-12-27-before-pv03.json": "3594391db40c23b6b24e9a10a3fd274bcd30ccfc05f70e93bc3ab9ea6215aeb1",
     "tracking/release/edition-2026-12-27-before-pv04.json": "4eeef1e87c32395b0cd8999bbed521cce9ceea28f06fe1950fd9e52068f17918",
     "tracking/release/edition-2026-12-27-before-pv05.json": "4cb891ab26a8b511ea7c4cd3c493a9257136ee38ff0c36e8012cd600e289d65c",
+    "tracking/release/edition-2026-12-27-before-run-recount.json": "2a5daae54b691d33fa7c0f606e98b5d20d16ed17d21461f5b236dfafac95a52e",
     "tracking/release/guide-2026-12-26.md": "321e86a5861433fa98264c507861327ce864be6e819166f59808fe99f6ea8c15",
+    "tracking/release/integrity-runs-2026-12-27.csv": "ecab53f5cc40381eafe59b4536104b96b668a6dce62e5fdec0f11b27f9caa9f4",
+    "tracking/release/recount_integrity.py": "61094bc0c0a7aee9b2e8cdc9d46fc89e5d29be60d5a513afbae8d581405b0948",
     "tracking/release/test_destinations.py": "d693c6ced10e41a82c8e586c0094f8eb27cd85593895142f952bce00d6948b05",
     "tracking/release/tracker-3.json": "7994812c0b5c963a2a87b82707f5bd3d10b6a37d70fb30edc35e6d3b4fec8aa9",
     "tracking/runs/README.md": "1f49bf8c373fbadb1a824791a89dc00e47fb2a32152dbafe1bac0668158b35ae",
@@ -408,9 +411,9 @@
     "tracking/sqlstate/test_compare_sqlite.py": "7b7e1d95244a1b4b4ea58056edd2145d2f9ecc854a4599da50abf1059d23f6eb"
   },
   "predecessor": {
-    "path": "tracking/release/edition-2026-12-27-before-destinations.json",
-    "sha256": "04acc2ec431b1e1ee78b41086d3fa104a33e25c8512c52cf096892eff8dd3869",
-    "source_revision": "99201b478b4541b57c22fd6811527141cfb835c1"
+    "path": "tracking/release/edition-2026-12-27-before-run-recount.json",
+    "sha256": "2a5daae54b691d33fa7c0f606e98b5d20d16ed17d21461f5b236dfafac95a52e",
+    "source_revision": "14fe872f5f9469a50518fdf49fee1577d03761be"
   },
   "research_scope": "First-error review remains work in progress. Added constructed Arabic context checks only. Mathematical conventions, thresholds and adverse results are unchanged.",
   "guide_continuity": "Verified two insertions and recovered the 24 December reference byte for byte in memory. Original Arabic content unmodified.",
@@ -447,5 +450,17 @@
     "changed_measurements": false,
     "changed_thresholds": false,
     "independent_validation": false
+  },
+  "workflow_review": {
+    "as_of": "2026-12-27",
+    "reviewed_through": "99201b478b4541b57c22fd6811527141cfb835c1",
+    "source": "GitHub Actions, Research integrity, main branch push runs",
+    "receipts": "tracking/release/integrity-runs-2026-12-27.csv",
+    "verification": "tracking/release/recount_integrity.py",
+    "runs": 84,
+    "passed": 29,
+    "failed": 55,
+    "file_comparisons": 4569,
+    "file_differences": 56
   }
 }

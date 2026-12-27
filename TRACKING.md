@@ -15,7 +15,7 @@ The Lean proofs compare signed cross products with positive cost. They show a fi
 
 ## 27 December 2026 · Repository review
 
-The [current edition](tracking/edition.json) preserves the [preceding edition](tracking/release/edition-2026-12-27-before-destinations.json) byte for byte. Its SHA-256 list covers the public source and evidence files present at this review, except the list itself. The sealed collection has a separate verifier. The [study index](archives/README.md) distinguishes the 26 December evidence cutoff from the later work on `main`.
+The [current edition](tracking/edition.json) preserves both the [previous index](tracking/release/edition-2026-12-27-before-run-recount.json) and its [PV-05 predecessor](tracking/release/edition-2026-12-27-before-destinations.json) byte for byte. Its SHA-256 list covers the public source and evidence files present at this review, except the list itself. The sealed collection has a separate verifier. The [study index](archives/README.md) distinguishes the 26 December evidence cutoff from the later work on `main`.
 
 ### Why the checks failed
 
@@ -25,7 +25,17 @@ All 55 commits with failed Research integrity runs were reachable from [the revi
 | --- | --- | --- |
 | [First guide change](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/actions/runs/51598808224) | The guide changed before its source and meaning records. | [The next check passed](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/actions/runs/51601152876) after the earlier text and the reviewed additions were recorded. |
 | 53 consecutive failures from [the first](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/actions/runs/51628198793) to [the last](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/actions/runs/51859768924) | Further guide additions exceeded the earlier check for 24 inserted lines. Later pushes inherited the mismatch. | [The continuity check](tracking/release/guide-2026-12-26.md) verifies the expanded guide against both earlier versions. [The run passed](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/actions/runs/51871711419). |
-| [PV-04](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/actions/runs/52145091561) | The recorded README digest still referred to the previous revision. | [The corrected edition passed](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/actions/runs/52145930966). The study files stayed unchanged. |
+| [PV-04](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/actions/runs/52145091561) | Both `README.md` and `archives/README.md` changed. Their recorded digests still described the previous revision. The check stopped on the first difference. | [The corrected edition passed](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/actions/runs/52145930966). The study files stayed unchanged. |
+
+The [run list](tracking/release/integrity-runs-2026-12-27.csv) covers 84 Research integrity pushes to `main` through the reviewed revision. Two other successful release workflows ran on commits already counted here. For a GitHub run, append its ID to `https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/actions/runs/`.
+
+Run `python3 -IB tracking/release/recount_integrity.py` in a full clone. The [historical recount](tracking/release/recount_integrity.py) compares each revision with its own file list before consulting the recorded outcome. Of 4,569 file comparisons, 56 differed across 55 revisions. All listed files matched in the other 29 runs. The recount covers file identity only. The original logs and the follow-up runs document the other checks.
+
+### Which snapshot did the tracker display?
+
+The [public feed](https://emergent-necessity.org/seri-tracker-feed.json) recorded revision 17 at 01:26 UTC on 27 December. All 13 [watched SERI files](https://emergent-necessity.org/seri-tracker-records.json) matched [the prerelease commit](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commit/93f9edeff550ac5ac3711e4df55db98740d218d9). Twelve still matched at the reviewed revision. The README had since added the PV studies. The [938 rows served to the tracker](https://emergent-necessity.org/seri-tracker-pairs.json) matched [the source file](archives/2026-12-19-sampling/joint.json) byte for byte.
+
+The feed changes over time. The SHA-256 of the captured revision was `ba10473c348242c6349cb9d3ff98fe2f563c2f2301f15c1d463db9dfa1a16cb2`. Use the [dated study index](archives/README.md) for later results.
 
 ### What can be reproduced
 
