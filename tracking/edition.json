@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "SERI",
-  "edition": "2026-12-28-arabic-representation",
+  "edition": "2026-12-28-restore-reviewed-guide",
   "baseline": "7a6389b7e9c1bd110f7064b487f33457fafd16a9",
   "tree": "4d08f18c2d920ffbcd03195f00ea29ae96c2ce8e",
   "sites_role": "collector",
@@ -28,7 +28,7 @@
     "RESEARCH_STATUS.md": "2fae7c99197cdf2cec99907b43fee1e3b160fd19e9cbf28e32921fda84ef5016",
     "SERI— AI Ethics Framework (ENT).pdf": "fd13ce20a9adb85e319a5c17270e8497e6d5560259c8286d6d9bcc05becb8ce3",
     "TRACKING.md": "eb30d86508e0c74c81bd0b8a399e03be1870e9dde5d263aa39490903d1a7d1ea",
-    "archive/languages/arabic/README.md": "b71aea084c71e14f68d443d977eb4bc520590c5804afbe0a853e6c28b93caa1b",
+    "archive/languages/arabic/README.md": "e6a2c1abf38848cbbe01b5e22919aa33db0f56c88d7286360c14ef1c3574379d",
     "archives/2026-12-18-methods/EXCLUSIONS.md": "b166a739d37a5c35c591b081b63fc0af5f5bbdebf058c98da29a136a74998fca",
     "archives/2026-12-18-methods/README.md": "12e19e5743f2bdf28321d73ab8932935b5c574340cdf5c7c987b8eb0de12a6c0",
     "archives/2026-12-18-methods/SERI_methods_2026-12-18.zip": "6af00d44e142dd8f7f6a52b31ea6999059c7b41c68e9158174edc0dd0193ec2c",
@@ -415,12 +415,13 @@
     "archives/2026-12-28-arabic-representation/results.json": "0f0a33225948f4520ad1a242a562de454db7bdd133c1218b5722d13ef3d57613",
     "archives/2026-12-28-arabic-representation/lookup.py": "af86c6bfdf27ba7d29f630fdb88d7f9cec684d55786aca0efcc97df97820781a",
     "archives/2026-12-28-arabic-representation/SHA256SUMS": "9bd0d0028c139c98dda4e8f7ceeab918961a16b163be755273030e77fe634498",
-    "archives/2026-12-28-arabic-representation/README.md": "19ab21a388b67446626e498329672be888f3d19e77636fd8b27bed34d9a68ad1"
+    "archives/2026-12-28-arabic-representation/README.md": "19ab21a388b67446626e498329672be888f3d19e77636fd8b27bed34d9a68ad1",
+    "tracking/release/edition-2026-12-28-before-guide-restoration.json": "ddbf7d9e2dd2790b91eea9b6a3b5d694d01f3fc4ea47318fdab5f50e84569b06"
   },
   "predecessor": {
-    "path": "tracking/release/edition-2026-12-28-before-arabic-representation.json",
-    "sha256": "1025ef196c0c5e12155bfb64ee2653a0622507d6d6f147d55ba7f88f087e1ed3",
-    "source_revision": "95ee7b5fdf3891b2fe253f9f5877ff8f298a7e5f"
+    "path": "tracking/release/edition-2026-12-28-before-guide-restoration.json",
+    "sha256": "ddbf7d9e2dd2790b91eea9b6a3b5d694d01f3fc4ea47318fdab5f50e84569b06",
+    "source_revision": "42aa302a2efb735167e9a9878cb19fd6d9070fd2"
   },
   "research_scope": "First-error review remains work in progress. Added constructed Arabic context checks only. Mathematical conventions, thresholds and adverse results are unchanged.",
   "guide_continuity": "Verified two insertions and recovered the 24 December reference byte for byte in memory. Original Arabic content unmodified.",
@@ -477,5 +478,9 @@
     "ar": "عند الاستعانة بالكلمتين المجاورتين متى أمكن، ارتفع عدد الصيغ العربية المستعادة بدقة من 1,139 إلى 1,197 من أصل 2,517، مع ثبات عدد الإجابات. بقي 1,320 موضعًا بين خطأ وامتناع. وفي اختبار منفصل لترميز يونيكود انعكست الإجابة بين «نعم» و«لا» في مجموعة واحدة من 24 لدى كوين ومجموعتين من 24 لدى جيمّا. يقيس الاختباران الرسم وثبات الإجابة، ولا يثبتان ميزة في الإنذار المبكر. بقي الإصدار SERI v0.1.",
     "release": "v0.1-research",
     "protected_inputs_published": false
+  },
+  "guide_restoration": {
+    "en": "The reviewed Arabic guide remains byte-for-byte identical to its historical version. Study links are maintained in the research indexes.",
+    "ar": "بقي دليل العربية مطابقًا لنسخته التاريخية حرفيًا. ترد روابط الدراسة في فهارس البحث."
   }
 }
