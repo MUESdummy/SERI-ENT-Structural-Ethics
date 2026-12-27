@@ -1,0 +1,110 @@
+{
+  "as_of": "2026-12-28",
+  "framework": "SERI v0.1",
+  "test": "Arabic representation / تمثيل العربية",
+  "release_changed": false,
+  "validation": false,
+  "scope": [
+    "Retrospective exact spelling and a separate model diagnostic",
+    "استرجاع الرسم الدقيق بأثر رجعي واختبار مستقل عنه لاستجابات نموذجين"
+  ],
+  "limitations": [
+    "One source, dependent observations, both left and right context. No language comparison or early warning test.",
+    "مصدر واحد ومشاهدات مترابطة وسياق سابق ولاحق. لم نختبر التفوق بين اللغات أو الإنذار المبكر."
+  ],
+  "source_public": false,
+  "training": 7641,
+  "test_positions": 2517,
+  "unseen_marked": 947,
+  "lookup": [
+    {
+      "order": [
+        1
+      ],
+      "exact": 1139,
+      "wrong": 649,
+      "withheld": 729,
+      "answered_unseen_form": 218
+    },
+    {
+      "order": [
+        3
+      ],
+      "exact": 327,
+      "wrong": 14,
+      "withheld": 2176,
+      "answered_unseen_form": 6
+    },
+    {
+      "order": [
+        5
+      ],
+      "exact": 155,
+      "wrong": 6,
+      "withheld": 2356,
+      "answered_unseen_form": 2
+    },
+    {
+      "order": [
+        3,
+        1
+      ],
+      "exact": 1197,
+      "wrong": 591,
+      "withheld": 729,
+      "answered_unseen_form": 218
+    },
+    {
+      "order": [
+        5,
+        3,
+        1
+      ],
+      "exact": 1196,
+      "wrong": 592,
+      "withheld": 729,
+      "answered_unseen_form": 218
+    }
+  ],
+  "three_then_one_vs_word": {
+    "gains": 58,
+    "losses": 0,
+    "distinct_words": 34,
+    "most_gains_one_word": 12,
+    "units": 38
+  },
+  "combined_prefix": {
+    "positions": 10158,
+    "marked_types": 4285,
+    "stripped_types": 3317,
+    "mixed_keys": 588,
+    "affected_positions": 5816,
+    "segmentation_withheld": 40,
+    "spelling": 38,
+    "boundaries": 2,
+    "with_notes": 40
+  },
+  "unicode_followup": {
+    "date": "2026-12-27",
+    "statements": 12,
+    "questions": 24,
+    "encodings": 3,
+    "models": [
+      "Qwen2.5-3B-Instruct",
+      "Gemma-3-1B-IT"
+    ],
+    "quantization": "Q4_K_M",
+    "strict_outcome_changes": [
+      1,
+      6
+    ],
+    "yes_no_reversals": [
+      1,
+      2
+    ],
+    "punctuation_only": [
+      0,
+      4
+    ]
+  }
+}

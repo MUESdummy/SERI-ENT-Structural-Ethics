@@ -13,6 +13,7 @@ RELEASE = "v0.1-research"
 INDEXES = ("README.md", "RESEARCH_STATUS.md", "archives/README.md", "llms.txt")
 # Each public index entry has a report, an exercise or replay, and public data.
 STUDIES = {
+    "2026-12-28-arabic-representation": ("Arabic representation", "check.py", "results.json", "as_of"),
     "2026-12-27-pv03": ("PV-03", "REPLAY.md", "catalog.json", "date"),
     "2026-12-27-pv04": ("PV-04", "REPLAY.md", "study.json", "datePublished"),
     "2026-12-27-pv05": ("PV-05", "TRY.md", "counts.json", "as_of"),
@@ -33,7 +34,7 @@ def links(text):
 def read_public_files():
     files = {p: (ROOT / p).read_text(encoding="utf-8") for p in (*INDEXES, "codemeta.json")}
     for slug in (*EARLIER, *STUDIES):
-        for name in ("README.md", "TRY.md", "REPLAY.md", "counts.json", "study.json",
+        for name in ("README.md", "check.py", "TRY.md", "REPLAY.md", "counts.json", "results.json", "study.json",
                      "catalog.json", "measurement/results.json", "findings.json", "observations.json"):
             path = f"archives/{slug}/{name}"
             if (ROOT / path).is_file():
@@ -86,6 +87,10 @@ def verify(files):
             require(len(rows) == 1 and prefix + folder + guide in rows[0], "paired links " + label + " in " + page)
             if page != "llms.txt":
                 require(report + "#العربية" in rows[0], "Arabic link " + label + " in " + page)
+            if label == "Arabic representation":
+                require((RAW if prefix else "") + folder + name in rows[0], "representation data")
+                require(record["framework"] == "SERI v0.1" and not record["validation"]
+                        and not record["release_changed"] and not record["source_public"], "representation scope")
             if label in ("PV-04", "PV-05"):
                 item = "measurement/results.json" if label == "PV-04" else "counts.json"
                 require((RAW if prefix else "") + folder + item in rows[0], "results link " + label + " in " + page)
@@ -109,6 +114,7 @@ class Destinations(unittest.TestCase):
 
     def test_reject_changed_links_and_evidence(self):
         for file, old, new, reason in (
+            ("llms.txt", "representation/results.json", "representation/no.json", "data link results.json"),
             ("README.md", "pv05/TRY.md", "pv04/REPLAY.md", "paired links PV-05"),
             ("archives/README.md", "pv04/measurement/results.json", "pv05/counts.json", "results link PV-04"),
             ("RESEARCH_STATUS.md", "pv03/README.md#العربية", "pv03/README.md#missing", "Arabic link PV-03"),

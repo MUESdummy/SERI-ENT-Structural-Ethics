@@ -97,6 +97,7 @@ def main():
     for test in ['meaning/test_meaning','recover/test_recover','runs/test_ledger','sqlstate/test_compare_sqlite']:
         run(test,PY+['tracking/'+test+'.py'])
     if project == 'SERI':
+        run('Arabic representation and response checks', PY + ['-I', 'archives/2026-12-28-arabic-representation/check.py'])
         run('Study destinations and evidence scope', PY + ['-I', 'tracking/release/test_destinations.py'])
         run('Arabic encoding and early-warning eligibility', PY + ['-I', 'archives/2026-12-26-foundation-04/verify.py'])
         run('Forecast units and wording', PY + ['-I', 'archives/2026-12-26-units/verify.py'])

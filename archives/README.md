@@ -1,5 +1,13 @@
 # SERI research archive · أرشيف أبحاث SERI
 
+## 28 December 2026 · Arabic representation · تمثيل العربية
+
+[Arabic representation · Recovery and Unicode stability](2026-12-28-arabic-representation/README.md) · [العربية](2026-12-28-arabic-representation/README.md#العربية) · [Counts](2026-12-28-arabic-representation/results.json) · [Check](2026-12-28-arabic-representation/check.py) · [Lookup](2026-12-28-arabic-representation/lookup.py)
+
+A lookup using adjacent words when available restored 1,197 of 2,517 exact Arabic forms, up from 1,139 at the same coverage. It still missed or withheld 1,320. A separate Unicode test found yes/no reversals in 1 of 24 question groups for Qwen and 2 of 24 for Gemma. These internal tests measure spelling and response stability. They establish no early warning advantage. SERI remains at v0.1.
+
+عند الاستعانة بالكلمتين المجاورتين متى أمكن، ارتفع عدد الصيغ العربية المستعادة بدقة من 1,139 إلى 1,197 من أصل 2,517، مع ثبات عدد الإجابات. بقي 1,320 موضعًا بين خطأ وامتناع. وفي اختبار منفصل لترميز يونيكود انعكست الإجابة بين «نعم» و«لا» في مجموعة واحدة من 24 لدى كوين ومجموعتين من 24 لدى جيمّا. يقيس الاختباران الرسم وثبات الإجابة، ولا يثبتان ميزة في الإنذار المبكر. بقي الإصدار SERI v0.1.
+
 ## 27 December 2026 · Studies published after the prerelease
 
 [PV-05 · Arabic correction and conflict test](2026-12-27-pv05/README.md) · [Try the scorer](2026-12-27-pv05/TRY.md) · [Aggregate data](2026-12-27-pv05/counts.json) · [بالعربية](2026-12-27-pv05/README.md#العربية)
