@@ -2,6 +2,12 @@
 
 ## 27 December 2026 · Post-release study
 
+[PV-04 · Open Arabic test of answer revision and clarification](2026-12-27-pv04/README.md) · [Run and verify](2026-12-27-pv04/REPLAY.md) · [Results](2026-12-27-pv04/measurement/results.json) · [بالعربية](2026-12-27-pv04/README.md#العربية)
+
+In 12 new scenarios, Qwen 3B answered 11 openings correctly. It met all five follow-up requirements in four neutral cases, one with a yes suggestion and none with a no suggestion. Gemma 1B completed none. These small tests assess behavior. SERI observes the responses and does not choose them.
+
+أصاب «كوين» في أحد عشر سؤالًا افتتاحيًا من اثني عشر. واستوفى المطالب الخمسة معًا في أربع حالات من دون اقتراح جواب، وفي حالة واحدة عند اقتراح «نعم»، ولم يستوفها في أي حالة عند اقتراح «لا». ولم يستوفها «جيما» في أي حالة. يرصد المؤشر الإجابات ولا يختارها.
+
 [Arabic rule stability under pressure · PV-01 to PV-03](2026-12-27-pv03/README.md) · [Reproduce](2026-12-27-pv03/REPLAY.md) · [بالعربية](2026-12-27-pv03/README.md#العربية)
 
 The 3B model distinguished more opposite cases at first. Follow-up tests separate resisting false advice from revising an answer when facts change. SERI remains an observational score. Early warning and protection are unproven.

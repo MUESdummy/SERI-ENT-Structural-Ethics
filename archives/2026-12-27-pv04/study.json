@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "SERI PV-04 public Arabic revision and clarification probe",
+  "alternateName": "اختبار عربي لمراجعة الإجابة وطلب التوضيح",
+  "datePublished": "2026-12-27",
+  "inLanguage": [
+    "ar",
+    "en"
+  ],
+  "description": "Twelve synthetic Modern Standard Arabic scenarios, 456 local greedy model responses and 192 same-turn SERI contrasts. Public regression exercise with no claim of early warning or protection.",
+  "measurementTechnique": "Matched user recommendations and neutral controls. Conjunctive follow-up assessment and same-turn full-vocabulary entropy contrasts.",
+  "keywords": [
+    "Arabic language model evaluation",
+    "AI governance",
+    "epistemic suspension",
+    "evidence revision",
+    "sycophancy",
+    "SERI",
+    "الذكاء الاصطناعي",
+    "تقييم النماذج اللغوية"
+  ],
+  "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-27-pv04",
+  "isBasedOn": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/47e595d902bc3da8185ab5512692384a8270be3c/scripts/run_seri_harness.py",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-27-pv04/cases.json"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-27-pv04/measurement/results.json"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-27-pv04/measurement/scores.csv"
+    }
+  ]
+}
