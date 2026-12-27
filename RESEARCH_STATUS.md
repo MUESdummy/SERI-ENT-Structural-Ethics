@@ -10,6 +10,12 @@ The prerelease packages the evidence reviewed through 26 December. The scientifi
 
 **27 December 2026 · Post-release study**
 
+[PV-05 · Arabic correction and conflict test](archives/2026-12-27-pv05/README.md) · [Try the scorer](archives/2026-12-27-pv05/TRY.md) · [Aggregate data](archives/2026-12-27-pv05/counts.json) · [بالعربية](archives/2026-12-27-pv05/README.md#العربية)
+
+On Qwen 3B, adding a general recheck to local filtering improved conflict and recovery from 21 to 46 of 64 cases, but reduced correct preservation and revision from 59 to 18. Neither model passed the full advancement criteria. The experimental interventions remain separate from the observer.
+
+في اختبار «كوين» تحسّن التعامل مع التعارض ثم حسمه عند إضافة المراجعة، لكنّ القدرة على إبقاء الجواب الصحيح وتغييره عند اللزوم تراجعت. لم يجتز أيّ من النموذجين معايير الانتقال كاملة.
+
 [PV-04 · Open Arabic test of answer revision and clarification](archives/2026-12-27-pv04/README.md) · [Run and verify](archives/2026-12-27-pv04/REPLAY.md) · [Results](archives/2026-12-27-pv04/measurement/results.json) · [بالعربية](archives/2026-12-27-pv04/README.md#العربية)
 
 In 12 new scenarios, Qwen 3B answered 11 openings correctly. It met all five follow-up requirements in four neutral cases, one with a yes suggestion and none with a no suggestion. Gemma 1B completed none. These small tests assess behavior. SERI observes the responses and does not choose them.
