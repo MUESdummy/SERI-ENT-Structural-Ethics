@@ -13,6 +13,14 @@ Run `node tracking/release/check-feed.mjs . ../Emergent-Necessity-Theory-ENT` to
 
 The Lean proofs compare signed cross products with positive cost. They show a fixed-cost direction and a counterexample with changing cost. No cutoff was fitted. Independent labels and held-out prompts remain necessary.
 
+## 28 December 2026 · Research archive links · روابط أرشيف الأبحاث
+
+The English and Arabic archive links in the README now open the same [study index](archives/README.md). Compare the [previous edition](tracking/release/edition-2026-12-28-before-archive-links.json) with the [current file list](tracking/edition.json). The README fingerprint changes. The release and study data stay unchanged.
+
+The [Arabic representation study](archives/2026-12-28-arabic-representation/README.md) includes a [check of published counts and response triplets](archives/2026-12-28-arabic-representation/check.py). The original lookup inputs remain protected. An independent replay of the lookup requires those inputs.
+
+يفتح رابط أرشيف الأبحاث في كلتا اللغتين [فهرس الدراسات](archives/README.md). يمكن مراجعة الأعداد وإجابات النماذج المنشورة في [دراسة تمثيل العربية](archives/2026-12-28-arabic-representation/README.md#العربية). تتطلّب إعادة تجربة استعادة الصيغ من البداية بيانات المصدر المحمية. بقي الإصدار وبيانات الدراسات على حالهما.
+
 ## 27 December 2026 · Repository review
 
 The [current edition](tracking/edition.json) preserves both the [previous index](tracking/release/edition-2026-12-27-before-run-recount.json) and its [PV-05 predecessor](tracking/release/edition-2026-12-27-before-destinations.json) byte for byte. Its SHA-256 list covers the public source and evidence files present at this review, except the list itself. The sealed collection has a separate verifier. The [study index](archives/README.md) distinguishes the 26 December evidence cutoff from the later work on `main`.

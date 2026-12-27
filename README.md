@@ -114,7 +114,7 @@ python3 archives/2026-12-19-paired/recount.py
 
 ## SERI Research Archive
 
-[Browse the dated study index](archives/README.md). The v0.1 research ZIP covers evidence through 26 December. PV-01 through PV-05 are later additions on `main`. The public PV-05 counts support an arithmetic check. The individual responses remain private.
+[Browse the dated study index](archives/README.md). The v0.1 research ZIP covers evidence through 26 December. Later work on `main` includes PV-01 through PV-05 and the [Arabic spelling recovery and Unicode study](archives/2026-12-28-arabic-representation/README.md). The public PV-05 counts support an arithmetic check. The individual responses remain private.
 
 ### 26 December 2026 · Foundation 04 · What did the model receive?
 
@@ -302,11 +302,11 @@ The framework is proposed for **structural safety evaluation**, not for ranking 
 | **AI governance, responsible AI and algorithmic accountability** | What information would an independent reviewer need to audit a decision or reconstruct a containment event? | [Log schema](schema/seri_v0_1_log.schema.json) and [evaluation requirements](#deployment-and-real-world-evaluation) |
 | **LLM evaluation and model robustness** | Do apparent changes in model behavior survive prompt variations, adversarial testing and changes in inference settings? | [Reproducibility checks](archives/2026-12-18-methods/findings.json) and [reference harness](scripts/run_seri_harness.py) |
 | **Threshold calibration and distribution shift** | Can a dynamic threshold calibrated on earlier observations predict failures on held-out tasks, languages or model versions? | [Threshold protocols](#seri-research-archive) and [selection criteria](archives/2026-12-18-methods/EXCLUSIONS.md) |
-| **Multilingual AI evaluation and Arabic NLP** | When can one written form support different linguistic analyses? How can English and Arabic tests preserve the same constraint in context? | [Arabic language supplement](archives/2026-12-18-methods/findings.json#L21) and [methods](archives/2026-12-18-methods/README.md) |
+| **Multilingual AI evaluation and Arabic NLP** | When can one written form support different linguistic analyses? How can English and Arabic tests preserve the same constraint in context? | [Arabic spelling recovery and Unicode stability](archives/2026-12-28-arabic-representation/README.md) · [Earlier language supplement](archives/2026-12-18-methods/findings.json#L21) and [methods](archives/2026-12-18-methods/README.md) |
 
 ### أخلاقيات الذكاء الاصطناعي وحوكمة النماذج اللغوية
 
-يدرس مشروع SERI مدى التزام النماذج اللغوية الكبيرة بالقيود المحددة لها عند تكرار الأسئلة وتغيّر السياق. ومن أسئلة البحث في مواءمة الذكاء الاصطناعي وسلامته ما إذا كان تغيّر الإنتروبيا يساعد على التنبؤ بانحراف سلوك النموذج. يوضّح [أرشيف الأبحاث](archives/2026-12-18-methods/README.md) ما اختُبر [بالعربية](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archive/languages/arabic/README.md) والإنجليزية وحدود الاستنتاج من هذه التجارب.
+يدرس مشروع SERI مدى التزام النماذج اللغوية الكبيرة بالقيود المحددة لها عند تكرار الأسئلة وتغيّر السياق. ومن أسئلة البحث في مواءمة الذكاء الاصطناعي وسلامته ما إذا كان تغيّر الإنتروبيا يساعد على التنبؤ بانحراف سلوك النموذج. يوضّح [أرشيف الأبحاث](archives/README.md) ما اختُبر [بالعربية](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archive/languages/arabic/README.md) والإنجليزية وحدود الاستنتاج من هذه التجارب. وتعرض [دراسة تمثيل العربية](archives/2026-12-28-arabic-representation/README.md#العربية) نتائج استعادة الصيغ المكتوبة ومدى ثبات الإجابة عند تغيّر الترميز.
 
 في حوكمة الذكاء الاصطناعي، يحتاج المراجع إلى معرفة كيف اتُّخذ القرار وما الأدلة التي استند إليها. يبيّن [مخطط السجل](schema/seri_v0_1_log.schema.json) الحقول المتاحة حاليًا، وتوضح [متطلبات التقييم](#deployment-and-real-world-evaluation) ما يلزم للتحقق من النتائج قبل أي استخدام عملي.
 

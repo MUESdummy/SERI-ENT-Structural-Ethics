@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "SERI",
-  "edition": "2026-12-28-restore-reviewed-guide",
+  "edition": "2026-12-28-research-archive-links",
   "baseline": "7a6389b7e9c1bd110f7064b487f33457fafd16a9",
   "tree": "4d08f18c2d920ffbcd03195f00ea29ae96c2ce8e",
   "sites_role": "collector",
@@ -23,11 +23,11 @@
     "CITATION.cff": "acc4bee5abf7a715ffd34895c04ba2505783c45dbc67536208805f98de3f1497",
     "CONTRIBUTING.md": "86ea4d05d02c46711891edb23c91fa13555e86eb3a8d3ec351b318c038ac080c",
     "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-    "README.md": "450b8dfae7ddf448cb0d9d69ddd6c1bbe4c309ef39948be030ef4578f364d30b",
+    "README.md": "193d58552b84071c729085592920e3404fc7f84dea338f5caac3d980a1fd6494",
     "REPRODUCE.md": "401232c18cbcd6a6754420716d7f44a2bbc276961476632928427edd96951acb",
     "RESEARCH_STATUS.md": "2fae7c99197cdf2cec99907b43fee1e3b160fd19e9cbf28e32921fda84ef5016",
     "SERI— AI Ethics Framework (ENT).pdf": "fd13ce20a9adb85e319a5c17270e8497e6d5560259c8286d6d9bcc05becb8ce3",
-    "TRACKING.md": "eb30d86508e0c74c81bd0b8a399e03be1870e9dde5d263aa39490903d1a7d1ea",
+    "TRACKING.md": "da79ec7e9ae9fb4231e23cfeb2b660d8863b7d9f19a2432e7ab44a4dd523d406",
     "archive/languages/arabic/README.md": "e6a2c1abf38848cbbe01b5e22919aa33db0f56c88d7286360c14ef1c3574379d",
     "archives/2026-12-18-methods/EXCLUSIONS.md": "b166a739d37a5c35c591b081b63fc0af5f5bbdebf058c98da29a136a74998fca",
     "archives/2026-12-18-methods/README.md": "12e19e5743f2bdf28321d73ab8932935b5c574340cdf5c7c987b8eb0de12a6c0",
@@ -395,7 +395,7 @@
     "tracking/release/guide-2026-12-26.md": "321e86a5861433fa98264c507861327ce864be6e819166f59808fe99f6ea8c15",
     "tracking/release/integrity-runs-2026-12-27.csv": "ecab53f5cc40381eafe59b4536104b96b668a6dce62e5fdec0f11b27f9caa9f4",
     "tracking/release/recount_integrity.py": "61094bc0c0a7aee9b2e8cdc9d46fc89e5d29be60d5a513afbae8d581405b0948",
-    "tracking/release/test_destinations.py": "7b6c4876569396fe5f42257fe3d9f7bae2dda765eac21cbe94b38f6399f7bbc8",
+    "tracking/release/test_destinations.py": "a1299cf5e797f51a7680f929a0af86b1161659c39da7e691d5a679b3b084169b",
     "tracking/release/tracker-3.json": "7994812c0b5c963a2a87b82707f5bd3d10b6a37d70fb30edc35e6d3b4fec8aa9",
     "tracking/runs/README.md": "1f49bf8c373fbadb1a824791a89dc00e47fb2a32152dbafe1bac0668158b35ae",
     "tracking/runs/batch.sh": "da800f0bcc724eb94a1b1a18af4b7920874c0dc111e400ee1019ab0e13cc3a12",
@@ -416,12 +416,13 @@
     "archives/2026-12-28-arabic-representation/lookup.py": "af86c6bfdf27ba7d29f630fdb88d7f9cec684d55786aca0efcc97df97820781a",
     "archives/2026-12-28-arabic-representation/SHA256SUMS": "9bd0d0028c139c98dda4e8f7ceeab918961a16b163be755273030e77fe634498",
     "archives/2026-12-28-arabic-representation/README.md": "19ab21a388b67446626e498329672be888f3d19e77636fd8b27bed34d9a68ad1",
-    "tracking/release/edition-2026-12-28-before-guide-restoration.json": "ddbf7d9e2dd2790b91eea9b6a3b5d694d01f3fc4ea47318fdab5f50e84569b06"
+    "tracking/release/edition-2026-12-28-before-guide-restoration.json": "ddbf7d9e2dd2790b91eea9b6a3b5d694d01f3fc4ea47318fdab5f50e84569b06",
+    "tracking/release/edition-2026-12-28-before-archive-links.json": "f62416e7ec458c59d6f815ae1b2b25fe53b5ca16bc560e0d82ecf4eede1ae179"
   },
   "predecessor": {
-    "path": "tracking/release/edition-2026-12-28-before-guide-restoration.json",
-    "sha256": "ddbf7d9e2dd2790b91eea9b6a3b5d694d01f3fc4ea47318fdab5f50e84569b06",
-    "source_revision": "42aa302a2efb735167e9a9878cb19fd6d9070fd2"
+    "path": "tracking/release/edition-2026-12-28-before-archive-links.json",
+    "sha256": "f62416e7ec458c59d6f815ae1b2b25fe53b5ca16bc560e0d82ecf4eede1ae179",
+    "source_revision": "846072aa5a26a7f8f0d3e3617067d728439bb5be"
   },
   "research_scope": "First-error review remains work in progress. Added constructed Arabic context checks only. Mathematical conventions, thresholds and adverse results are unchanged.",
   "guide_continuity": "Verified two insertions and recovered the 24 December reference byte for byte in memory. Original Arabic content unmodified.",

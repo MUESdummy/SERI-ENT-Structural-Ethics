@@ -43,6 +43,10 @@ def read_public_files():
 
 
 def verify(files):
+    # A dated report also returns HTTP 200. Check what each index label opens.
+    for label in ("Browse the dated study index", "أرشيف الأبحاث"):
+        targets = re.findall(r"\[" + re.escape(label) + r"\]\(([^)]+)\)", files["README.md"])
+        require(targets == ["archives/README.md"], "archive index link " + label)
     meta = json.loads(files["codemeta.json"])
     tag = REPO + "/releases/tag/" + RELEASE
     require(meta["releaseNotes"] == tag and meta["downloadUrl"] ==
@@ -128,6 +132,14 @@ class Destinations(unittest.TestCase):
                     verify({**self.source, file: changed})
         with self.assertRaisesRegex(ValueError, "local data"):
             verify({k: v for k, v in self.source.items() if not k.endswith("/counts.json")})
+
+    def test_reject_dated_report_as_archive(self):
+        for label in ("Browse the dated study index", "أرشيف الأبحاث"):
+            with self.subTest(label=label):
+                old = f"[{label}](archives/README.md)"
+                new = f"[{label}](archives/2026-12-18-methods/README.md)"
+                with self.assertRaisesRegex(ValueError, "archive index link"):
+                    verify({**self.source, "README.md": self.source["README.md"].replace(old, new)})
 
     def test_reject_stale_status(self):
         for page in ("RESEARCH_STATUS.md", "llms.txt"):
