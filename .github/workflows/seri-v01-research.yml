@@ -1,0 +1,43 @@
+name: Publish SERI v0.1 Research & Reproducibility Edition
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/seri-v01-research.yml']
+permissions:
+  contents: read
+jobs:
+  publish:
+    if: github.repository == 'MUESdummy/SERI-ENT-Structural-Ethics' && github.event.before == 'f0cc1e8824b3257441b41a98437ce6a7f128d374'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 26
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/archives/TBoS/
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+      - name: Build twice, compare, extract and independently recount saved results
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -IB release/build.py "$RUNNER_TEMP/assets"
+          python3 -IB release/build.py "$RUNNER_TEMP/comparison"
+          diff -qr "$RUNNER_TEMP/assets" "$RUNNER_TEMP/comparison"
+          cd "$RUNNER_TEMP/assets"
+          sha256sum -c SHA256SUMS
+          python3 -m zipfile -e SERI-v0.1-research.zip "$RUNNER_TEMP/check"
+          cd "$RUNNER_TEMP/check/SERI-v0.1-research"
+          cmp SERI-v0.1-research.manifest.json "$RUNNER_TEMP/assets/SERI-v0.1-research.manifest.json"
+          python3 -IB release/verify.py --recount
+      - name: Require matching integrity run, verify draft downloads and publish the prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -IB release/publish.py "$RUNNER_TEMP/assets"

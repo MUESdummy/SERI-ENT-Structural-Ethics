@@ -1,0 +1,2 @@
+# Source downloads omit the sealed archive. Git revisions and clones retain it.
+/archives/TBoS export-ignore

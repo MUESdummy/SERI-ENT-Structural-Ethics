@@ -1,5 +1,9 @@
 # SERI research archive · أرشيف أبحاث SERI
 
+## 27 December 2026 · [SERI v0.1 Research & Reproducibility Edition](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research)
+
+[Public study files and verification guide](../REPRODUCE.md) · [دليل إعادة الاختبار](../REPRODUCE.md#العربية). This snapshot adds a way to reproduce the studies below. Their observations and original dates are preserved.
+
 ## 26 December 2026 · ESR 01 · Provisional extension
 
 [Epistemic Suspension and Recovery](../extensions/sie-esr/esr-01/README.md) · [Report](../extensions/sie-esr/esr-01/study/REPORT.md) · [Recount both studies](../extensions/sie-esr/provisional.json) · [Dataset catalogue](../extensions/sie-esr/catalog.json). The standalone eight-turn study tied two simple controls on the primary endpoint. ESR continued answering in 8,800 of 11,200 previously correct cases after the evidence was withdrawn. The seven-turn SIE study below reused the same rule on different inputs.
@@ -46,4 +50,4 @@ Among 135 follow-ups where both neutral answers were correct, Qwen answered corr
 | 19 December 2026 | [How much variation came from sampling?](2026-12-19-sampling/README.md) |
 | 18 December 2026 | [Methods and evidence](2026-12-18-methods/README.md) |
 
-[Arabic research notes](../archive/languages/arabic/README.md) · [TBoS archive](TBoS/)
+[Arabic research notes](../archive/languages/arabic/README.md) · [Sealed TBoS archive · Git only](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/TBoS)
