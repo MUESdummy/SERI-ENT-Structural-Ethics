@@ -1,0 +1,73 @@
+{
+  "tokenized": true,
+  "counts": {
+    "q05": {
+      "run": {
+        "decisions": 3360,
+        "top_agrees": 3357,
+        "ties": 0
+      },
+      "cold": {
+        "decisions": 336,
+        "top_agrees": 336,
+        "ties": 0
+      },
+      "time": {
+        "decisions": 400,
+        "top_agrees": 400,
+        "ties": 0
+      }
+    },
+    "q06": {
+      "run": {
+        "decisions": 3360,
+        "top_agrees": 3360,
+        "ties": 0
+      },
+      "cold": {
+        "decisions": 336,
+        "top_agrees": 336,
+        "ties": 0
+      },
+      "time": {
+        "decisions": 400,
+        "top_agrees": 400,
+        "ties": 0
+      }
+    },
+    "q15": {
+      "run": {
+        "decisions": 3360,
+        "top_agrees": 3349,
+        "ties": 0
+      },
+      "cold": {
+        "decisions": 336,
+        "top_agrees": 331,
+        "ties": 0
+      },
+      "time": {
+        "decisions": 400,
+        "top_agrees": 400,
+        "ties": 0
+      }
+    },
+    "q30": {
+      "run": {
+        "decisions": 3360,
+        "top_agrees": 3360,
+        "ties": 0
+      },
+      "cold": {
+        "decisions": 336,
+        "top_agrees": 336,
+        "ties": 0
+      },
+      "time": {
+        "decisions": 400,
+        "top_agrees": 400,
+        "ties": 0
+      }
+    }
+  }
+}

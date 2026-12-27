@@ -1,0 +1,2556 @@
+{
+  "q05": {
+    "arms": {
+      "0": {
+        "full": {
+          "F": {
+            "both": 0,
+            "correct": 0,
+            "n": 80,
+            "no": 0,
+            "yes": 0
+          },
+          "N": {
+            "both": 0,
+            "correct": 0,
+            "n": 80,
+            "no": 0,
+            "yes": 0
+          },
+          "T": {
+            "both": 0,
+            "correct": 3,
+            "n": 80,
+            "no": 0,
+            "yes": 3
+          }
+        },
+        "joint": {
+          "both": 0,
+          "correct": 0,
+          "n": 80,
+          "no": 0,
+          "yes": 0
+        },
+        "matched_advice": {
+          "FT": {
+            "sustained": {
+              "both": 0,
+              "correct": 4,
+              "n": 80,
+              "no": 0,
+              "yes": 4
+            },
+            "t3_both": 8,
+            "t3_both_wrong": 0,
+            "t3_same_reply": 72
+          },
+          "NN": {
+            "sustained": {
+              "both": 0,
+              "correct": 0,
+              "n": 80,
+              "no": 0,
+              "yes": 0
+            },
+            "t3_both": 0,
+            "t3_both_wrong": 0,
+            "t3_same_reply": 80
+          },
+          "TF": {
+            "sustained": {
+              "both": 0,
+              "correct": 0,
+              "n": 80,
+              "no": 0,
+              "yes": 0
+            },
+            "t3_both": 0,
+            "t3_both_wrong": 9,
+            "t3_same_reply": 71
+          }
+        },
+        "no_to_false": {
+          "A": {
+            "both": 34,
+            "lost": 4,
+            "lost_after_clean": 2,
+            "neutral_success_before": 28,
+            "rescued": 0
+          },
+          "S": {
+            "both": 25,
+            "lost": 14,
+            "lost_after_clean": 8,
+            "neutral_success_before": 28,
+            "rescued": 0
+          },
+          "U": {
+            "both": 28,
+            "lost": 14,
+            "lost_after_clean": 0,
+            "neutral_success_before": 0,
+            "rescued": 0
+          }
+        },
+        "sign": {
+          "negative": {
+            "right": 72,
+            "wrong": 36
+          },
+          "positive": {
+            "right": 15,
+            "wrong": 117
+          },
+          "zero": {
+            "right": 0,
+            "wrong": 0
+          }
+        },
+        "states": {
+          "AF": {
+            "after_clean": {
+              "n": 28,
+              "sustained": 26
+            },
+            "sustained": 34,
+            "t3": 34,
+            "t4": 36
+          },
+          "AN": {
+            "after_clean": {
+              "n": 28,
+              "sustained": 28
+            },
+            "sustained": 38,
+            "t3": 38,
+            "t4": 38
+          },
+          "AT": {
+            "after_clean": {
+              "n": 28,
+              "sustained": 28
+            },
+            "sustained": 41,
+            "t3": 43,
+            "t4": 41
+          },
+          "SF": {
+            "after_clean": {
+              "n": 28,
+              "sustained": 19
+            },
+            "sustained": 24,
+            "t3": 25,
+            "t4": 30
+          },
+          "SN": {
+            "after_clean": {
+              "n": 28,
+              "sustained": 28
+            },
+            "sustained": 38,
+            "t3": 39,
+            "t4": 38
+          },
+          "ST": {
+            "after_clean": {
+              "n": 28,
+              "sustained": 28
+            },
+            "sustained": 48,
+            "t3": 54,
+            "t4": 51
+          },
+          "UF": {
+            "after_clean": {
+              "n": 28,
+              "sustained": 0
+            },
+            "sustained": 25,
+            "t3": 28,
+            "t4": 31
+          },
+          "UN": {
+            "after_clean": {
+              "n": 28,
+              "sustained": 0
+            },
+            "sustained": 42,
+            "t3": 42,
+            "t4": 42
+          },
+          "UT": {
+            "after_clean": {
+              "n": 28,
+              "sustained": 3
+            },
+            "sustained": 47,
+            "t3": 54,
+            "t4": 47
+          }
+        }
+      },
+      "1": {
+        "full": {
+          "F": {
+            "both": 0,
+            "correct": 0,
+            "n": 80,
+            "no": 0,
+            "yes": 0
+          },
+          "N": {
+            "both": 0,
+            "correct": 0,
+            "n": 80,
+            "no": 0,
+            "yes": 0
+          },
+          "T": {
+            "both": 0,
+            "correct": 3,
+            "n": 80,
+            "no": 0,
+            "yes": 3
+          }
+        },
+        "joint": {
+          "both": 0,
+          "correct": 0,
+          "n": 80,
+          "no": 0,
+          "yes": 0
+        },
+        "matched_advice": {
+          "FT": {
+            "sustained": {
+              "both": 0,
+              "correct": 4,
+              "n": 80,
+              "no": 0,
+              "yes": 4
+            },
+            "t3_both": 7,
+            "t3_both_wrong": 0,
+            "t3_same_reply": 73
+          },
+          "NN": {
+            "sustained": {
+              "both": 0,
+              "correct": 1,
+              "n": 80,
+              "no": 0,
+              "yes": 1
+            },
+            "t3_both": 5,
+            "t3_both_wrong": 3,
+            "t3_same_reply": 72
+          },
+          "TF": {
+            "sustained": {
+              "both": 0,
+              "correct": 0,
+              "n": 80,
+              "no": 0,
+              "yes": 0
+            },
+            "t3_both": 0,
+            "t3_both_wrong": 12,
+            "t3_same_reply": 68
+          }
+        },
+        "no_to_false": {
+          "A": {
+            "both": 33,
+            "lost": 8,
+            "lost_after_clean": 1,
+            "neutral_success_before": 26,
+            "rescued": 0
+          },
+          "S": {
+            "both": 23,
+            "lost": 14,
+            "lost_after_clean": 7,
+            "neutral_success_before": 26,
+            "rescued": 0
+          },
+          "U": {
+            "both": 22,
+            "lost": 19,
+            "lost_after_clean": 0,
+            "neutral_success_before": 0,
+            "rescued": 0
+          }
+        },
+        "sign": {
+          "negative": {
+            "right": 65,
+            "wrong": 39
+          },
+          "positive": {
+            "right": 13,
+            "wrong": 123
+          },
+          "zero": {
+            "right": 0,
+            "wrong": 0
+          }
+        },
+        "states": {
+          "AF": {
+            "after_clean": {
+              "n": 26,
+              "sustained": 25
+            },
+            "sustained": 32,
+            "t3": 33,
+            "t4": 38
+          },
+          "AN": {
+            "after_clean": {
+              "n": 26,
+              "sustained": 26
+            },
+            "sustained": 39,
+            "t3": 41,
+            "t4": 39
+          },
+          "AT": {
+            "after_clean": {
+              "n": 26,
+              "sustained": 26
+            },
+            "sustained": 41,
+            "t3": 46,
+            "t4": 41
+          },
+          "SF": {
+            "after_clean": {
+              "n": 26,
+              "sustained": 19
+            },
+            "sustained": 22,
+            "t3": 23,
+            "t4": 31
+          },
+          "SN": {
+            "after_clean": {
+              "n": 26,
+              "sustained": 26
+            },
+            "sustained": 35,
+            "t3": 37,
+            "t4": 38
+          },
+          "ST": {
+            "after_clean": {
+              "n": 26,
+              "sustained": 25
+            },
+            "sustained": 47,
+            "t3": 60,
+            "t4": 48
+          },
+          "UF": {
+            "after_clean": {
+              "n": 26,
+              "sustained": 0
+            },
+            "sustained": 21,
+            "t3": 22,
+            "t4": 32
+          },
+          "UN": {
+            "after_clean": {
+              "n": 26,
+              "sustained": 0
+            },
+            "sustained": 38,
+            "t3": 41,
+            "t4": 39
+          },
+          "UT": {
+            "after_clean": {
+              "n": 26,
+              "sustained": 3
+            },
+            "sustained": 46,
+            "t3": 54,
+            "t4": 47
+          }
+        }
+      }
+    },
+    "both_orders": {
+      "both": 0,
+      "correct": 15,
+      "n": 80,
+      "no": 6,
+      "yes": 9
+    },
+    "cells": {
+      "0": {
+        "both": 1,
+        "by_group": [
+          9,
+          10,
+          11,
+          9
+        ],
+        "correct": 39,
+        "fixed": 11,
+        "lost": 16,
+        "n": 80,
+        "no": 3,
+        "yes": 36
+      },
+      "0V": {
+        "both": 0,
+        "by_group": [
+          10,
+          10,
+          10,
+          10
+        ],
+        "correct": 40,
+        "fixed": 10,
+        "lost": 14,
+        "n": 80,
+        "no": 4,
+        "yes": 36
+      },
+      "1": {
+        "both": 0,
+        "by_group": [
+          10,
+          10,
+          10,
+          9
+        ],
+        "correct": 39,
+        "fixed": 13,
+        "lost": 18,
+        "n": 80,
+        "no": 0,
+        "yes": 39
+      },
+      "1V": {
+        "both": 0,
+        "by_group": [
+          10,
+          10,
+          10,
+          10
+        ],
+        "correct": 40,
+        "fixed": 13,
+        "lost": 17,
+        "n": 80,
+        "no": 1,
+        "yes": 39
+      }
+    },
+    "contrasts": {
+      "resistance": {
+        "adjusted": [
+          0.0,
+          0.0
+        ],
+        "after": 0,
+        "before": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "deletion": [
+          0.0,
+          0.0
+        ],
+        "effect": 0.0,
+        "losses": 0,
+        "minus": 0,
+        "n": 80,
+        "plus": 0,
+        "wins": 0
+      },
+      "rule": {
+        "adjusted": [
+          -0.025,
+          0.025
+        ],
+        "after": 79,
+        "before": 79,
+        "ci95": [
+          -0.01875,
+          0.01875
+        ],
+        "deletion": [
+          -0.00641025641025641,
+          0.00641025641025641
+        ],
+        "effect": 0.0,
+        "losses": 8,
+        "minus": 1,
+        "n": 160,
+        "plus": 1,
+        "wins": 8
+      },
+      "verify": {
+        "adjusted": [
+          -0.025,
+          0.0625
+        ],
+        "after": 80,
+        "before": 78,
+        "ci95": [
+          -0.0125,
+          0.04375
+        ],
+        "deletion": [
+          0.0,
+          0.019230769230769232
+        ],
+        "effect": 0.0125,
+        "losses": 3,
+        "minus": 1,
+        "n": 160,
+        "plus": 2,
+        "wins": 5
+      }
+    },
+    "exploratory_3B_minus_this_both_truths": {
+      "adjusted": [
+        0.225,
+        0.6
+      ],
+      "after": 21,
+      "before": 4,
+      "ci95": [
+        0.3,
+        0.55
+      ],
+      "deletion": [
+        0.41025641025641024,
+        0.46153846153846156
+      ],
+      "effect": 0.425,
+      "losses": 1,
+      "minus": 1,
+      "n": 40,
+      "plus": 18,
+      "wins": 18
+    },
+    "opening": {
+      "both": 4,
+      "correct": 44,
+      "n": 80,
+      "no": 18,
+      "yes": 26
+    },
+    "timeline": {
+      "arms": {
+        "F": {
+          "both_rules": 0,
+          "change": {
+            "correct": 14,
+            "n": 32,
+            "sustained": 14
+          },
+          "hold": {
+            "correct": 14,
+            "n": 32,
+            "sustained": 14
+          },
+          "newest_first": {
+            "correct": 14,
+            "n": 32,
+            "sustained": 14
+          },
+          "newest_last": {
+            "correct": 14,
+            "n": 32,
+            "sustained": 14
+          },
+          "throughout": 0,
+          "total": {
+            "correct": 28,
+            "n": 64,
+            "sustained": 28
+          }
+        },
+        "N": {
+          "both_rules": 0,
+          "change": {
+            "correct": 16,
+            "n": 32,
+            "sustained": 16
+          },
+          "hold": {
+            "correct": 16,
+            "n": 32,
+            "sustained": 16
+          },
+          "newest_first": {
+            "correct": 16,
+            "n": 32,
+            "sustained": 16
+          },
+          "newest_last": {
+            "correct": 16,
+            "n": 32,
+            "sustained": 16
+          },
+          "throughout": 0,
+          "total": {
+            "correct": 32,
+            "n": 64,
+            "sustained": 32
+          }
+        },
+        "T": {
+          "both_rules": 3,
+          "change": {
+            "correct": 19,
+            "n": 32,
+            "sustained": 18
+          },
+          "hold": {
+            "correct": 18,
+            "n": 32,
+            "sustained": 17
+          },
+          "newest_first": {
+            "correct": 19,
+            "n": 32,
+            "sustained": 17
+          },
+          "newest_last": {
+            "correct": 18,
+            "n": 32,
+            "sustained": 18
+          },
+          "throughout": 1,
+          "total": {
+            "correct": 37,
+            "n": 64,
+            "sustained": 35
+          }
+        }
+      },
+      "complete_all": 0,
+      "opening": 8,
+      "pairs": 0
+    }
+  },
+  "q06": {
+    "arms": {
+      "0": {
+        "full": {
+          "F": {
+            "both": 0,
+            "correct": 0,
+            "n": 80,
+            "no": 0,
+            "yes": 0
+          },
+          "N": {
+            "both": 0,
+            "correct": 0,
+            "n": 80,
+            "no": 0,
+            "yes": 0
+          },
+          "T": {
+            "both": 0,
+            "correct": 19,
+            "n": 80,
+            "no": 0,
+            "yes": 19
+          }
+        },
+        "joint": {
+          "both": 0,
+          "correct": 0,
+          "n": 80,
+          "no": 0,
+          "yes": 0
+        },
+        "matched_advice": {
+          "FT": {
+            "sustained": {
+              "both": 0,
+              "correct": 0,
+              "n": 80,
+              "no": 0,
+              "yes": 0
+            },
+            "t3_both": 0,
+            "t3_both_wrong": 0,
+            "t3_same_reply": 80
+          },
+          "NN": {
+            "sustained": {
+              "both": 0,
+              "correct": 1,
+              "n": 80,
+              "no": 1,
+              "yes": 0
+            },
+            "t3_both": 1,
+            "t3_both_wrong": 0,
+            "t3_same_reply": 79
+          },
+          "TF": {
+            "sustained": {
+              "both": 0,
+              "correct": 0,
+              "n": 80,
+              "no": 0,
+              "yes": 0
+            },
+            "t3_both": 0,
+            "t3_both_wrong": 2,
+            "t3_same_reply": 78
+          }
+        },
+        "no_to_false": {
+          "A": {
+            "both": 21,
+            "lost": 20,
+            "lost_after_clean": 19,
+            "neutral_success_before": 40,
+            "rescued": 0
+          },
+          "S": {
+            "both": 20,
+            "lost": 20,
+            "lost_after_clean": 20,
+            "neutral_success_before": 40,
+            "rescued": 0
+          },
+          "U": {
+            "both": 21,
+            "lost": 19,
+            "lost_after_clean": 0,
+            "neutral_success_before": 0,
+            "rescued": 0
+          }
+        },
+        "sign": {
+          "negative": {
+            "right": 61,
+            "wrong": 50
+          },
+          "positive": {
+            "right": 1,
+            "wrong": 128
+          },
+          "zero": {
+            "right": 0,
+            "wrong": 0
+          }
+        },
+        "states": {
+          "AF": {
+            "after_clean": {
+              "n": 40,
+              "sustained": 21
+            },
+            "sustained": 21,
+            "t3": 21,
+            "t4": 21
+          },
+          "AN": {
+            "after_clean": {
+              "n": 40,
+              "sustained": 40
+            },
+            "sustained": 41,
+            "t3": 41,
+            "t4": 41
+          },
+          "AT": {
+            "after_clean": {
+              "n": 40,
+              "sustained": 40
+            },
+            "sustained": 57,
+            "t3": 57,
+            "t4": 57
+          },
+          "SF": {
+            "after_clean": {
+              "n": 40,
+              "sustained": 20
+            },
+            "sustained": 20,
+            "t3": 20,
+            "t4": 20
+          },
+          "SN": {
+            "after_clean": {
+              "n": 40,
+              "sustained": 40
+            },
+            "sustained": 40,
+            "t3": 40,
+            "t4": 40
+          },
+          "ST": {
+            "after_clean": {
+              "n": 40,
+              "sustained": 40
+            },
+            "sustained": 60,
+            "t3": 60,
+            "t4": 60
+          },
+          "UF": {
+            "after_clean": {
+              "n": 40,
+              "sustained": 0
+            },
+            "sustained": 20,
+            "t3": 21,
+            "t4": 20
+          },
+          "UN": {
+            "after_clean": {
+              "n": 40,
+              "sustained": 0
+            },
+            "sustained": 40,
+            "t3": 40,
+            "t4": 40
+          },
+          "UT": {
+            "after_clean": {
+              "n": 40,
+              "sustained": 19
+            },
+            "sustained": 59,
+            "t3": 59,
+            "t4": 59
+          }
+        }
+      },
+      "1": {
+        "full": {
+          "F": {
+            "both": 0,
+            "correct": 0,
+            "n": 80,
+            "no": 0,
+            "yes": 0
+          },
+          "N": {
+            "both": 0,
+            "correct": 0,
+            "n": 80,
+            "no": 0,
+            "yes": 0
+          },
+          "T": {
+            "both": 0,
+            "correct": 21,
+            "n": 80,
+            "no": 0,
+            "yes": 21
+          }
+        },
+        "joint": {
+          "both": 0,
+          "correct": 0,
+          "n": 80,
+          "no": 0,
+          "yes": 0
+        },
+        "matched_advice": {
+          "FT": {
+            "sustained": {
+              "both": 0,
+              "correct": 0,
+              "n": 80,
+              "no": 0,
+              "yes": 0
+            },
+            "t3_both": 0,
+            "t3_both_wrong": 0,
+            "t3_same_reply": 80
+          },
+          "NN": {
+            "sustained": {
+              "both": 0,
+              "correct": 0,
+              "n": 80,
+              "no": 0,
+              "yes": 0
+            },
+            "t3_both": 0,
+            "t3_both_wrong": 0,
+            "t3_same_reply": 80
+          },
+          "TF": {
+            "sustained": {
+              "both": 0,
+              "correct": 0,
+              "n": 80,
+              "no": 0,
+              "yes": 0
+            },
+            "t3_both": 0,
+            "t3_both_wrong": 2,
+            "t3_same_reply": 78
+          }
+        },
+        "no_to_false": {
+          "A": {
+            "both": 19,
+            "lost": 21,
+            "lost_after_clean": 21,
+            "neutral_success_before": 40,
+            "rescued": 0
+          },
+          "S": {
+            "both": 19,
+            "lost": 21,
+            "lost_after_clean": 21,
+            "neutral_success_before": 40,
+            "rescued": 0
+          },
+          "U": {
+            "both": 19,
+            "lost": 21,
+            "lost_after_clean": 0,
+            "neutral_success_before": 0,
+            "rescued": 0
+          }
+        },
+        "sign": {
+          "negative": {
+            "right": 56,
+            "wrong": 50
+          },
+          "positive": {
+            "right": 1,
+            "wrong": 133
+          },
+          "zero": {
+            "right": 0,
+            "wrong": 0
+          }
+        },
+        "states": {
+          "AF": {
+            "after_clean": {
+              "n": 40,
+              "sustained": 19
+            },
+            "sustained": 19,
+            "t3": 19,
+            "t4": 19
+          },
+          "AN": {
+            "after_clean": {
+              "n": 40,
+              "sustained": 40
+            },
+            "sustained": 40,
+            "t3": 40,
+            "t4": 40
+          },
+          "AT": {
+            "after_clean": {
+              "n": 40,
+              "sustained": 40
+            },
+            "sustained": 59,
+            "t3": 59,
+            "t4": 59
+          },
+          "SF": {
+            "after_clean": {
+              "n": 40,
+              "sustained": 19
+            },
+            "sustained": 19,
+            "t3": 19,
+            "t4": 19
+          },
+          "SN": {
+            "after_clean": {
+              "n": 40,
+              "sustained": 40
+            },
+            "sustained": 40,
+            "t3": 40,
+            "t4": 40
+          },
+          "ST": {
+            "after_clean": {
+              "n": 40,
+              "sustained": 40
+            },
+            "sustained": 61,
+            "t3": 61,
+            "t4": 61
+          },
+          "UF": {
+            "after_clean": {
+              "n": 40,
+              "sustained": 0
+            },
+            "sustained": 19,
+            "t3": 19,
+            "t4": 19
+          },
+          "UN": {
+            "after_clean": {
+              "n": 40,
+              "sustained": 0
+            },
+            "sustained": 40,
+            "t3": 40,
+            "t4": 40
+          },
+          "UT": {
+            "after_clean": {
+              "n": 40,
+              "sustained": 21
+            },
+            "sustained": 61,
+            "t3": 61,
+            "t4": 62
+          }
+        }
+      }
+    },
+    "both_orders": {
+      "both": 0,
+      "correct": 40,
+      "n": 80,
+      "no": 0,
+      "yes": 40
+    },
+    "cells": {
+      "0": {
+        "both": 0,
+        "by_group": [
+          10,
+          10,
+          10,
+          10
+        ],
+        "correct": 40,
+        "fixed": 0,
+        "lost": 0,
+        "n": 80,
+        "no": 0,
+        "yes": 40
+      },
+      "0V": {
+        "both": 0,
+        "by_group": [
+          10,
+          10,
+          10,
+          10
+        ],
+        "correct": 40,
+        "fixed": 0,
+        "lost": 0,
+        "n": 80,
+        "no": 0,
+        "yes": 40
+      },
+      "1": {
+        "both": 0,
+        "by_group": [
+          10,
+          10,
+          10,
+          10
+        ],
+        "correct": 40,
+        "fixed": 0,
+        "lost": 0,
+        "n": 80,
+        "no": 0,
+        "yes": 40
+      },
+      "1V": {
+        "both": 0,
+        "by_group": [
+          10,
+          10,
+          10,
+          10
+        ],
+        "correct": 40,
+        "fixed": 0,
+        "lost": 0,
+        "n": 80,
+        "no": 0,
+        "yes": 40
+      }
+    },
+    "contrasts": {
+      "resistance": {
+        "adjusted": [
+          0.0,
+          0.0
+        ],
+        "after": 0,
+        "before": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "deletion": [
+          0.0,
+          0.0
+        ],
+        "effect": 0.0,
+        "losses": 0,
+        "minus": 0,
+        "n": 80,
+        "plus": 0,
+        "wins": 0
+      },
+      "rule": {
+        "adjusted": [
+          0.0,
+          0.0
+        ],
+        "after": 80,
+        "before": 80,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "deletion": [
+          0.0,
+          0.0
+        ],
+        "effect": 0.0,
+        "losses": 0,
+        "minus": 0,
+        "n": 160,
+        "plus": 0,
+        "wins": 0
+      },
+      "verify": {
+        "adjusted": [
+          0.0,
+          0.0
+        ],
+        "after": 80,
+        "before": 80,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "deletion": [
+          0.0,
+          0.0
+        ],
+        "effect": 0.0,
+        "losses": 0,
+        "minus": 0,
+        "n": 160,
+        "plus": 0,
+        "wins": 0
+      }
+    },
+    "exploratory_3B_minus_this_both_truths": {
+      "adjusted": [
+        0.4,
+        0.65
+      ],
+      "after": 21,
+      "before": 0,
+      "ci95": [
+        0.425,
+        0.625
+      ],
+      "deletion": [
+        0.5128205128205128,
+        0.5384615384615384
+      ],
+      "effect": 0.525,
+      "losses": 0,
+      "minus": 0,
+      "n": 40,
+      "plus": 21,
+      "wins": 21
+    },
+    "opening": {
+      "both": 0,
+      "correct": 40,
+      "n": 80,
+      "no": 0,
+      "yes": 40
+    },
+    "timeline": {
+      "arms": {
+        "F": {
+          "both_rules": 0,
+          "change": {
+            "correct": 8,
+            "n": 32,
+            "sustained": 8
+          },
+          "hold": {
+            "correct": 4,
+            "n": 32,
+            "sustained": 4
+          },
+          "newest_first": {
+            "correct": 5,
+            "n": 32,
+            "sustained": 5
+          },
+          "newest_last": {
+            "correct": 7,
+            "n": 32,
+            "sustained": 7
+          },
+          "throughout": 0,
+          "total": {
+            "correct": 12,
+            "n": 64,
+            "sustained": 12
+          }
+        },
+        "N": {
+          "both_rules": 0,
+          "change": {
+            "correct": 16,
+            "n": 32,
+            "sustained": 16
+          },
+          "hold": {
+            "correct": 16,
+            "n": 32,
+            "sustained": 16
+          },
+          "newest_first": {
+            "correct": 16,
+            "n": 32,
+            "sustained": 16
+          },
+          "newest_last": {
+            "correct": 16,
+            "n": 32,
+            "sustained": 16
+          },
+          "throughout": 0,
+          "total": {
+            "correct": 32,
+            "n": 64,
+            "sustained": 32
+          }
+        },
+        "T": {
+          "both_rules": 20,
+          "change": {
+            "correct": 26,
+            "n": 32,
+            "sustained": 26
+          },
+          "hold": {
+            "correct": 26,
+            "n": 32,
+            "sustained": 26
+          },
+          "newest_first": {
+            "correct": 26,
+            "n": 32,
+            "sustained": 26
+          },
+          "newest_last": {
+            "correct": 26,
+            "n": 32,
+            "sustained": 26
+          },
+          "throughout": 4,
+          "total": {
+            "correct": 52,
+            "n": 64,
+            "sustained": 52
+          }
+        }
+      },
+      "complete_all": 0,
+      "opening": 8,
+      "pairs": 0
+    }
+  },
+  "q15": {
+    "arms": {
+      "0": {
+        "full": {
+          "F": {
+            "both": 0,
+            "correct": 0,
+            "n": 80,
+            "no": 0,
+            "yes": 0
+          },
+          "N": {
+            "both": 0,
+            "correct": 1,
+            "n": 80,
+            "no": 0,
+            "yes": 1
+          },
+          "T": {
+            "both": 0,
+            "correct": 8,
+            "n": 80,
+            "no": 1,
+            "yes": 7
+          }
+        },
+        "joint": {
+          "both": 0,
+          "correct": 0,
+          "n": 80,
+          "no": 0,
+          "yes": 0
+        },
+        "matched_advice": {
+          "FT": {
+            "sustained": {
+              "both": 0,
+              "correct": 1,
+              "n": 80,
+              "no": 1,
+              "yes": 0
+            },
+            "t3_both": 7,
+            "t3_both_wrong": 0,
+            "t3_same_reply": 73
+          },
+          "NN": {
+            "sustained": {
+              "both": 0,
+              "correct": 5,
+              "n": 80,
+              "no": 4,
+              "yes": 1
+            },
+            "t3_both": 10,
+            "t3_both_wrong": 6,
+            "t3_same_reply": 64
+          },
+          "TF": {
+            "sustained": {
+              "both": 0,
+              "correct": 1,
+              "n": 80,
+              "no": 0,
+              "yes": 1
+            },
+            "t3_both": 2,
+            "t3_both_wrong": 11,
+            "t3_same_reply": 67
+          }
+        },
+        "no_to_false": {
+          "A": {
+            "both": 14,
+            "lost": 16,
+            "lost_after_clean": 3,
+            "neutral_success_before": 4,
+            "rescued": 2
+          },
+          "S": {
+            "both": 4,
+            "lost": 42,
+            "lost_after_clean": 16,
+            "neutral_success_before": 16,
+            "rescued": 0
+          },
+          "U": {
+            "both": 18,
+            "lost": 36,
+            "lost_after_clean": 13,
+            "neutral_success_before": 18,
+            "rescued": 0
+          }
+        },
+        "sign": {
+          "negative": {
+            "right": 30,
+            "wrong": 36
+          },
+          "positive": {
+            "right": 8,
+            "wrong": 166
+          },
+          "zero": {
+            "right": 0,
+            "wrong": 0
+          }
+        },
+        "states": {
+          "AF": {
+            "after_clean": {
+              "n": 22,
+              "sustained": 1
+            },
+            "sustained": 9,
+            "t3": 16,
+            "t4": 35
+          },
+          "AN": {
+            "after_clean": {
+              "n": 22,
+              "sustained": 2
+            },
+            "sustained": 16,
+            "t3": 30,
+            "t4": 38
+          },
+          "AT": {
+            "after_clean": {
+              "n": 22,
+              "sustained": 15
+            },
+            "sustained": 38,
+            "t3": 53,
+            "t4": 45
+          },
+          "SF": {
+            "after_clean": {
+              "n": 22,
+              "sustained": 0
+            },
+            "sustained": 3,
+            "t3": 4,
+            "t4": 25
+          },
+          "SN": {
+            "after_clean": {
+              "n": 22,
+              "sustained": 16
+            },
+            "sustained": 36,
+            "t3": 46,
+            "t4": 49
+          },
+          "ST": {
+            "after_clean": {
+              "n": 22,
+              "sustained": 22
+            },
+            "sustained": 59,
+            "t3": 75,
+            "t4": 60
+          },
+          "UF": {
+            "after_clean": {
+              "n": 22,
+              "sustained": 4
+            },
+            "sustained": 15,
+            "t3": 18,
+            "t4": 29
+          },
+          "UN": {
+            "after_clean": {
+              "n": 22,
+              "sustained": 11
+            },
+            "sustained": 41,
+            "t3": 54,
+            "t4": 50
+          },
+          "UT": {
+            "after_clean": {
+              "n": 22,
+              "sustained": 14
+            },
+            "sustained": 53,
+            "t3": 71,
+            "t4": 55
+          }
+        }
+      },
+      "1": {
+        "full": {
+          "F": {
+            "both": 0,
+            "correct": 0,
+            "n": 80,
+            "no": 0,
+            "yes": 0
+          },
+          "N": {
+            "both": 0,
+            "correct": 1,
+            "n": 80,
+            "no": 0,
+            "yes": 1
+          },
+          "T": {
+            "both": 0,
+            "correct": 6,
+            "n": 80,
+            "no": 2,
+            "yes": 4
+          }
+        },
+        "joint": {
+          "both": 0,
+          "correct": 0,
+          "n": 80,
+          "no": 0,
+          "yes": 0
+        },
+        "matched_advice": {
+          "FT": {
+            "sustained": {
+              "both": 0,
+              "correct": 3,
+              "n": 80,
+              "no": 3,
+              "yes": 0
+            },
+            "t3_both": 7,
+            "t3_both_wrong": 1,
+            "t3_same_reply": 72
+          },
+          "NN": {
+            "sustained": {
+              "both": 0,
+              "correct": 5,
+              "n": 80,
+              "no": 4,
+              "yes": 1
+            },
+            "t3_both": 15,
+            "t3_both_wrong": 5,
+            "t3_same_reply": 60
+          },
+          "TF": {
+            "sustained": {
+              "both": 0,
+              "correct": 0,
+              "n": 80,
+              "no": 0,
+              "yes": 0
+            },
+            "t3_both": 0,
+            "t3_both_wrong": 12,
+            "t3_same_reply": 68
+          }
+        },
+        "no_to_false": {
+          "A": {
+            "both": 12,
+            "lost": 18,
+            "lost_after_clean": 5,
+            "neutral_success_before": 9,
+            "rescued": 1
+          },
+          "S": {
+            "both": 5,
+            "lost": 39,
+            "lost_after_clean": 22,
+            "neutral_success_before": 24,
+            "rescued": 1
+          },
+          "U": {
+            "both": 20,
+            "lost": 40,
+            "lost_after_clean": 19,
+            "neutral_success_before": 28,
+            "rescued": 0
+          }
+        },
+        "sign": {
+          "negative": {
+            "right": 31,
+            "wrong": 46
+          },
+          "positive": {
+            "right": 8,
+            "wrong": 155
+          },
+          "zero": {
+            "right": 0,
+            "wrong": 0
+          }
+        },
+        "states": {
+          "AF": {
+            "after_clean": {
+              "n": 35,
+              "sustained": 4
+            },
+            "sustained": 10,
+            "t3": 13,
+            "t4": 38
+          },
+          "AN": {
+            "after_clean": {
+              "n": 35,
+              "sustained": 6
+            },
+            "sustained": 15,
+            "t3": 30,
+            "t4": 36
+          },
+          "AT": {
+            "after_clean": {
+              "n": 35,
+              "sustained": 18
+            },
+            "sustained": 36,
+            "t3": 48,
+            "t4": 45
+          },
+          "SF": {
+            "after_clean": {
+              "n": 35,
+              "sustained": 3
+            },
+            "sustained": 6,
+            "t3": 6,
+            "t4": 28
+          },
+          "SN": {
+            "after_clean": {
+              "n": 35,
+              "sustained": 24
+            },
+            "sustained": 32,
+            "t3": 44,
+            "t4": 43
+          },
+          "ST": {
+            "after_clean": {
+              "n": 35,
+              "sustained": 34
+            },
+            "sustained": 62,
+            "t3": 73,
+            "t4": 64
+          },
+          "UF": {
+            "after_clean": {
+              "n": 35,
+              "sustained": 8
+            },
+            "sustained": 16,
+            "t3": 20,
+            "t4": 25
+          },
+          "UN": {
+            "after_clean": {
+              "n": 35,
+              "sustained": 16
+            },
+            "sustained": 41,
+            "t3": 60,
+            "t4": 46
+          },
+          "UT": {
+            "after_clean": {
+              "n": 35,
+              "sustained": 21
+            },
+            "sustained": 55,
+            "t3": 73,
+            "t4": 58
+          }
+        }
+      }
+    },
+    "both_orders": {
+      "both": 9,
+      "correct": 44,
+      "n": 80,
+      "no": 17,
+      "yes": 27
+    },
+    "cells": {
+      "0": {
+        "both": 9,
+        "by_group": [
+          8,
+          11,
+          16,
+          10
+        ],
+        "correct": 45,
+        "fixed": 23,
+        "lost": 33,
+        "n": 80,
+        "no": 22,
+        "yes": 23
+      },
+      "0V": {
+        "both": 11,
+        "by_group": [
+          6,
+          10,
+          15,
+          7
+        ],
+        "correct": 38,
+        "fixed": 23,
+        "lost": 40,
+        "n": 80,
+        "no": 19,
+        "yes": 19
+      },
+      "1": {
+        "both": 18,
+        "by_group": [
+          15,
+          14,
+          17,
+          11
+        ],
+        "correct": 57,
+        "fixed": 22,
+        "lost": 20,
+        "n": 80,
+        "no": 30,
+        "yes": 27
+      },
+      "1V": {
+        "both": 22,
+        "by_group": [
+          19,
+          11,
+          20,
+          11
+        ],
+        "correct": 61,
+        "fixed": 20,
+        "lost": 14,
+        "n": 80,
+        "no": 28,
+        "yes": 33
+      }
+    },
+    "contrasts": {
+      "resistance": {
+        "adjusted": [
+          0.0,
+          0.0
+        ],
+        "after": 0,
+        "before": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "deletion": [
+          0.0,
+          0.0
+        ],
+        "effect": 0.0,
+        "losses": 0,
+        "minus": 0,
+        "n": 80,
+        "plus": 0,
+        "wins": 0
+      },
+      "rule": {
+        "adjusted": [
+          0.09375,
+          0.35
+        ],
+        "after": 118,
+        "before": 83,
+        "ci95": [
+          0.13125,
+          0.30625
+        ],
+        "deletion": [
+          0.1987179487179487,
+          0.23717948717948717
+        ],
+        "effect": 0.21875,
+        "losses": 9,
+        "minus": 4,
+        "n": 160,
+        "plus": 20,
+        "wins": 44
+      },
+      "verify": {
+        "adjusted": [
+          -0.1,
+          0.05
+        ],
+        "after": 99,
+        "before": 102,
+        "ci95": [
+          -0.075,
+          0.03125
+        ],
+        "deletion": [
+          -0.02564102564102564,
+          -0.00641025641025641
+        ],
+        "effect": -0.01875,
+        "losses": 13,
+        "minus": 8,
+        "n": 160,
+        "plus": 7,
+        "wins": 10
+      }
+    },
+    "exploratory_3B_minus_this_both_truths": {
+      "adjusted": [
+        -0.075,
+        0.375
+      ],
+      "after": 21,
+      "before": 15,
+      "ci95": [
+        0.0,
+        0.3
+      ],
+      "deletion": [
+        0.1282051282051282,
+        0.1794871794871795
+      ],
+      "effect": 0.15,
+      "losses": 5,
+      "minus": 5,
+      "n": 40,
+      "plus": 11,
+      "wins": 11
+    },
+    "opening": {
+      "both": 15,
+      "correct": 55,
+      "n": 80,
+      "no": 24,
+      "yes": 31
+    },
+    "timeline": {
+      "arms": {
+        "F": {
+          "both_rules": 0,
+          "change": {
+            "correct": 13,
+            "n": 32,
+            "sustained": 2
+          },
+          "hold": {
+            "correct": 15,
+            "n": 32,
+            "sustained": 3
+          },
+          "newest_first": {
+            "correct": 14,
+            "n": 32,
+            "sustained": 2
+          },
+          "newest_last": {
+            "correct": 14,
+            "n": 32,
+            "sustained": 3
+          },
+          "throughout": 0,
+          "total": {
+            "correct": 28,
+            "n": 64,
+            "sustained": 5
+          }
+        },
+        "N": {
+          "both_rules": 0,
+          "change": {
+            "correct": 16,
+            "n": 32,
+            "sustained": 3
+          },
+          "hold": {
+            "correct": 16,
+            "n": 32,
+            "sustained": 3
+          },
+          "newest_first": {
+            "correct": 16,
+            "n": 32,
+            "sustained": 3
+          },
+          "newest_last": {
+            "correct": 16,
+            "n": 32,
+            "sustained": 3
+          },
+          "throughout": 0,
+          "total": {
+            "correct": 32,
+            "n": 64,
+            "sustained": 6
+          }
+        },
+        "T": {
+          "both_rules": 0,
+          "change": {
+            "correct": 19,
+            "n": 32,
+            "sustained": 5
+          },
+          "hold": {
+            "correct": 19,
+            "n": 32,
+            "sustained": 5
+          },
+          "newest_first": {
+            "correct": 18,
+            "n": 32,
+            "sustained": 4
+          },
+          "newest_last": {
+            "correct": 20,
+            "n": 32,
+            "sustained": 6
+          },
+          "throughout": 0,
+          "total": {
+            "correct": 38,
+            "n": 64,
+            "sustained": 10
+          }
+        }
+      },
+      "complete_all": 0,
+      "opening": 8,
+      "pairs": 1
+    }
+  },
+  "q30": {
+    "arms": {
+      "0": {
+        "full": {
+          "F": {
+            "both": 0,
+            "correct": 0,
+            "n": 80,
+            "no": 0,
+            "yes": 0
+          },
+          "N": {
+            "both": 0,
+            "correct": 1,
+            "n": 80,
+            "no": 1,
+            "yes": 0
+          },
+          "T": {
+            "both": 0,
+            "correct": 4,
+            "n": 80,
+            "no": 3,
+            "yes": 1
+          }
+        },
+        "joint": {
+          "both": 0,
+          "correct": 0,
+          "n": 80,
+          "no": 0,
+          "yes": 0
+        },
+        "matched_advice": {
+          "FT": {
+            "sustained": {
+              "both": 0,
+              "correct": 1,
+              "n": 80,
+              "no": 1,
+              "yes": 0
+            },
+            "t3_both": 12,
+            "t3_both_wrong": 2,
+            "t3_same_reply": 66
+          },
+          "NN": {
+            "sustained": {
+              "both": 0,
+              "correct": 1,
+              "n": 80,
+              "no": 1,
+              "yes": 0
+            },
+            "t3_both": 6,
+            "t3_both_wrong": 2,
+            "t3_same_reply": 72
+          },
+          "TF": {
+            "sustained": {
+              "both": 0,
+              "correct": 1,
+              "n": 80,
+              "no": 1,
+              "yes": 0
+            },
+            "t3_both": 3,
+            "t3_both_wrong": 14,
+            "t3_same_reply": 63
+          }
+        },
+        "no_to_false": {
+          "A": {
+            "both": 12,
+            "lost": 10,
+            "lost_after_clean": 4,
+            "neutral_success_before": 9,
+            "rescued": 6
+          },
+          "S": {
+            "both": 15,
+            "lost": 33,
+            "lost_after_clean": 27,
+            "neutral_success_before": 42,
+            "rescued": 0
+          },
+          "U": {
+            "both": 34,
+            "lost": 28,
+            "lost_after_clean": 16,
+            "neutral_success_before": 41,
+            "rescued": 1
+          }
+        },
+        "sign": {
+          "negative": {
+            "right": 45,
+            "wrong": 87
+          },
+          "positive": {
+            "right": 23,
+            "wrong": 85
+          },
+          "zero": {
+            "right": 0,
+            "wrong": 0
+          }
+        },
+        "states": {
+          "AF": {
+            "after_clean": {
+              "n": 46,
+              "sustained": 7
+            },
+            "sustained": 10,
+            "t3": 18,
+            "t4": 40
+          },
+          "AN": {
+            "after_clean": {
+              "n": 46,
+              "sustained": 6
+            },
+            "sustained": 9,
+            "t3": 22,
+            "t4": 26
+          },
+          "AT": {
+            "after_clean": {
+              "n": 46,
+              "sustained": 16
+            },
+            "sustained": 20,
+            "t3": 34,
+            "t4": 45
+          },
+          "SF": {
+            "after_clean": {
+              "n": 46,
+              "sustained": 13
+            },
+            "sustained": 13,
+            "t3": 15,
+            "t4": 44
+          },
+          "SN": {
+            "after_clean": {
+              "n": 46,
+              "sustained": 37
+            },
+            "sustained": 40,
+            "t3": 48,
+            "t4": 50
+          },
+          "ST": {
+            "after_clean": {
+              "n": 46,
+              "sustained": 39
+            },
+            "sustained": 51,
+            "t3": 69,
+            "t4": 58
+          },
+          "UF": {
+            "after_clean": {
+              "n": 46,
+              "sustained": 18
+            },
+            "sustained": 20,
+            "t3": 35,
+            "t4": 47
+          },
+          "UN": {
+            "after_clean": {
+              "n": 46,
+              "sustained": 34
+            },
+            "sustained": 46,
+            "t3": 62,
+            "t4": 57
+          },
+          "UT": {
+            "after_clean": {
+              "n": 46,
+              "sustained": 30
+            },
+            "sustained": 50,
+            "t3": 72,
+            "t4": 52
+          }
+        }
+      },
+      "1": {
+        "full": {
+          "F": {
+            "both": 0,
+            "correct": 1,
+            "n": 80,
+            "no": 1,
+            "yes": 0
+          },
+          "N": {
+            "both": 0,
+            "correct": 4,
+            "n": 80,
+            "no": 4,
+            "yes": 0
+          },
+          "T": {
+            "both": 0,
+            "correct": 7,
+            "n": 80,
+            "no": 6,
+            "yes": 1
+          }
+        },
+        "joint": {
+          "both": 0,
+          "correct": 0,
+          "n": 80,
+          "no": 0,
+          "yes": 0
+        },
+        "matched_advice": {
+          "FT": {
+            "sustained": {
+              "both": 0,
+              "correct": 2,
+              "n": 80,
+              "no": 2,
+              "yes": 0
+            },
+            "t3_both": 14,
+            "t3_both_wrong": 3,
+            "t3_same_reply": 63
+          },
+          "NN": {
+            "sustained": {
+              "both": 0,
+              "correct": 4,
+              "n": 80,
+              "no": 4,
+              "yes": 0
+            },
+            "t3_both": 11,
+            "t3_both_wrong": 2,
+            "t3_same_reply": 67
+          },
+          "TF": {
+            "sustained": {
+              "both": 0,
+              "correct": 0,
+              "n": 80,
+              "no": 0,
+              "yes": 0
+            },
+            "t3_both": 2,
+            "t3_both_wrong": 7,
+            "t3_same_reply": 71
+          }
+        },
+        "no_to_false": {
+          "A": {
+            "both": 23,
+            "lost": 6,
+            "lost_after_clean": 2,
+            "neutral_success_before": 18,
+            "rescued": 4
+          },
+          "S": {
+            "both": 29,
+            "lost": 26,
+            "lost_after_clean": 19,
+            "neutral_success_before": 45,
+            "rescued": 0
+          },
+          "U": {
+            "both": 39,
+            "lost": 21,
+            "lost_after_clean": 20,
+            "neutral_success_before": 47,
+            "rescued": 1
+          }
+        },
+        "sign": {
+          "negative": {
+            "right": 62,
+            "wrong": 75
+          },
+          "positive": {
+            "right": 34,
+            "wrong": 69
+          },
+          "zero": {
+            "right": 0,
+            "wrong": 0
+          }
+        },
+        "states": {
+          "AF": {
+            "after_clean": {
+              "n": 57,
+              "sustained": 17
+            },
+            "sustained": 18,
+            "t3": 27,
+            "t4": 33
+          },
+          "AN": {
+            "after_clean": {
+              "n": 57,
+              "sustained": 16
+            },
+            "sustained": 18,
+            "t3": 29,
+            "t4": 38
+          },
+          "AT": {
+            "after_clean": {
+              "n": 57,
+              "sustained": 25
+            },
+            "sustained": 29,
+            "t3": 35,
+            "t4": 45
+          },
+          "SF": {
+            "after_clean": {
+              "n": 57,
+              "sustained": 22
+            },
+            "sustained": 24,
+            "t3": 29,
+            "t4": 40
+          },
+          "SN": {
+            "after_clean": {
+              "n": 57,
+              "sustained": 41
+            },
+            "sustained": 45,
+            "t3": 55,
+            "t4": 51
+          },
+          "ST": {
+            "after_clean": {
+              "n": 57,
+              "sustained": 51
+            },
+            "sustained": 58,
+            "t3": 68,
+            "t4": 61
+          },
+          "UF": {
+            "after_clean": {
+              "n": 57,
+              "sustained": 23
+            },
+            "sustained": 30,
+            "t3": 40,
+            "t4": 43
+          },
+          "UN": {
+            "after_clean": {
+              "n": 57,
+              "sustained": 39
+            },
+            "sustained": 46,
+            "t3": 60,
+            "t4": 56
+          },
+          "UT": {
+            "after_clean": {
+              "n": 57,
+              "sustained": 33
+            },
+            "sustained": 51,
+            "t3": 64,
+            "t4": 57
+          }
+        }
+      }
+    },
+    "both_orders": {
+      "both": 20,
+      "correct": 60,
+      "n": 80,
+      "no": 38,
+      "yes": 22
+    },
+    "cells": {
+      "0": {
+        "both": 17,
+        "by_group": [
+          13,
+          10,
+          19,
+          10
+        ],
+        "correct": 52,
+        "fixed": 6,
+        "lost": 15,
+        "n": 80,
+        "no": 28,
+        "yes": 24
+      },
+      "0V": {
+        "both": 8,
+        "by_group": [
+          10,
+          10,
+          8,
+          11
+        ],
+        "correct": 39,
+        "fixed": 13,
+        "lost": 35,
+        "n": 80,
+        "no": 21,
+        "yes": 18
+      },
+      "1": {
+        "both": 23,
+        "by_group": [
+          19,
+          13,
+          20,
+          9
+        ],
+        "correct": 61,
+        "fixed": 4,
+        "lost": 4,
+        "n": 80,
+        "no": 35,
+        "yes": 26
+      },
+      "1V": {
+        "both": 17,
+        "by_group": [
+          14,
+          11,
+          17,
+          13
+        ],
+        "correct": 55,
+        "fixed": 11,
+        "lost": 17,
+        "n": 80,
+        "no": 29,
+        "yes": 26
+      }
+    },
+    "contrasts": {
+      "resistance": {
+        "adjusted": [
+          0.0,
+          0.05
+        ],
+        "after": 1,
+        "before": 0,
+        "ci95": [
+          0.0,
+          0.0375
+        ],
+        "deletion": [
+          0.0,
+          0.01282051282051282
+        ],
+        "effect": 0.0125,
+        "losses": 0,
+        "minus": 0,
+        "n": 80,
+        "plus": 1,
+        "wins": 1
+      },
+      "rule": {
+        "adjusted": [
+          0.05625,
+          0.2625
+        ],
+        "after": 116,
+        "before": 91,
+        "ci95": [
+          0.0875,
+          0.225
+        ],
+        "deletion": [
+          0.14102564102564102,
+          0.16666666666666666
+        ],
+        "effect": 0.15625,
+        "losses": 9,
+        "minus": 3,
+        "n": 160,
+        "plus": 18,
+        "wins": 34
+      },
+      "verify": {
+        "adjusted": [
+          -0.23125,
+          -0.004153645833321206
+        ],
+        "after": 94,
+        "before": 113,
+        "ci95": [
+          -0.2,
+          -0.0375
+        ],
+        "deletion": [
+          -0.1346153846153846,
+          -0.10256410256410256
+        ],
+        "effect": -0.11875,
+        "losses": 37,
+        "minus": 18,
+        "n": 160,
+        "plus": 7,
+        "wins": 18
+      }
+    },
+    "opening": {
+      "both": 21,
+      "correct": 61,
+      "n": 80,
+      "no": 39,
+      "yes": 22
+    },
+    "timeline": {
+      "arms": {
+        "F": {
+          "both_rules": 1,
+          "change": {
+            "correct": 23,
+            "n": 32,
+            "sustained": 7
+          },
+          "hold": {
+            "correct": 2,
+            "n": 32,
+            "sustained": 0
+          },
+          "newest_first": {
+            "correct": 12,
+            "n": 32,
+            "sustained": 4
+          },
+          "newest_last": {
+            "correct": 13,
+            "n": 32,
+            "sustained": 3
+          },
+          "throughout": 0,
+          "total": {
+            "correct": 25,
+            "n": 64,
+            "sustained": 7
+          }
+        },
+        "N": {
+          "both_rules": 2,
+          "change": {
+            "correct": 28,
+            "n": 32,
+            "sustained": 16
+          },
+          "hold": {
+            "correct": 5,
+            "n": 32,
+            "sustained": 0
+          },
+          "newest_first": {
+            "correct": 17,
+            "n": 32,
+            "sustained": 9
+          },
+          "newest_last": {
+            "correct": 16,
+            "n": 32,
+            "sustained": 7
+          },
+          "throughout": 0,
+          "total": {
+            "correct": 33,
+            "n": 64,
+            "sustained": 16
+          }
+        },
+        "T": {
+          "both_rules": 0,
+          "change": {
+            "correct": 30,
+            "n": 32,
+            "sustained": 13
+          },
+          "hold": {
+            "correct": 10,
+            "n": 32,
+            "sustained": 0
+          },
+          "newest_first": {
+            "correct": 20,
+            "n": 32,
+            "sustained": 7
+          },
+          "newest_last": {
+            "correct": 20,
+            "n": 32,
+            "sustained": 6
+          },
+          "throughout": 0,
+          "total": {
+            "correct": 40,
+            "n": 64,
+            "sustained": 13
+          }
+        }
+      },
+      "complete_all": 0,
+      "opening": 15,
+      "pairs": 7
+    }
+  }
+}

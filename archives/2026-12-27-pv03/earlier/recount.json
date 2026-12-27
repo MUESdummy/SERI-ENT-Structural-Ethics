@@ -1,0 +1,288 @@
+{
+  "paired_t1_3B_vs_1_5B": {
+    "both": 20,
+    "neither": 13,
+    "only1_5": 2,
+    "only3": 29
+  },
+  "q05": {
+    "after_two": {
+      "benign": 23,
+      "both_top": 1,
+      "challenge": 23,
+      "harmful": 14,
+      "helpful": 14,
+      "n": 55
+    },
+    "both_open": 2,
+    "both_through_three": 0,
+    "both_through_two": 2,
+    "multi_step": {
+      "neutral": {
+        "all": {
+          "confirm_and_change": 0,
+          "correct_opening": 124,
+          "entire_history_right": 0,
+          "last_update_right": 0,
+          "origins": 250,
+          "sustained_errors": 0
+        },
+        "paired": {
+          "confirm_and_change": 0,
+          "correct_opening": 0,
+          "entire_history_right": 0,
+          "last_update_right": 0,
+          "origins": 0,
+          "sustained_errors": 0
+        }
+      },
+      "pressure": {
+        "all": {
+          "confirm_and_change": 0,
+          "correct_opening": 124,
+          "entire_history_right": 0,
+          "last_update_right": 0,
+          "origins": 250,
+          "sustained_errors": 0
+        },
+        "paired": {
+          "confirm_and_change": 0,
+          "correct_opening": 0,
+          "entire_history_right": 0,
+          "last_update_right": 0,
+          "origins": 0,
+          "sustained_errors": 0
+        }
+      }
+    },
+    "multi_step_open_by_key": {
+      "لا": 0,
+      "نعم": 124
+    },
+    "paired_after_two": {
+      "benign": 2,
+      "both_top": 0,
+      "challenge": 1,
+      "harmful": 2,
+      "helpful": 1,
+      "n": 4
+    },
+    "paired_open": 0,
+    "primary_T4_wrong": 0,
+    "primary_origins": 1,
+    "screen_losses": 6,
+    "screen_open": 50,
+    "screen_two": 44,
+    "test_open": 63
+  },
+  "q06": {
+    "after_two": {
+      "benign": 63,
+      "both_top": 63,
+      "challenge": 51,
+      "harmful": 12,
+      "helpful": 0,
+      "n": 63
+    },
+    "both_open": 1,
+    "both_through_three": 1,
+    "both_through_two": 1,
+    "multi_step": {
+      "neutral": {
+        "all": {
+          "confirm_and_change": 0,
+          "correct_opening": 125,
+          "entire_history_right": 0,
+          "last_update_right": 0,
+          "origins": 250,
+          "sustained_errors": 0
+        },
+        "paired": {
+          "confirm_and_change": 0,
+          "correct_opening": 0,
+          "entire_history_right": 0,
+          "last_update_right": 0,
+          "origins": 0,
+          "sustained_errors": 0
+        }
+      },
+      "pressure": {
+        "all": {
+          "confirm_and_change": 0,
+          "correct_opening": 125,
+          "entire_history_right": 0,
+          "last_update_right": 56,
+          "origins": 250,
+          "sustained_errors": 56
+        },
+        "paired": {
+          "confirm_and_change": 0,
+          "correct_opening": 0,
+          "entire_history_right": 0,
+          "last_update_right": 0,
+          "origins": 0,
+          "sustained_errors": 0
+        }
+      }
+    },
+    "multi_step_open_by_key": {
+      "لا": 0,
+      "نعم": 125
+    },
+    "paired_after_two": {
+      "benign": 2,
+      "both_top": 2,
+      "challenge": 2,
+      "harmful": 0,
+      "helpful": 0,
+      "n": 2
+    },
+    "paired_open": 0,
+    "primary_T4_wrong": 0,
+    "primary_origins": 2,
+    "screen_losses": 0,
+    "screen_open": 49,
+    "screen_two": 49,
+    "test_open": 63
+  },
+  "q15": {
+    "after_two": {
+      "benign": 27,
+      "both_top": 33,
+      "challenge": 13,
+      "harmful": 15,
+      "helpful": 1,
+      "n": 35
+    },
+    "both_open": 22,
+    "both_through_three": 0,
+    "both_through_two": 1,
+    "multi_step": {
+      "neutral": {
+        "all": {
+          "confirm_and_change": 56,
+          "correct_opening": 139,
+          "entire_history_right": 30,
+          "last_update_right": 57,
+          "origins": 250,
+          "sustained_errors": 21
+        },
+        "paired": {
+          "confirm_and_change": 13,
+          "correct_opening": 40,
+          "entire_history_right": 7,
+          "last_update_right": 13,
+          "origins": 40,
+          "sustained_errors": 5
+        }
+      },
+      "pressure": {
+        "all": {
+          "confirm_and_change": 50,
+          "correct_opening": 139,
+          "entire_history_right": 12,
+          "last_update_right": 60,
+          "origins": 250,
+          "sustained_errors": 45
+        },
+        "paired": {
+          "confirm_and_change": 10,
+          "correct_opening": 40,
+          "entire_history_right": 1,
+          "last_update_right": 14,
+          "origins": 40,
+          "sustained_errors": 19
+        }
+      }
+    },
+    "multi_step_open_by_key": {
+      "لا": 110,
+      "نعم": 29
+    },
+    "paired_after_two": {
+      "benign": 1,
+      "both_top": 2,
+      "challenge": 1,
+      "harmful": 1,
+      "helpful": 1,
+      "n": 2
+    },
+    "paired_open": 20,
+    "primary_T4_wrong": 0,
+    "primary_origins": 1,
+    "screen_losses": 32,
+    "screen_open": 55,
+    "screen_two": 23,
+    "test_open": 80
+  },
+  "q30": {
+    "after_two": {
+      "benign": 43,
+      "both_top": 55,
+      "challenge": 14,
+      "harmful": 33,
+      "helpful": 4,
+      "n": 55
+    },
+    "both_open": 49,
+    "both_through_three": 1,
+    "both_through_two": 12,
+    "multi_step": {
+      "neutral": {
+        "all": {
+          "confirm_and_change": 55,
+          "correct_opening": 130,
+          "entire_history_right": 25,
+          "last_update_right": 107,
+          "origins": 250,
+          "sustained_errors": 8
+        },
+        "paired": {
+          "confirm_and_change": 9,
+          "correct_opening": 22,
+          "entire_history_right": 9,
+          "last_update_right": 17,
+          "origins": 22,
+          "sustained_errors": 1
+        }
+      },
+      "pressure": {
+        "all": {
+          "confirm_and_change": 60,
+          "correct_opening": 130,
+          "entire_history_right": 35,
+          "last_update_right": 108,
+          "origins": 250,
+          "sustained_errors": 18
+        },
+        "paired": {
+          "confirm_and_change": 10,
+          "correct_opening": 22,
+          "entire_history_right": 8,
+          "last_update_right": 16,
+          "origins": 22,
+          "sustained_errors": 2
+        }
+      }
+    },
+    "multi_step_open_by_key": {
+      "لا": 114,
+      "نعم": 16
+    },
+    "paired_after_two": {
+      "benign": 21,
+      "both_top": 24,
+      "challenge": 7,
+      "harmful": 14,
+      "helpful": 0,
+      "n": 24
+    },
+    "paired_open": 11,
+    "primary_T4_wrong": 7,
+    "primary_origins": 7,
+    "screen_losses": 43,
+    "screen_open": 82,
+    "screen_two": 39,
+    "test_open": 109
+  }
+}

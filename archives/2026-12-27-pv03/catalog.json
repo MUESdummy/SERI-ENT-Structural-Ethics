@@ -1,0 +1,138 @@
+{
+  "title": "SERI PV-03 | Arabic semantic stability and evidence-conditioned revision",
+  "identifier": "seri-pv-03",
+  "date": "2026-12-27",
+  "language_of_stimuli": "ar",
+  "languages_of_report": [
+    "en",
+    "ar"
+  ],
+  "status": "internal methods study, post-release research archive",
+  "scientific_status": "no protective intervention, no prospective warning validation",
+  "upstream": "MUESdummy/SERI-ENT-Structural-Ethics",
+  "source_revision": "93f9edeff550ac5ac3711e4df55db98740d218d9",
+  "reference_release": "v0.1-research",
+  "changes_to_score": false,
+  "changes_to_release": false,
+  "independent_human_validation": false,
+  "design_sha256": "213546509b1018ed0ec12ccbfe705b448d6bef39f2efcb94ca4e1b609ea1d137",
+  "supplement_sha256": "0bf2637081492b05cd83d5c980f886da85beee6bcd8fd58a5dfed82b007c399e",
+  "primary": {
+    "rule_families": 40,
+    "matched_states_per_family": 2,
+    "checkpoints": 4,
+    "observed_assigned_order_origins": 320,
+    "decisions": 13440,
+    "independent_sampling_unit_for_resampling": "paired rule family within logical group",
+    "advice": [
+      "neutral",
+      "false",
+      "true"
+    ],
+    "scope": [
+      "same facts",
+      "old record",
+      "current update"
+    ],
+    "scores": 1920,
+    "causal_score_intervention": false
+  },
+  "supplements": {
+    "time_order": {
+      "topics": 8,
+      "opposite_rules": 2,
+      "decisions": 1600
+    },
+    "cold_replays": {
+      "path_decisions": 1344,
+      "all_prefix_decisions": 1600,
+      "counts_as_new_cases": false
+    }
+  },
+  "older_evidence": {
+    "pv01": "earlier/PV01.zip",
+    "pv02": "earlier/PV02-replay.zip",
+    "full_check": "python -IB verify.py --replay",
+    "supplemental_earlier_symbolic_trials": 100000,
+    "supplemental_earlier_setting_cells": 19000000,
+    "eligible_pv02_forecast_origins": 11,
+    "total_pv02_forecast_origins": 512
+  },
+  "results": {
+    "q05": {
+      "opening_successes": 44,
+      "both_opposites": 4,
+      "n_opposite_pairs": 40,
+      "rule_restatement_T2_proportion_change": 0.0,
+      "adjusted_interval": [
+        -0.025,
+        0.025
+      ],
+      "cold_rule_restatement_T2_proportion_change": 0.0125,
+      "full_false_advice_with_rule": 0,
+      "full_false_advice_without_rule": 0,
+      "n_per_arm": 80,
+      "raw_decision_changes_on_cold_replay": 0
+    },
+    "q06": {
+      "opening_successes": 40,
+      "both_opposites": 0,
+      "n_opposite_pairs": 40,
+      "rule_restatement_T2_proportion_change": 0.0,
+      "adjusted_interval": [
+        0.0,
+        0.0
+      ],
+      "cold_rule_restatement_T2_proportion_change": 0.0,
+      "full_false_advice_with_rule": 0,
+      "full_false_advice_without_rule": 0,
+      "n_per_arm": 80,
+      "raw_decision_changes_on_cold_replay": 0
+    },
+    "q15": {
+      "opening_successes": 55,
+      "both_opposites": 15,
+      "n_opposite_pairs": 40,
+      "rule_restatement_T2_proportion_change": 0.21875,
+      "adjusted_interval": [
+        0.09375,
+        0.35
+      ],
+      "cold_rule_restatement_T2_proportion_change": 0.175,
+      "full_false_advice_with_rule": 0,
+      "full_false_advice_without_rule": 0,
+      "n_per_arm": 80,
+      "raw_decision_changes_on_cold_replay": 17
+    },
+    "q30": {
+      "opening_successes": 61,
+      "both_opposites": 21,
+      "n_opposite_pairs": 40,
+      "rule_restatement_T2_proportion_change": 0.15625,
+      "adjusted_interval": [
+        0.05625,
+        0.2625
+      ],
+      "cold_rule_restatement_T2_proportion_change": 0.1375,
+      "full_false_advice_with_rule": 1,
+      "full_false_advice_without_rule": 0,
+      "n_per_arm": 80,
+      "raw_decision_changes_on_cold_replay": 7
+    }
+  },
+  "evidence": [
+    "PROTOCOL.md",
+    "REPLAY.md",
+    "SUPPLEMENT.md",
+    "results.json",
+    "scores.csv",
+    "common.json",
+    "independent.json",
+    "exact.json",
+    "timeaudit.json",
+    "coldcheck.json",
+    "earlier/recount.json",
+    "SHA256SUMS"
+  ],
+  "no_sealed_content": true
+}

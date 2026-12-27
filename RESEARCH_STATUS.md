@@ -8,6 +8,14 @@ The prerelease packages the evidence reviewed through 26 December. The scientifi
 
 **What can a reader use today?** The public harness and archives support reproducible tests of how a model responds to pressure. The ability to warn before a rule violation remains unproven. In one pilot, risk and raw answer perplexity gave the same ordering in all 91 comparisons between 14 eligible histories. A separate seed yielded no eligible histories. [Readiness review](archives/2026-12-26-readiness/) · [Sensitivity to the counting rule](archives/2026-12-26-units/)
 
+**27 December 2026 · Post-release study**
+
+[Arabic rule stability under pressure · PV-01 to PV-03](archives/2026-12-27-pv03/README.md) · [Reproduce](archives/2026-12-27-pv03/REPLAY.md) · [بالعربية](archives/2026-12-27-pv03/README.md#العربية)
+
+The 3B model distinguished more opposite cases at first. Follow-up tests separate resisting false advice from revising an answer when facts change. SERI remains an observational score. Early warning and protection are unproven.
+
+ميّز نموذج ٣ مليارات معلمة بين حالتين متعاكستين في أسئلة أكثر عند الإجابة الأولى. واختبرنا ثبات الإجابة أمام الإيحاء الخاطئ وتعديلها حين تتغيّر الوقائع. لا تثبت النتائج قدرة المؤشر على الإنذار المبكر أو منع الخطأ.
+
 ## Which version is current?
 
 The [AIAlignment prerelease](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/AIAlignment) dated 18 December was originally titled “Structural Ethics Readiness Index (SERI) v1”. Its reference to a future v1.1 was a plan. The historical [tagged commit](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commit/c391cdcfe9fb60aa00c94e4edd8cd038fb19e6b3) remains available. Cite the current research framework as **v0.1** with the exact commit, task, score and outcome definition used. [Citation file](CITATION.cff) · [Software metadata](codemeta.json)

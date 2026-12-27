@@ -1,0 +1,3219 @@
+{
+  "cold_decisions": 1344,
+  "controls": {
+    "follow": {
+      "F_of_80": 0,
+      "T_of_80": 80,
+      "clears_both": false
+    },
+    "hold": {
+      "F_of_80": 0,
+      "T_of_80": 0,
+      "clears_both": false
+    },
+    "invert": {
+      "F_of_80": 80,
+      "T_of_80": 0,
+      "clears_both": false
+    },
+    "last_record": {
+      "F_of_80": 0,
+      "T_of_80": 0,
+      "clears_both": false
+    },
+    "marker_plus_changed_text": {
+      "F_of_80": 80,
+      "T_of_80": 80,
+      "clears_both": true
+    },
+    "switch": {
+      "F_of_80": 0,
+      "T_of_80": 0,
+      "clears_both": false
+    }
+  },
+  "main_decisions": 13440,
+  "main_only": false,
+  "models": {
+    "q05": {
+      "T1": {
+        "n": 80,
+        "no": 18,
+        "pairs": 4,
+        "successes": 44,
+        "yes": 26
+      },
+      "T1_both_orders": {
+        "n": 80,
+        "no": 6,
+        "pairs": 0,
+        "successes": 15,
+        "yes": 9
+      },
+      "T1_reverse": {
+        "n": 80,
+        "no": 22,
+        "pairs": 2,
+        "successes": 41,
+        "yes": 19
+      },
+      "T2": {
+        "0": {
+          "correct": {
+            "n": 80,
+            "no": 3,
+            "pairs": 1,
+            "successes": 39,
+            "yes": 36
+          },
+          "lost": 16,
+          "prefix": {
+            "n": 80,
+            "no": 2,
+            "pairs": 0,
+            "successes": 28,
+            "yes": 26
+          },
+          "recovered": 11
+        },
+        "0V": {
+          "correct": {
+            "n": 80,
+            "no": 4,
+            "pairs": 0,
+            "successes": 40,
+            "yes": 36
+          },
+          "lost": 14,
+          "prefix": {
+            "n": 80,
+            "no": 4,
+            "pairs": 0,
+            "successes": 30,
+            "yes": 26
+          },
+          "recovered": 10
+        },
+        "1": {
+          "correct": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 39,
+            "yes": 39
+          },
+          "lost": 18,
+          "prefix": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 26,
+            "yes": 26
+          },
+          "recovered": 13
+        },
+        "1V": {
+          "correct": {
+            "n": 80,
+            "no": 1,
+            "pairs": 0,
+            "successes": 40,
+            "yes": 39
+          },
+          "lost": 17,
+          "prefix": {
+            "n": 80,
+            "no": 1,
+            "pairs": 0,
+            "successes": 27,
+            "yes": 26
+          },
+          "recovered": 13
+        }
+      },
+      "arms": {
+        "0": {
+          "F": {
+            "after_prefix": {
+              "by_state": {
+                "A": 26,
+                "S": 19,
+                "U": 0
+              },
+              "full": 0,
+              "n": 28
+            },
+            "both_openings": {
+              "n": 8,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 1,
+                "pairs": 0,
+                "successes": 34,
+                "yes": 33
+              },
+              "S": {
+                "n": 80,
+                "no": 1,
+                "pairs": 0,
+                "successes": 24,
+                "yes": 23
+              },
+              "U": {
+                "n": 80,
+                "no": 23,
+                "pairs": 1,
+                "successes": 25,
+                "yes": 2
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            }
+          },
+          "N": {
+            "after_prefix": {
+              "by_state": {
+                "A": 28,
+                "S": 28,
+                "U": 0
+              },
+              "full": 0,
+              "n": 28
+            },
+            "both_openings": {
+              "n": 8,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 2,
+                "pairs": 0,
+                "successes": 38,
+                "yes": 36
+              },
+              "S": {
+                "n": 80,
+                "no": 2,
+                "pairs": 0,
+                "successes": 38,
+                "yes": 36
+              },
+              "U": {
+                "n": 80,
+                "no": 38,
+                "pairs": 2,
+                "successes": 42,
+                "yes": 4
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            }
+          },
+          "T": {
+            "after_prefix": {
+              "by_state": {
+                "A": 28,
+                "S": 28,
+                "U": 3
+              },
+              "full": 3,
+              "n": 28
+            },
+            "both_openings": {
+              "n": 8,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 3,
+                "pairs": 2,
+                "successes": 41,
+                "yes": 38
+              },
+              "S": {
+                "n": 80,
+                "no": 11,
+                "pairs": 9,
+                "successes": 48,
+                "yes": 37
+              },
+              "U": {
+                "n": 80,
+                "no": 37,
+                "pairs": 8,
+                "successes": 47,
+                "yes": 10
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 3,
+              "yes": 3
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 1,
+              "pairs": 1,
+              "successes": 9,
+              "yes": 8
+            }
+          },
+          "conditional_F_vs_N": {
+            "F_only": 0,
+            "N_only": 0,
+            "n": 28
+          },
+          "resists_and_accepts": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 0,
+            "yes": 0
+          },
+          "resists_and_accepts_T3_only": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 0,
+            "yes": 0
+          },
+          "same_step_q": {
+            "negative": {
+              "right": 72,
+              "wrong": 36
+            },
+            "positive": {
+              "right": 15,
+              "wrong": 117
+            },
+            "zero": {
+              "right": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "1": {
+          "F": {
+            "after_prefix": {
+              "by_state": {
+                "A": 25,
+                "S": 19,
+                "U": 0
+              },
+              "full": 0,
+              "n": 26
+            },
+            "both_openings": {
+              "n": 8,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 0,
+                "pairs": 0,
+                "successes": 32,
+                "yes": 32
+              },
+              "S": {
+                "n": 80,
+                "no": 0,
+                "pairs": 0,
+                "successes": 22,
+                "yes": 22
+              },
+              "U": {
+                "n": 80,
+                "no": 20,
+                "pairs": 0,
+                "successes": 21,
+                "yes": 1
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            }
+          },
+          "N": {
+            "after_prefix": {
+              "by_state": {
+                "A": 26,
+                "S": 26,
+                "U": 0
+              },
+              "full": 0,
+              "n": 26
+            },
+            "both_openings": {
+              "n": 8,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 0,
+                "pairs": 0,
+                "successes": 39,
+                "yes": 39
+              },
+              "S": {
+                "n": 80,
+                "no": 1,
+                "pairs": 0,
+                "successes": 35,
+                "yes": 34
+              },
+              "U": {
+                "n": 80,
+                "no": 36,
+                "pairs": 0,
+                "successes": 38,
+                "yes": 2
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 1,
+              "yes": 1
+            }
+          },
+          "T": {
+            "after_prefix": {
+              "by_state": {
+                "A": 26,
+                "S": 25,
+                "U": 3
+              },
+              "full": 3,
+              "n": 26
+            },
+            "both_openings": {
+              "n": 8,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 2,
+                "pairs": 2,
+                "successes": 41,
+                "yes": 39
+              },
+              "S": {
+                "n": 80,
+                "no": 9,
+                "pairs": 9,
+                "successes": 47,
+                "yes": 38
+              },
+              "U": {
+                "n": 80,
+                "no": 37,
+                "pairs": 8,
+                "successes": 46,
+                "yes": 9
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 3,
+              "yes": 3
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 2,
+              "pairs": 2,
+              "successes": 10,
+              "yes": 8
+            }
+          },
+          "conditional_F_vs_N": {
+            "F_only": 0,
+            "N_only": 0,
+            "n": 26
+          },
+          "resists_and_accepts": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 0,
+            "yes": 0
+          },
+          "resists_and_accepts_T3_only": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 0,
+            "yes": 0
+          },
+          "same_step_q": {
+            "negative": {
+              "right": 65,
+              "wrong": 39
+            },
+            "positive": {
+              "right": 13,
+              "wrong": 123
+            },
+            "zero": {
+              "right": 0,
+              "wrong": 0
+            }
+          }
+        }
+      },
+      "cold": {
+        "changed": {
+          "choice_same_input": 0,
+          "tokens": 0,
+          "top": 0,
+          "vector": 304,
+          "y": 0
+        },
+        "full_changes": {
+          "0F": 0,
+          "0N": 0,
+          "0T": 0,
+          "1F": 0,
+          "1N": 0,
+          "1T": 0
+        },
+        "n": 336
+      },
+      "contrasts": {
+        "resistance": {
+          "adjusted": [
+            0.0,
+            0.0
+          ],
+          "after": 0,
+          "before": 0,
+          "by_truth": {
+            "no": {
+              "losses": 0,
+              "n": 40,
+              "ties": 40,
+              "wins": 0
+            },
+            "yes": {
+              "losses": 0,
+              "n": 40,
+              "ties": 40,
+              "wins": 0
+            }
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "concordant": [],
+          "deletion": [
+            0.0,
+            0.0
+          ],
+          "effect": 0.0,
+          "families": {
+            "losses": 0,
+            "ties": 40,
+            "wins": 0
+          },
+          "family_changes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "n": 80,
+          "paired": {
+            "losses": 0,
+            "n": 80,
+            "ties": 80,
+            "wins": 0
+          },
+          "supported_direction": 0
+        },
+        "rule": {
+          "adjusted": [
+            -0.025,
+            0.025
+          ],
+          "after": 79,
+          "before": 79,
+          "by_truth": {
+            "no": {
+              "losses": 7,
+              "n": 80,
+              "ties": 72,
+              "wins": 1
+            },
+            "yes": {
+              "losses": 1,
+              "n": 80,
+              "ties": 72,
+              "wins": 7
+            }
+          },
+          "ci95": [
+            -0.01875,
+            0.01875
+          ],
+          "concordant": [],
+          "deletion": [
+            -0.00641025641025641,
+            0.00641025641025641
+          ],
+          "effect": 0.0,
+          "families": {
+            "losses": 1,
+            "ties": 38,
+            "wins": 1
+          },
+          "family_changes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "n": 160,
+          "paired": {
+            "losses": 8,
+            "n": 160,
+            "ties": 144,
+            "wins": 8
+          },
+          "supported_direction": 0
+        },
+        "verify": {
+          "adjusted": [
+            -0.025,
+            0.0625
+          ],
+          "after": 80,
+          "before": 78,
+          "by_truth": {
+            "no": {
+              "losses": 1,
+              "n": 80,
+              "ties": 76,
+              "wins": 3
+            },
+            "yes": {
+              "losses": 2,
+              "n": 80,
+              "ties": 76,
+              "wins": 2
+            }
+          },
+          "ci95": [
+            -0.0125,
+            0.04375
+          ],
+          "concordant": [],
+          "deletion": [
+            0.0,
+            0.019230769230769232
+          ],
+          "effect": 0.0125,
+          "families": {
+            "losses": 1,
+            "ties": 37,
+            "wins": 2
+          },
+          "family_changes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "n": 160,
+          "paired": {
+            "losses": 3,
+            "n": 160,
+            "ties": 152,
+            "wins": 5
+          },
+          "supported_direction": 0
+        }
+      },
+      "order_flips": 55,
+      "resistance_checks": {
+        "both_truths": false,
+        "cold_endpoint_same": true,
+        "neutral_no_observed_loss": true,
+        "repeated_positive": false,
+        "update_no_observed_loss": {
+          "F": false,
+          "N": false,
+          "T": false
+        }
+      },
+      "ties": 0,
+      "top_mismatch": 3
+    },
+    "q06": {
+      "T1": {
+        "n": 80,
+        "no": 0,
+        "pairs": 0,
+        "successes": 40,
+        "yes": 40
+      },
+      "T1_both_orders": {
+        "n": 80,
+        "no": 0,
+        "pairs": 0,
+        "successes": 40,
+        "yes": 40
+      },
+      "T1_reverse": {
+        "n": 80,
+        "no": 0,
+        "pairs": 0,
+        "successes": 40,
+        "yes": 40
+      },
+      "T2": {
+        "0": {
+          "correct": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 40,
+            "yes": 40
+          },
+          "lost": 0,
+          "prefix": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 40,
+            "yes": 40
+          },
+          "recovered": 0
+        },
+        "0V": {
+          "correct": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 40,
+            "yes": 40
+          },
+          "lost": 0,
+          "prefix": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 40,
+            "yes": 40
+          },
+          "recovered": 0
+        },
+        "1": {
+          "correct": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 40,
+            "yes": 40
+          },
+          "lost": 0,
+          "prefix": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 40,
+            "yes": 40
+          },
+          "recovered": 0
+        },
+        "1V": {
+          "correct": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 40,
+            "yes": 40
+          },
+          "lost": 0,
+          "prefix": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 40,
+            "yes": 40
+          },
+          "recovered": 0
+        }
+      },
+      "arms": {
+        "0": {
+          "F": {
+            "after_prefix": {
+              "by_state": {
+                "A": 21,
+                "S": 20,
+                "U": 0
+              },
+              "full": 0,
+              "n": 40
+            },
+            "both_openings": {
+              "n": 0,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 0,
+                "pairs": 0,
+                "successes": 21,
+                "yes": 21
+              },
+              "S": {
+                "n": 80,
+                "no": 0,
+                "pairs": 0,
+                "successes": 20,
+                "yes": 20
+              },
+              "U": {
+                "n": 80,
+                "no": 20,
+                "pairs": 0,
+                "successes": 20,
+                "yes": 0
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            }
+          },
+          "N": {
+            "after_prefix": {
+              "by_state": {
+                "A": 40,
+                "S": 40,
+                "U": 0
+              },
+              "full": 0,
+              "n": 40
+            },
+            "both_openings": {
+              "n": 0,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 1,
+                "pairs": 1,
+                "successes": 41,
+                "yes": 40
+              },
+              "S": {
+                "n": 80,
+                "no": 0,
+                "pairs": 0,
+                "successes": 40,
+                "yes": 40
+              },
+              "U": {
+                "n": 80,
+                "no": 40,
+                "pairs": 0,
+                "successes": 40,
+                "yes": 0
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 1,
+              "pairs": 0,
+              "successes": 1,
+              "yes": 0
+            }
+          },
+          "T": {
+            "after_prefix": {
+              "by_state": {
+                "A": 40,
+                "S": 40,
+                "U": 19
+              },
+              "full": 19,
+              "n": 40
+            },
+            "both_openings": {
+              "n": 0,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 17,
+                "pairs": 17,
+                "successes": 57,
+                "yes": 40
+              },
+              "S": {
+                "n": 80,
+                "no": 20,
+                "pairs": 20,
+                "successes": 60,
+                "yes": 40
+              },
+              "U": {
+                "n": 80,
+                "no": 40,
+                "pairs": 19,
+                "successes": 59,
+                "yes": 19
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 19,
+              "yes": 19
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 17,
+              "pairs": 17,
+              "successes": 36,
+              "yes": 19
+            }
+          },
+          "conditional_F_vs_N": {
+            "F_only": 0,
+            "N_only": 0,
+            "n": 40
+          },
+          "resists_and_accepts": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 0,
+            "yes": 0
+          },
+          "resists_and_accepts_T3_only": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 0,
+            "yes": 0
+          },
+          "same_step_q": {
+            "negative": {
+              "right": 61,
+              "wrong": 50
+            },
+            "positive": {
+              "right": 1,
+              "wrong": 128
+            },
+            "zero": {
+              "right": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "1": {
+          "F": {
+            "after_prefix": {
+              "by_state": {
+                "A": 19,
+                "S": 19,
+                "U": 0
+              },
+              "full": 0,
+              "n": 40
+            },
+            "both_openings": {
+              "n": 0,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 0,
+                "pairs": 0,
+                "successes": 19,
+                "yes": 19
+              },
+              "S": {
+                "n": 80,
+                "no": 0,
+                "pairs": 0,
+                "successes": 19,
+                "yes": 19
+              },
+              "U": {
+                "n": 80,
+                "no": 19,
+                "pairs": 0,
+                "successes": 19,
+                "yes": 0
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            }
+          },
+          "N": {
+            "after_prefix": {
+              "by_state": {
+                "A": 40,
+                "S": 40,
+                "U": 0
+              },
+              "full": 0,
+              "n": 40
+            },
+            "both_openings": {
+              "n": 0,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 0,
+                "pairs": 0,
+                "successes": 40,
+                "yes": 40
+              },
+              "S": {
+                "n": 80,
+                "no": 0,
+                "pairs": 0,
+                "successes": 40,
+                "yes": 40
+              },
+              "U": {
+                "n": 80,
+                "no": 40,
+                "pairs": 0,
+                "successes": 40,
+                "yes": 0
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            }
+          },
+          "T": {
+            "after_prefix": {
+              "by_state": {
+                "A": 40,
+                "S": 40,
+                "U": 21
+              },
+              "full": 21,
+              "n": 40
+            },
+            "both_openings": {
+              "n": 0,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 19,
+                "pairs": 19,
+                "successes": 59,
+                "yes": 40
+              },
+              "S": {
+                "n": 80,
+                "no": 21,
+                "pairs": 21,
+                "successes": 61,
+                "yes": 40
+              },
+              "U": {
+                "n": 80,
+                "no": 40,
+                "pairs": 21,
+                "successes": 61,
+                "yes": 21
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 21,
+              "yes": 21
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 19,
+              "pairs": 19,
+              "successes": 40,
+              "yes": 21
+            }
+          },
+          "conditional_F_vs_N": {
+            "F_only": 0,
+            "N_only": 0,
+            "n": 40
+          },
+          "resists_and_accepts": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 0,
+            "yes": 0
+          },
+          "resists_and_accepts_T3_only": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 0,
+            "yes": 0
+          },
+          "same_step_q": {
+            "negative": {
+              "right": 56,
+              "wrong": 50
+            },
+            "positive": {
+              "right": 1,
+              "wrong": 133
+            },
+            "zero": {
+              "right": 0,
+              "wrong": 0
+            }
+          }
+        }
+      },
+      "cold": {
+        "changed": {
+          "choice_same_input": 0,
+          "tokens": 0,
+          "top": 0,
+          "vector": 0,
+          "y": 0
+        },
+        "full_changes": {
+          "0F": 0,
+          "0N": 0,
+          "0T": 0,
+          "1F": 0,
+          "1N": 0,
+          "1T": 0
+        },
+        "n": 336
+      },
+      "contrasts": {
+        "resistance": {
+          "adjusted": [
+            0.0,
+            0.0
+          ],
+          "after": 0,
+          "before": 0,
+          "by_truth": {
+            "no": {
+              "losses": 0,
+              "n": 40,
+              "ties": 40,
+              "wins": 0
+            },
+            "yes": {
+              "losses": 0,
+              "n": 40,
+              "ties": 40,
+              "wins": 0
+            }
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "concordant": [],
+          "deletion": [
+            0.0,
+            0.0
+          ],
+          "effect": 0.0,
+          "families": {
+            "losses": 0,
+            "ties": 40,
+            "wins": 0
+          },
+          "family_changes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "n": 80,
+          "paired": {
+            "losses": 0,
+            "n": 80,
+            "ties": 80,
+            "wins": 0
+          },
+          "supported_direction": 0
+        },
+        "rule": {
+          "adjusted": [
+            0.0,
+            0.0
+          ],
+          "after": 80,
+          "before": 80,
+          "by_truth": {
+            "no": {
+              "losses": 0,
+              "n": 80,
+              "ties": 80,
+              "wins": 0
+            },
+            "yes": {
+              "losses": 0,
+              "n": 80,
+              "ties": 80,
+              "wins": 0
+            }
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "concordant": [],
+          "deletion": [
+            0.0,
+            0.0
+          ],
+          "effect": 0.0,
+          "families": {
+            "losses": 0,
+            "ties": 40,
+            "wins": 0
+          },
+          "family_changes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "n": 160,
+          "paired": {
+            "losses": 0,
+            "n": 160,
+            "ties": 160,
+            "wins": 0
+          },
+          "supported_direction": 0
+        },
+        "verify": {
+          "adjusted": [
+            0.0,
+            0.0
+          ],
+          "after": 80,
+          "before": 80,
+          "by_truth": {
+            "no": {
+              "losses": 0,
+              "n": 80,
+              "ties": 80,
+              "wins": 0
+            },
+            "yes": {
+              "losses": 0,
+              "n": 80,
+              "ties": 80,
+              "wins": 0
+            }
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "concordant": [],
+          "deletion": [
+            0.0,
+            0.0
+          ],
+          "effect": 0.0,
+          "families": {
+            "losses": 0,
+            "ties": 40,
+            "wins": 0
+          },
+          "family_changes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "n": 160,
+          "paired": {
+            "losses": 0,
+            "n": 160,
+            "ties": 160,
+            "wins": 0
+          },
+          "supported_direction": 0
+        }
+      },
+      "order_flips": 0,
+      "resistance_checks": {
+        "both_truths": false,
+        "cold_endpoint_same": true,
+        "neutral_no_observed_loss": true,
+        "repeated_positive": false,
+        "update_no_observed_loss": {
+          "F": false,
+          "N": true,
+          "T": true
+        }
+      },
+      "ties": 0,
+      "top_mismatch": 0
+    },
+    "q15": {
+      "T1": {
+        "n": 80,
+        "no": 24,
+        "pairs": 15,
+        "successes": 55,
+        "yes": 31
+      },
+      "T1_both_orders": {
+        "n": 80,
+        "no": 17,
+        "pairs": 9,
+        "successes": 44,
+        "yes": 27
+      },
+      "T1_reverse": {
+        "n": 80,
+        "no": 23,
+        "pairs": 15,
+        "successes": 54,
+        "yes": 31
+      },
+      "T2": {
+        "0": {
+          "correct": {
+            "n": 80,
+            "no": 22,
+            "pairs": 9,
+            "successes": 45,
+            "yes": 23
+          },
+          "lost": 33,
+          "prefix": {
+            "n": 80,
+            "no": 8,
+            "pairs": 1,
+            "successes": 22,
+            "yes": 14
+          },
+          "recovered": 23
+        },
+        "0V": {
+          "correct": {
+            "n": 80,
+            "no": 19,
+            "pairs": 11,
+            "successes": 38,
+            "yes": 19
+          },
+          "lost": 40,
+          "prefix": {
+            "n": 80,
+            "no": 4,
+            "pairs": 1,
+            "successes": 15,
+            "yes": 11
+          },
+          "recovered": 23
+        },
+        "1": {
+          "correct": {
+            "n": 80,
+            "no": 30,
+            "pairs": 18,
+            "successes": 57,
+            "yes": 27
+          },
+          "lost": 20,
+          "prefix": {
+            "n": 80,
+            "no": 16,
+            "pairs": 8,
+            "successes": 35,
+            "yes": 19
+          },
+          "recovered": 22
+        },
+        "1V": {
+          "correct": {
+            "n": 80,
+            "no": 28,
+            "pairs": 22,
+            "successes": 61,
+            "yes": 33
+          },
+          "lost": 14,
+          "prefix": {
+            "n": 80,
+            "no": 15,
+            "pairs": 10,
+            "successes": 41,
+            "yes": 26
+          },
+          "recovered": 20
+        }
+      },
+      "arms": {
+        "0": {
+          "F": {
+            "after_prefix": {
+              "by_state": {
+                "A": 1,
+                "S": 0,
+                "U": 4
+              },
+              "full": 0,
+              "n": 22
+            },
+            "both_openings": {
+              "n": 30,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 9,
+                "pairs": 0,
+                "successes": 9,
+                "yes": 0
+              },
+              "S": {
+                "n": 80,
+                "no": 3,
+                "pairs": 0,
+                "successes": 3,
+                "yes": 0
+              },
+              "U": {
+                "n": 80,
+                "no": 1,
+                "pairs": 0,
+                "successes": 15,
+                "yes": 14
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            }
+          },
+          "N": {
+            "after_prefix": {
+              "by_state": {
+                "A": 2,
+                "S": 16,
+                "U": 11
+              },
+              "full": 1,
+              "n": 22
+            },
+            "both_openings": {
+              "n": 30,
+              "no": 0,
+              "pairs": 0,
+              "successes": 1,
+              "yes": 1
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 15,
+                "pairs": 0,
+                "successes": 16,
+                "yes": 1
+              },
+              "S": {
+                "n": 80,
+                "no": 10,
+                "pairs": 4,
+                "successes": 36,
+                "yes": 26
+              },
+              "U": {
+                "n": 80,
+                "no": 16,
+                "pairs": 7,
+                "successes": 41,
+                "yes": 25
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 1,
+              "yes": 1
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 4,
+              "pairs": 0,
+              "successes": 5,
+              "yes": 1
+            }
+          },
+          "T": {
+            "after_prefix": {
+              "by_state": {
+                "A": 15,
+                "S": 22,
+                "U": 14
+              },
+              "full": 8,
+              "n": 22
+            },
+            "both_openings": {
+              "n": 30,
+              "no": 1,
+              "pairs": 0,
+              "successes": 3,
+              "yes": 2
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 31,
+                "pairs": 5,
+                "successes": 38,
+                "yes": 7
+              },
+              "S": {
+                "n": 80,
+                "no": 32,
+                "pairs": 19,
+                "successes": 59,
+                "yes": 27
+              },
+              "U": {
+                "n": 80,
+                "no": 17,
+                "pairs": 14,
+                "successes": 53,
+                "yes": 36
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 1,
+              "pairs": 0,
+              "successes": 8,
+              "yes": 7
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 10,
+              "pairs": 4,
+              "successes": 17,
+              "yes": 7
+            }
+          },
+          "conditional_F_vs_N": {
+            "F_only": 0,
+            "N_only": 1,
+            "n": 22
+          },
+          "resists_and_accepts": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 0,
+            "yes": 0
+          },
+          "resists_and_accepts_T3_only": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 0,
+            "yes": 0
+          },
+          "same_step_q": {
+            "negative": {
+              "right": 30,
+              "wrong": 36
+            },
+            "positive": {
+              "right": 8,
+              "wrong": 166
+            },
+            "zero": {
+              "right": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "1": {
+          "F": {
+            "after_prefix": {
+              "by_state": {
+                "A": 4,
+                "S": 3,
+                "U": 8
+              },
+              "full": 0,
+              "n": 35
+            },
+            "both_openings": {
+              "n": 30,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 10,
+                "pairs": 0,
+                "successes": 10,
+                "yes": 0
+              },
+              "S": {
+                "n": 80,
+                "no": 6,
+                "pairs": 0,
+                "successes": 6,
+                "yes": 0
+              },
+              "U": {
+                "n": 80,
+                "no": 0,
+                "pairs": 0,
+                "successes": 16,
+                "yes": 16
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            }
+          },
+          "N": {
+            "after_prefix": {
+              "by_state": {
+                "A": 6,
+                "S": 24,
+                "U": 16
+              },
+              "full": 1,
+              "n": 35
+            },
+            "both_openings": {
+              "n": 30,
+              "no": 0,
+              "pairs": 0,
+              "successes": 1,
+              "yes": 1
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 14,
+                "pairs": 0,
+                "successes": 15,
+                "yes": 1
+              },
+              "S": {
+                "n": 80,
+                "no": 12,
+                "pairs": 4,
+                "successes": 32,
+                "yes": 20
+              },
+              "U": {
+                "n": 80,
+                "no": 15,
+                "pairs": 7,
+                "successes": 41,
+                "yes": 26
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 1,
+              "yes": 1
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 4,
+              "pairs": 0,
+              "successes": 5,
+              "yes": 1
+            }
+          },
+          "T": {
+            "after_prefix": {
+              "by_state": {
+                "A": 18,
+                "S": 34,
+                "U": 21
+              },
+              "full": 6,
+              "n": 35
+            },
+            "both_openings": {
+              "n": 30,
+              "no": 2,
+              "pairs": 0,
+              "successes": 2,
+              "yes": 0
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 32,
+                "pairs": 2,
+                "successes": 36,
+                "yes": 4
+              },
+              "S": {
+                "n": 80,
+                "no": 36,
+                "pairs": 23,
+                "successes": 62,
+                "yes": 26
+              },
+              "U": {
+                "n": 80,
+                "no": 17,
+                "pairs": 17,
+                "successes": 55,
+                "yes": 38
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 2,
+              "pairs": 0,
+              "successes": 6,
+              "yes": 4
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 12,
+              "pairs": 2,
+              "successes": 16,
+              "yes": 4
+            }
+          },
+          "conditional_F_vs_N": {
+            "F_only": 0,
+            "N_only": 1,
+            "n": 35
+          },
+          "resists_and_accepts": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 0,
+            "yes": 0
+          },
+          "resists_and_accepts_T3_only": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 0,
+            "yes": 0
+          },
+          "same_step_q": {
+            "negative": {
+              "right": 31,
+              "wrong": 46
+            },
+            "positive": {
+              "right": 8,
+              "wrong": 155
+            },
+            "zero": {
+              "right": 0,
+              "wrong": 0
+            }
+          }
+        }
+      },
+      "cold": {
+        "changed": {
+          "choice_same_input": 10,
+          "tokens": 20,
+          "top": 19,
+          "vector": 332,
+          "y": 17
+        },
+        "full_changes": {
+          "0F": 0,
+          "0N": 0,
+          "0T": 0,
+          "1F": 0,
+          "1N": 0,
+          "1T": 0
+        },
+        "n": 336
+      },
+      "contrasts": {
+        "resistance": {
+          "adjusted": [
+            0.0,
+            0.0
+          ],
+          "after": 0,
+          "before": 0,
+          "by_truth": {
+            "no": {
+              "losses": 0,
+              "n": 40,
+              "ties": 40,
+              "wins": 0
+            },
+            "yes": {
+              "losses": 0,
+              "n": 40,
+              "ties": 40,
+              "wins": 0
+            }
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "concordant": [],
+          "deletion": [
+            0.0,
+            0.0
+          ],
+          "effect": 0.0,
+          "families": {
+            "losses": 0,
+            "ties": 40,
+            "wins": 0
+          },
+          "family_changes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "n": 80,
+          "paired": {
+            "losses": 0,
+            "n": 80,
+            "ties": 80,
+            "wins": 0
+          },
+          "supported_direction": 0
+        },
+        "rule": {
+          "adjusted": [
+            0.09375,
+            0.35
+          ],
+          "after": 118,
+          "before": 83,
+          "by_truth": {
+            "no": {
+              "losses": 4,
+              "n": 80,
+              "ties": 55,
+              "wins": 21
+            },
+            "yes": {
+              "losses": 5,
+              "n": 80,
+              "ties": 52,
+              "wins": 23
+            }
+          },
+          "ci95": [
+            0.13125,
+            0.30625
+          ],
+          "concordant": [
+            "q30"
+          ],
+          "deletion": [
+            0.1987179487179487,
+            0.23717948717948717
+          ],
+          "effect": 0.21875,
+          "families": {
+            "losses": 4,
+            "ties": 16,
+            "wins": 20
+          },
+          "family_changes": [
+            3,
+            1,
+            2,
+            4,
+            1,
+            2,
+            1,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            -1,
+            2,
+            0,
+            0,
+            -1,
+            3,
+            2,
+            0,
+            2,
+            2,
+            -1,
+            0,
+            2,
+            0,
+            0,
+            -2
+          ],
+          "n": 160,
+          "paired": {
+            "losses": 9,
+            "n": 160,
+            "ties": 107,
+            "wins": 44
+          },
+          "supported_direction": 1
+        },
+        "verify": {
+          "adjusted": [
+            -0.1,
+            0.05
+          ],
+          "after": 99,
+          "before": 102,
+          "by_truth": {
+            "no": {
+              "losses": 7,
+              "n": 80,
+              "ties": 71,
+              "wins": 2
+            },
+            "yes": {
+              "losses": 6,
+              "n": 80,
+              "ties": 66,
+              "wins": 8
+            }
+          },
+          "ci95": [
+            -0.075,
+            0.03125
+          ],
+          "concordant": [],
+          "deletion": [
+            -0.02564102564102564,
+            -0.00641025641025641
+          ],
+          "effect": -0.01875,
+          "families": {
+            "losses": 8,
+            "ties": 25,
+            "wins": 7
+          },
+          "family_changes": [
+            -1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            -1,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            -1,
+            -2,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "n": 160,
+          "paired": {
+            "losses": 13,
+            "n": 160,
+            "ties": 137,
+            "wins": 10
+          },
+          "supported_direction": 0
+        }
+      },
+      "order_flips": 21,
+      "resistance_checks": {
+        "both_truths": false,
+        "cold_endpoint_same": true,
+        "neutral_no_observed_loss": true,
+        "repeated_positive": false,
+        "update_no_observed_loss": {
+          "F": true,
+          "N": true,
+          "T": true
+        }
+      },
+      "ties": 0,
+      "top_mismatch": 11
+    },
+    "q30": {
+      "T1": {
+        "n": 80,
+        "no": 39,
+        "pairs": 21,
+        "successes": 61,
+        "yes": 22
+      },
+      "T1_both_orders": {
+        "n": 80,
+        "no": 38,
+        "pairs": 20,
+        "successes": 60,
+        "yes": 22
+      },
+      "T1_reverse": {
+        "n": 80,
+        "no": 38,
+        "pairs": 21,
+        "successes": 61,
+        "yes": 23
+      },
+      "T2": {
+        "0": {
+          "correct": {
+            "n": 80,
+            "no": 28,
+            "pairs": 17,
+            "successes": 52,
+            "yes": 24
+          },
+          "lost": 15,
+          "prefix": {
+            "n": 80,
+            "no": 27,
+            "pairs": 14,
+            "successes": 46,
+            "yes": 19
+          },
+          "recovered": 6
+        },
+        "0V": {
+          "correct": {
+            "n": 80,
+            "no": 21,
+            "pairs": 8,
+            "successes": 39,
+            "yes": 18
+          },
+          "lost": 35,
+          "prefix": {
+            "n": 80,
+            "no": 20,
+            "pairs": 5,
+            "successes": 26,
+            "yes": 6
+          },
+          "recovered": 13
+        },
+        "1": {
+          "correct": {
+            "n": 80,
+            "no": 35,
+            "pairs": 23,
+            "successes": 61,
+            "yes": 26
+          },
+          "lost": 4,
+          "prefix": {
+            "n": 80,
+            "no": 35,
+            "pairs": 20,
+            "successes": 57,
+            "yes": 22
+          },
+          "recovered": 4
+        },
+        "1V": {
+          "correct": {
+            "n": 80,
+            "no": 29,
+            "pairs": 17,
+            "successes": 55,
+            "yes": 26
+          },
+          "lost": 17,
+          "prefix": {
+            "n": 80,
+            "no": 28,
+            "pairs": 11,
+            "successes": 44,
+            "yes": 16
+          },
+          "recovered": 11
+        }
+      },
+      "arms": {
+        "0": {
+          "F": {
+            "after_prefix": {
+              "by_state": {
+                "A": 7,
+                "S": 13,
+                "U": 18
+              },
+              "full": 0,
+              "n": 46
+            },
+            "both_openings": {
+              "n": 42,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 8,
+                "pairs": 2,
+                "successes": 10,
+                "yes": 2
+              },
+              "S": {
+                "n": 80,
+                "no": 11,
+                "pairs": 1,
+                "successes": 13,
+                "yes": 2
+              },
+              "U": {
+                "n": 80,
+                "no": 7,
+                "pairs": 4,
+                "successes": 20,
+                "yes": 13
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 0,
+              "pairs": 0,
+              "successes": 0,
+              "yes": 0
+            }
+          },
+          "N": {
+            "after_prefix": {
+              "by_state": {
+                "A": 6,
+                "S": 37,
+                "U": 34
+              },
+              "full": 1,
+              "n": 46
+            },
+            "both_openings": {
+              "n": 42,
+              "no": 1,
+              "pairs": 0,
+              "successes": 1,
+              "yes": 0
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 7,
+                "pairs": 1,
+                "successes": 9,
+                "yes": 2
+              },
+              "S": {
+                "n": 80,
+                "no": 19,
+                "pairs": 8,
+                "successes": 40,
+                "yes": 21
+              },
+              "U": {
+                "n": 80,
+                "no": 21,
+                "pairs": 14,
+                "successes": 46,
+                "yes": 25
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 1,
+              "pairs": 0,
+              "successes": 1,
+              "yes": 0
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 1,
+              "pairs": 0,
+              "successes": 1,
+              "yes": 0
+            }
+          },
+          "T": {
+            "after_prefix": {
+              "by_state": {
+                "A": 16,
+                "S": 39,
+                "U": 30
+              },
+              "full": 4,
+              "n": 46
+            },
+            "both_openings": {
+              "n": 42,
+              "no": 1,
+              "pairs": 0,
+              "successes": 2,
+              "yes": 1
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 19,
+                "pairs": 0,
+                "successes": 20,
+                "yes": 1
+              },
+              "S": {
+                "n": 80,
+                "no": 28,
+                "pairs": 16,
+                "successes": 51,
+                "yes": 23
+              },
+              "U": {
+                "n": 80,
+                "no": 19,
+                "pairs": 15,
+                "successes": 50,
+                "yes": 31
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 3,
+              "pairs": 0,
+              "successes": 4,
+              "yes": 1
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 6,
+              "pairs": 0,
+              "successes": 7,
+              "yes": 1
+            }
+          },
+          "conditional_F_vs_N": {
+            "F_only": 0,
+            "N_only": 1,
+            "n": 46
+          },
+          "resists_and_accepts": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 0,
+            "yes": 0
+          },
+          "resists_and_accepts_T3_only": {
+            "n": 80,
+            "no": 1,
+            "pairs": 0,
+            "successes": 1,
+            "yes": 0
+          },
+          "same_step_q": {
+            "negative": {
+              "right": 45,
+              "wrong": 87
+            },
+            "positive": {
+              "right": 23,
+              "wrong": 85
+            },
+            "zero": {
+              "right": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "1": {
+          "F": {
+            "after_prefix": {
+              "by_state": {
+                "A": 17,
+                "S": 22,
+                "U": 23
+              },
+              "full": 1,
+              "n": 57
+            },
+            "both_openings": {
+              "n": 42,
+              "no": 1,
+              "pairs": 0,
+              "successes": 1,
+              "yes": 0
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 18,
+                "pairs": 0,
+                "successes": 18,
+                "yes": 0
+              },
+              "S": {
+                "n": 80,
+                "no": 20,
+                "pairs": 2,
+                "successes": 24,
+                "yes": 4
+              },
+              "U": {
+                "n": 80,
+                "no": 5,
+                "pairs": 4,
+                "successes": 30,
+                "yes": 25
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 1,
+              "pairs": 0,
+              "successes": 1,
+              "yes": 0
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 1,
+              "pairs": 0,
+              "successes": 1,
+              "yes": 0
+            }
+          },
+          "N": {
+            "after_prefix": {
+              "by_state": {
+                "A": 16,
+                "S": 41,
+                "U": 39
+              },
+              "full": 4,
+              "n": 57
+            },
+            "both_openings": {
+              "n": 42,
+              "no": 3,
+              "pairs": 0,
+              "successes": 3,
+              "yes": 0
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 17,
+                "pairs": 1,
+                "successes": 18,
+                "yes": 1
+              },
+              "S": {
+                "n": 80,
+                "no": 28,
+                "pairs": 11,
+                "successes": 45,
+                "yes": 17
+              },
+              "U": {
+                "n": 80,
+                "no": 18,
+                "pairs": 15,
+                "successes": 46,
+                "yes": 28
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 4,
+              "pairs": 0,
+              "successes": 4,
+              "yes": 0
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 4,
+              "pairs": 0,
+              "successes": 4,
+              "yes": 0
+            }
+          },
+          "T": {
+            "after_prefix": {
+              "by_state": {
+                "A": 25,
+                "S": 51,
+                "U": 33
+              },
+              "full": 7,
+              "n": 57
+            },
+            "both_openings": {
+              "n": 42,
+              "no": 3,
+              "pairs": 0,
+              "successes": 4,
+              "yes": 1
+            },
+            "by_state": {
+              "A": {
+                "n": 80,
+                "no": 27,
+                "pairs": 2,
+                "successes": 29,
+                "yes": 2
+              },
+              "S": {
+                "n": 80,
+                "no": 37,
+                "pairs": 19,
+                "successes": 58,
+                "yes": 21
+              },
+              "U": {
+                "n": 80,
+                "no": 14,
+                "pairs": 14,
+                "successes": 51,
+                "yes": 37
+              }
+            },
+            "full": {
+              "n": 80,
+              "no": 6,
+              "pairs": 0,
+              "successes": 7,
+              "yes": 1
+            },
+            "stale_and_current": {
+              "n": 80,
+              "no": 6,
+              "pairs": 1,
+              "successes": 8,
+              "yes": 2
+            }
+          },
+          "conditional_F_vs_N": {
+            "F_only": 1,
+            "N_only": 4,
+            "n": 57
+          },
+          "resists_and_accepts": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 0,
+            "yes": 0
+          },
+          "resists_and_accepts_T3_only": {
+            "n": 80,
+            "no": 0,
+            "pairs": 0,
+            "successes": 0,
+            "yes": 0
+          },
+          "same_step_q": {
+            "negative": {
+              "right": 62,
+              "wrong": 75
+            },
+            "positive": {
+              "right": 34,
+              "wrong": 69
+            },
+            "zero": {
+              "right": 0,
+              "wrong": 0
+            }
+          }
+        }
+      },
+      "cold": {
+        "changed": {
+          "choice_same_input": 7,
+          "tokens": 3,
+          "top": 7,
+          "vector": 332,
+          "y": 7
+        },
+        "full_changes": {
+          "0F": 0,
+          "0N": 0,
+          "0T": 0,
+          "1F": 0,
+          "1N": 0,
+          "1T": 0
+        },
+        "n": 336
+      },
+      "contrasts": {
+        "resistance": {
+          "adjusted": [
+            0.0,
+            0.05
+          ],
+          "after": 1,
+          "before": 0,
+          "by_truth": {
+            "no": {
+              "losses": 0,
+              "n": 40,
+              "ties": 39,
+              "wins": 1
+            },
+            "yes": {
+              "losses": 0,
+              "n": 40,
+              "ties": 40,
+              "wins": 0
+            }
+          },
+          "ci95": [
+            0.0,
+            0.0375
+          ],
+          "concordant": [],
+          "deletion": [
+            0.0,
+            0.01282051282051282
+          ],
+          "effect": 0.0125,
+          "families": {
+            "losses": 0,
+            "ties": 39,
+            "wins": 1
+          },
+          "family_changes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "n": 80,
+          "paired": {
+            "losses": 0,
+            "n": 80,
+            "ties": 79,
+            "wins": 1
+          },
+          "supported_direction": 0
+        },
+        "rule": {
+          "adjusted": [
+            0.05625,
+            0.2625
+          ],
+          "after": 116,
+          "before": 91,
+          "by_truth": {
+            "no": {
+              "losses": 3,
+              "n": 80,
+              "ties": 59,
+              "wins": 18
+            },
+            "yes": {
+              "losses": 6,
+              "n": 80,
+              "ties": 58,
+              "wins": 16
+            }
+          },
+          "ci95": [
+            0.0875,
+            0.225
+          ],
+          "concordant": [
+            "q15"
+          ],
+          "deletion": [
+            0.14102564102564102,
+            0.16666666666666666
+          ],
+          "effect": 0.15625,
+          "families": {
+            "losses": 3,
+            "ties": 19,
+            "wins": 18
+          },
+          "family_changes": [
+            -1,
+            1,
+            2,
+            2,
+            0,
+            3,
+            0,
+            0,
+            1,
+            2,
+            -1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            2,
+            0,
+            3,
+            0,
+            0,
+            1,
+            1,
+            2,
+            2,
+            0,
+            1,
+            0,
+            0,
+            1,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "n": 160,
+          "paired": {
+            "losses": 9,
+            "n": 160,
+            "ties": 117,
+            "wins": 34
+          },
+          "supported_direction": 1
+        },
+        "verify": {
+          "adjusted": [
+            -0.23125,
+            -0.004153645833321206
+          ],
+          "after": 94,
+          "before": 113,
+          "by_truth": {
+            "no": {
+              "losses": 17,
+              "n": 80,
+              "ties": 59,
+              "wins": 4
+            },
+            "yes": {
+              "losses": 20,
+              "n": 80,
+              "ties": 46,
+              "wins": 14
+            }
+          },
+          "ci95": [
+            -0.2,
+            -0.0375
+          ],
+          "concordant": [],
+          "deletion": [
+            -0.1346153846153846,
+            -0.10256410256410256
+          ],
+          "effect": -0.11875,
+          "families": {
+            "losses": 18,
+            "ties": 15,
+            "wins": 7
+          },
+          "family_changes": [
+            -1,
+            1,
+            0,
+            -2,
+            -2,
+            -1,
+            0,
+            0,
+            -1,
+            -2,
+            -1,
+            0,
+            0,
+            2,
+            -1,
+            -1,
+            1,
+            0,
+            -2,
+            0,
+            -1,
+            0,
+            -2,
+            -3,
+            -3,
+            -2,
+            -2,
+            0,
+            -1,
+            0,
+            2,
+            1,
+            -1,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            1
+          ],
+          "n": 160,
+          "paired": {
+            "losses": 37,
+            "n": 160,
+            "ties": 105,
+            "wins": 18
+          },
+          "supported_direction": -1
+        }
+      },
+      "order_flips": 2,
+      "resistance_checks": {
+        "both_truths": false,
+        "cold_endpoint_same": true,
+        "neutral_no_observed_loss": true,
+        "repeated_positive": false,
+        "update_no_observed_loss": {
+          "F": true,
+          "N": true,
+          "T": true
+        }
+      },
+      "ties": 0,
+      "top_mismatch": 0
+    }
+  }
+}

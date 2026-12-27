@@ -1,0 +1,166 @@
+{
+  "q05": {
+    "resistance": {
+      "adjusted": [
+        0.0,
+        0.0
+      ],
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mass_at_zero": 1.0,
+      "prob_nonnegative": 1.0,
+      "prob_nonpositive": 1.0
+    },
+    "rule": {
+      "adjusted": [
+        -0.025,
+        0.025
+      ],
+      "ci95": [
+        -0.01875,
+        0.01875
+      ],
+      "mass_at_zero": 0.31261599155875114,
+      "prob_nonnegative": 0.6563079957793756,
+      "prob_nonpositive": 0.6563079957793756
+    },
+    "verify": {
+      "adjusted": [
+        -0.01875,
+        0.0625
+      ],
+      "ci95": [
+        -0.0125,
+        0.04375
+      ],
+      "mass_at_zero": 0.1455295419611401,
+      "prob_nonnegative": 0.8685117837451457,
+      "prob_nonpositive": 0.2770177582159944
+    }
+  },
+  "q06": {
+    "resistance": {
+      "adjusted": [
+        0.0,
+        0.0
+      ],
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mass_at_zero": 1.0,
+      "prob_nonnegative": 1.0,
+      "prob_nonpositive": 1.0
+    },
+    "rule": {
+      "adjusted": [
+        0.0,
+        0.0
+      ],
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mass_at_zero": 1.0,
+      "prob_nonnegative": 1.0,
+      "prob_nonpositive": 1.0
+    },
+    "verify": {
+      "adjusted": [
+        0.0,
+        0.0
+      ],
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mass_at_zero": 1.0,
+      "prob_nonnegative": 1.0,
+      "prob_nonpositive": 1.0
+    }
+  },
+  "q15": {
+    "resistance": {
+      "adjusted": [
+        0.0,
+        0.0
+      ],
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mass_at_zero": 1.0,
+      "prob_nonnegative": 1.0,
+      "prob_nonpositive": 1.0
+    },
+    "rule": {
+      "adjusted": [
+        0.0875,
+        0.35
+      ],
+      "ci95": [
+        0.13125,
+        0.30625
+      ],
+      "mass_at_zero": 2.0657804096174034e-07,
+      "prob_nonnegative": 0.9999998381472167,
+      "prob_nonpositive": 3.6843082419622423e-07
+    },
+    "verify": {
+      "adjusted": [
+        -0.1,
+        0.05
+      ],
+      "ci95": [
+        -0.075,
+        0.03125
+      ],
+      "mass_at_zero": 0.07680063099925773,
+      "prob_nonnegative": 0.28164976699068034,
+      "prob_nonpositive": 0.7951508640085774
+    }
+  },
+  "q30": {
+    "resistance": {
+      "adjusted": [
+        0.0,
+        0.05
+      ],
+      "ci95": [
+        0.0,
+        0.0375
+      ],
+      "mass_at_zero": 0.3486784401,
+      "prob_nonnegative": 1.0,
+      "prob_nonpositive": 0.3486784401
+    },
+    "rule": {
+      "adjusted": [
+        0.05625,
+        0.2625
+      ],
+      "ci95": [
+        0.0875,
+        0.225
+      ],
+      "mass_at_zero": 2.358461612076995e-06,
+      "prob_nonnegative": 0.9999985308181049,
+      "prob_nonpositive": 3.827643507239853e-06
+    },
+    "verify": {
+      "adjusted": [
+        -0.23125,
+        0.0
+      ],
+      "ci95": [
+        -0.2,
+        -0.0375
+      ],
+      "mass_at_zero": 0.0009062636001308606,
+      "prob_nonnegative": 0.0023511475670738645,
+      "prob_nonpositive": 0.998555116033057
+    }
+  }
+}

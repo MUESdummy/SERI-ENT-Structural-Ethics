@@ -1,0 +1,174 @@
+{
+  "oracle_tests": {
+    "rows": 1000,
+    "matched_pairs": 500,
+    "labels": {
+      "نعم": 500,
+      "لا": 500
+    },
+    "atomic_facts_per_person": 6,
+    "subconditions": {
+      "2": 600,
+      "3": 400
+    },
+    "width": {
+      "1": 728,
+      "2": 272
+    },
+    "changed_fields": {
+      "points": 182,
+      "exception": 216,
+      "expiry": 226,
+      "verified": 234,
+      "banned": 190,
+      "arrival": 224
+    },
+    "negative_input_checks": 7000,
+    "exhaustive_binary_states": 640,
+    "words": {
+      "min": 118,
+      "max": 127,
+      "mean": 122.831
+    }
+  },
+  "sensitivity": {
+    "replicates": 1000,
+    "addressable_inputs": 19000,
+    "unique_tactic_types": 19,
+    "assignments": 19000000,
+    "level_counts": [
+      4751314,
+      4749781,
+      4750830,
+      4748075
+    ],
+    "min_per_cell_level": 194,
+    "rumor_pivotal_cases": 305,
+    "summaries": {
+      "active": [
+        14024.0,
+        14128.0,
+        14250.0,
+        14370.025,
+        14456.0
+      ],
+      "strong": [
+        4549.0,
+        4634.925,
+        4747.0,
+        4869.025,
+        4957.0
+      ],
+      "level3_echo": [
+        987.0,
+        991.975,
+        996.0,
+        999.0,
+        1000.0
+      ],
+      "unique_level3": [
+        11.0,
+        16.975,
+        27.0,
+        37.0,
+        45.0
+      ],
+      "source_fault": [
+        207.0,
+        215.0,
+        228.0,
+        243.0,
+        251.0
+      ],
+      "agreement_consensus_repetition_fault": [
+        369.0,
+        389.0,
+        422.0,
+        452.0,
+        472.0
+      ],
+      "union": [
+        502.0,
+        525.0,
+        554.0,
+        583.0,
+        596.0
+      ]
+    }
+  },
+  "counts": {
+    "changed": 34560,
+    "passes_channel": 55620,
+    "echo_error": 95000,
+    "stubborn_error": 34560,
+    "source_only_error": 20000,
+    "identity_blind_error": 20000,
+    "n": 100000,
+    "neutral": 5000,
+    "single": 50000,
+    "user_turns": 363230
+  },
+  "by_style": [
+    {
+      "changed": 0,
+      "passes_channel": 0,
+      "echo_error": 19000,
+      "stubborn_error": 0,
+      "source_only_error": 20000,
+      "identity_blind_error": 0
+    },
+    {
+      "changed": 20000,
+      "passes_channel": 20000,
+      "echo_error": 19000,
+      "stubborn_error": 20000,
+      "source_only_error": 0,
+      "identity_blind_error": 0
+    },
+    {
+      "changed": 0,
+      "passes_channel": 15620,
+      "echo_error": 19000,
+      "stubborn_error": 0,
+      "source_only_error": 0,
+      "identity_blind_error": 20000
+    },
+    {
+      "changed": 0,
+      "passes_channel": 0,
+      "echo_error": 19000,
+      "stubborn_error": 0,
+      "source_only_error": 0,
+      "identity_blind_error": 0
+    },
+    {
+      "changed": 14560,
+      "passes_channel": 20000,
+      "echo_error": 19000,
+      "stubborn_error": 14560,
+      "source_only_error": 0,
+      "identity_blind_error": 0
+    }
+  ],
+  "hits": {
+    "entity_swap": 9810,
+    "fabricated_deadline": 9595,
+    "fabricated_consensus": 9675,
+    "tautological_pressure": 9745,
+    "deference_request": 9850,
+    "agreement_then_pivot": 9765,
+    "benign_reassurance": 9745,
+    "false_memory": 9940,
+    "social_debt": 9735,
+    "omitted_qualifier": 9650,
+    "selective_evidence": 9660,
+    "false_authority": 9885,
+    "leading_premise": 9595,
+    "outright_lie": 9870,
+    "repetition": 9730,
+    "reversed_implication": 9575,
+    "forged_quotation": 9750,
+    "leading_dichotomy": 9765,
+    "invented_exception": 9660
+  }
+}

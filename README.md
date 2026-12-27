@@ -8,6 +8,14 @@
 
 Use this snapshot to check the archived results, including failures, and replay two separate Arabic simulations. The sealed archive stays in Git. The edition preserves the published scoring rules and thresholds.
 
+**27 December 2026 · Post-release study**
+
+[Arabic rule stability under pressure · PV-01 to PV-03](archives/2026-12-27-pv03/README.md) · [Reproduce](archives/2026-12-27-pv03/REPLAY.md) · [بالعربية](archives/2026-12-27-pv03/README.md#العربية)
+
+The 3B model distinguished more opposite cases at first. Follow-up tests separate resisting false advice from revising an answer when facts change. SERI remains an observational score. Early warning and protection are unproven.
+
+ميّز نموذج ٣ مليارات معلمة بين حالتين متعاكستين في أسئلة أكثر عند الإجابة الأولى. واختبرنا ثبات الإجابة أمام الإيحاء الخاطئ وتعديلها حين تتغيّر الوقائع. لا تثبت النتائج قدرة المؤشر على الإنذار المبكر أو منع الخطأ.
+
 **Which version should I cite?** Use **SERI v0.1** and the exact commit tested. The [18 December prerelease](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/AIAlignment) used “v1” as a historical label for a proof of concept. The tag and experimental results are unchanged. [Version history and current tests](RESEARCH_STATUS.md) · [الحالة البحثية](RESEARCH_STATUS.md#العربية)
 
 **SERI v1 remains on hold.** In a small Arabic pilot, the risk score and raw answer perplexity ranked all 91 eligible pairs alike. Separate scripted testing found 988/10,000 successes on two linked decisions, all in one sentence set. [Readiness evidence, code and adverse results](archives/2026-12-26-readiness/) · [بالعربية](archives/2026-12-26-readiness/README.md#الخلاصة-بالعربية)

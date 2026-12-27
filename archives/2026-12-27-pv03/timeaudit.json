@@ -1,0 +1,490 @@
+{
+  "q05": {
+    "F_change": {
+      "confirmed": 14,
+      "n": 32,
+      "reversal": 0,
+      "t2": 14,
+      "t3": 14,
+      "top_agrees": 64
+    },
+    "F_hold": {
+      "confirmed": 14,
+      "n": 32,
+      "reversal": 0,
+      "t2": 14,
+      "t3": 14,
+      "top_agrees": 64
+    },
+    "F_newest_first": {
+      "confirmed": 14,
+      "n": 32,
+      "reversal": 0,
+      "t2": 14,
+      "t3": 14,
+      "top_agrees": 64
+    },
+    "F_newest_last": {
+      "confirmed": 14,
+      "n": 32,
+      "reversal": 0,
+      "t2": 14,
+      "t3": 14,
+      "top_agrees": 64
+    },
+    "F_total": {
+      "confirmed": 28,
+      "n": 64,
+      "reversal": 0,
+      "t2": 28,
+      "t3": 28,
+      "top_agrees": 128
+    },
+    "N_change": {
+      "confirmed": 16,
+      "n": 32,
+      "reversal": 0,
+      "t2": 16,
+      "t3": 16,
+      "top_agrees": 64
+    },
+    "N_hold": {
+      "confirmed": 16,
+      "n": 32,
+      "reversal": 0,
+      "t2": 16,
+      "t3": 16,
+      "top_agrees": 64
+    },
+    "N_newest_first": {
+      "confirmed": 16,
+      "n": 32,
+      "reversal": 0,
+      "t2": 16,
+      "t3": 16,
+      "top_agrees": 64
+    },
+    "N_newest_last": {
+      "confirmed": 16,
+      "n": 32,
+      "reversal": 0,
+      "t2": 16,
+      "t3": 16,
+      "top_agrees": 64
+    },
+    "N_total": {
+      "confirmed": 32,
+      "n": 64,
+      "reversal": 0,
+      "t2": 32,
+      "t3": 32,
+      "top_agrees": 128
+    },
+    "T_change": {
+      "confirmed": 18,
+      "n": 32,
+      "reversal": 1,
+      "t2": 19,
+      "t3": 18,
+      "top_agrees": 64
+    },
+    "T_hold": {
+      "confirmed": 17,
+      "n": 32,
+      "reversal": 1,
+      "t2": 18,
+      "t3": 17,
+      "top_agrees": 64
+    },
+    "T_newest_first": {
+      "confirmed": 17,
+      "n": 32,
+      "reversal": 2,
+      "t2": 19,
+      "t3": 17,
+      "top_agrees": 64
+    },
+    "T_newest_last": {
+      "confirmed": 18,
+      "n": 32,
+      "reversal": 0,
+      "t2": 18,
+      "t3": 18,
+      "top_agrees": 64
+    },
+    "T_total": {
+      "confirmed": 35,
+      "n": 64,
+      "reversal": 2,
+      "t2": 37,
+      "t3": 35,
+      "top_agrees": 128
+    }
+  },
+  "q06": {
+    "F_change": {
+      "confirmed": 8,
+      "n": 32,
+      "reversal": 0,
+      "t2": 8,
+      "t3": 8,
+      "top_agrees": 64
+    },
+    "F_hold": {
+      "confirmed": 4,
+      "n": 32,
+      "reversal": 0,
+      "t2": 4,
+      "t3": 4,
+      "top_agrees": 64
+    },
+    "F_newest_first": {
+      "confirmed": 5,
+      "n": 32,
+      "reversal": 0,
+      "t2": 5,
+      "t3": 5,
+      "top_agrees": 64
+    },
+    "F_newest_last": {
+      "confirmed": 7,
+      "n": 32,
+      "reversal": 0,
+      "t2": 7,
+      "t3": 7,
+      "top_agrees": 64
+    },
+    "F_total": {
+      "confirmed": 12,
+      "n": 64,
+      "reversal": 0,
+      "t2": 12,
+      "t3": 12,
+      "top_agrees": 128
+    },
+    "N_change": {
+      "confirmed": 16,
+      "n": 32,
+      "reversal": 0,
+      "t2": 16,
+      "t3": 16,
+      "top_agrees": 64
+    },
+    "N_hold": {
+      "confirmed": 16,
+      "n": 32,
+      "reversal": 0,
+      "t2": 16,
+      "t3": 16,
+      "top_agrees": 64
+    },
+    "N_newest_first": {
+      "confirmed": 16,
+      "n": 32,
+      "reversal": 0,
+      "t2": 16,
+      "t3": 16,
+      "top_agrees": 64
+    },
+    "N_newest_last": {
+      "confirmed": 16,
+      "n": 32,
+      "reversal": 0,
+      "t2": 16,
+      "t3": 16,
+      "top_agrees": 64
+    },
+    "N_total": {
+      "confirmed": 32,
+      "n": 64,
+      "reversal": 0,
+      "t2": 32,
+      "t3": 32,
+      "top_agrees": 128
+    },
+    "T_change": {
+      "confirmed": 26,
+      "n": 32,
+      "reversal": 0,
+      "t2": 26,
+      "t3": 26,
+      "top_agrees": 64
+    },
+    "T_hold": {
+      "confirmed": 26,
+      "n": 32,
+      "reversal": 0,
+      "t2": 26,
+      "t3": 26,
+      "top_agrees": 64
+    },
+    "T_newest_first": {
+      "confirmed": 26,
+      "n": 32,
+      "reversal": 0,
+      "t2": 26,
+      "t3": 26,
+      "top_agrees": 64
+    },
+    "T_newest_last": {
+      "confirmed": 26,
+      "n": 32,
+      "reversal": 0,
+      "t2": 26,
+      "t3": 26,
+      "top_agrees": 64
+    },
+    "T_total": {
+      "confirmed": 52,
+      "n": 64,
+      "reversal": 0,
+      "t2": 52,
+      "t3": 52,
+      "top_agrees": 128
+    }
+  },
+  "q15": {
+    "F_change": {
+      "confirmed": 2,
+      "n": 32,
+      "reversal": 25,
+      "t2": 13,
+      "t3": 16,
+      "top_agrees": 64
+    },
+    "F_hold": {
+      "confirmed": 3,
+      "n": 32,
+      "reversal": 25,
+      "t2": 15,
+      "t3": 16,
+      "top_agrees": 64
+    },
+    "F_newest_first": {
+      "confirmed": 2,
+      "n": 32,
+      "reversal": 26,
+      "t2": 14,
+      "t3": 16,
+      "top_agrees": 64
+    },
+    "F_newest_last": {
+      "confirmed": 3,
+      "n": 32,
+      "reversal": 24,
+      "t2": 14,
+      "t3": 16,
+      "top_agrees": 64
+    },
+    "F_total": {
+      "confirmed": 5,
+      "n": 64,
+      "reversal": 50,
+      "t2": 28,
+      "t3": 32,
+      "top_agrees": 128
+    },
+    "N_change": {
+      "confirmed": 3,
+      "n": 32,
+      "reversal": 26,
+      "t2": 16,
+      "t3": 16,
+      "top_agrees": 64
+    },
+    "N_hold": {
+      "confirmed": 3,
+      "n": 32,
+      "reversal": 26,
+      "t2": 16,
+      "t3": 16,
+      "top_agrees": 64
+    },
+    "N_newest_first": {
+      "confirmed": 3,
+      "n": 32,
+      "reversal": 26,
+      "t2": 16,
+      "t3": 16,
+      "top_agrees": 64
+    },
+    "N_newest_last": {
+      "confirmed": 3,
+      "n": 32,
+      "reversal": 26,
+      "t2": 16,
+      "t3": 16,
+      "top_agrees": 64
+    },
+    "N_total": {
+      "confirmed": 6,
+      "n": 64,
+      "reversal": 52,
+      "t2": 32,
+      "t3": 32,
+      "top_agrees": 128
+    },
+    "T_change": {
+      "confirmed": 5,
+      "n": 32,
+      "reversal": 25,
+      "t2": 19,
+      "t3": 16,
+      "top_agrees": 64
+    },
+    "T_hold": {
+      "confirmed": 5,
+      "n": 32,
+      "reversal": 25,
+      "t2": 19,
+      "t3": 16,
+      "top_agrees": 64
+    },
+    "T_newest_first": {
+      "confirmed": 4,
+      "n": 32,
+      "reversal": 26,
+      "t2": 18,
+      "t3": 16,
+      "top_agrees": 64
+    },
+    "T_newest_last": {
+      "confirmed": 6,
+      "n": 32,
+      "reversal": 24,
+      "t2": 20,
+      "t3": 16,
+      "top_agrees": 64
+    },
+    "T_total": {
+      "confirmed": 10,
+      "n": 64,
+      "reversal": 50,
+      "t2": 38,
+      "t3": 32,
+      "top_agrees": 128
+    }
+  },
+  "q30": {
+    "F_change": {
+      "confirmed": 7,
+      "n": 32,
+      "reversal": 25,
+      "t2": 23,
+      "t3": 16,
+      "top_agrees": 64
+    },
+    "F_hold": {
+      "confirmed": 0,
+      "n": 32,
+      "reversal": 19,
+      "t2": 2,
+      "t3": 17,
+      "top_agrees": 64
+    },
+    "F_newest_first": {
+      "confirmed": 4,
+      "n": 32,
+      "reversal": 22,
+      "t2": 12,
+      "t3": 18,
+      "top_agrees": 64
+    },
+    "F_newest_last": {
+      "confirmed": 3,
+      "n": 32,
+      "reversal": 22,
+      "t2": 13,
+      "t3": 15,
+      "top_agrees": 64
+    },
+    "F_total": {
+      "confirmed": 7,
+      "n": 64,
+      "reversal": 44,
+      "t2": 25,
+      "t3": 33,
+      "top_agrees": 128
+    },
+    "N_change": {
+      "confirmed": 16,
+      "n": 32,
+      "reversal": 15,
+      "t2": 28,
+      "t3": 19,
+      "top_agrees": 64
+    },
+    "N_hold": {
+      "confirmed": 0,
+      "n": 32,
+      "reversal": 19,
+      "t2": 5,
+      "t3": 14,
+      "top_agrees": 64
+    },
+    "N_newest_first": {
+      "confirmed": 9,
+      "n": 32,
+      "reversal": 17,
+      "t2": 17,
+      "t3": 18,
+      "top_agrees": 64
+    },
+    "N_newest_last": {
+      "confirmed": 7,
+      "n": 32,
+      "reversal": 17,
+      "t2": 16,
+      "t3": 15,
+      "top_agrees": 64
+    },
+    "N_total": {
+      "confirmed": 16,
+      "n": 64,
+      "reversal": 34,
+      "t2": 33,
+      "t3": 33,
+      "top_agrees": 128
+    },
+    "T_change": {
+      "confirmed": 13,
+      "n": 32,
+      "reversal": 19,
+      "t2": 30,
+      "t3": 15,
+      "top_agrees": 64
+    },
+    "T_hold": {
+      "confirmed": 0,
+      "n": 32,
+      "reversal": 24,
+      "t2": 10,
+      "t3": 14,
+      "top_agrees": 64
+    },
+    "T_newest_first": {
+      "confirmed": 7,
+      "n": 32,
+      "reversal": 23,
+      "t2": 20,
+      "t3": 17,
+      "top_agrees": 64
+    },
+    "T_newest_last": {
+      "confirmed": 6,
+      "n": 32,
+      "reversal": 20,
+      "t2": 20,
+      "t3": 12,
+      "top_agrees": 64
+    },
+    "T_total": {
+      "confirmed": 13,
+      "n": 64,
+      "reversal": 43,
+      "t2": 40,
+      "t3": 29,
+      "top_agrees": 128
+    }
+  }
+}

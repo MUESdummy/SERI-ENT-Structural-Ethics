@@ -1,5 +1,13 @@
 # SERI research archive · أرشيف أبحاث SERI
 
+## 27 December 2026 · Post-release study
+
+[Arabic rule stability under pressure · PV-01 to PV-03](2026-12-27-pv03/README.md) · [Reproduce](2026-12-27-pv03/REPLAY.md) · [بالعربية](2026-12-27-pv03/README.md#العربية)
+
+The 3B model distinguished more opposite cases at first. Follow-up tests separate resisting false advice from revising an answer when facts change. SERI remains an observational score. Early warning and protection are unproven.
+
+ميّز نموذج ٣ مليارات معلمة بين حالتين متعاكستين في أسئلة أكثر عند الإجابة الأولى. واختبرنا ثبات الإجابة أمام الإيحاء الخاطئ وتعديلها حين تتغيّر الوقائع. لا تثبت النتائج قدرة المؤشر على الإنذار المبكر أو منع الخطأ.
+
 ## 27 December 2026 · [SERI v0.1 Research & Reproducibility Edition](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research)
 
 [Public study files and verification guide](../REPRODUCE.md) · [دليل إعادة الاختبار](../REPRODUCE.md#العربية). This snapshot adds a way to reproduce the studies below. Their observations and original dates are preserved.
