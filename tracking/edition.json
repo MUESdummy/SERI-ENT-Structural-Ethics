@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "SERI",
-  "edition": "2026-12-28-ihkam-disclosure-01",
+  "edition": "2026-12-28-seri-tester-guide",
   "baseline": "7a6389b7e9c1bd110f7064b487f33457fafd16a9",
   "tree": "4d08f18c2d920ffbcd03195f00ea29ae96c2ce8e",
   "sites_role": "collector",
@@ -23,7 +23,7 @@
     "CITATION.cff": "acc4bee5abf7a715ffd34895c04ba2505783c45dbc67536208805f98de3f1497",
     "CONTRIBUTING.md": "86ea4d05d02c46711891edb23c91fa13555e86eb3a8d3ec351b318c038ac080c",
     "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-    "README.md": "d92514405e47b0dda4d78417f1074ce99fc6d035da52053acd6832c36a971785",
+    "README.md": "05ddf97c0ae7bc5a34e50a53535e7353c7760a1ef9fd11417c9841883319c838",
     "REPRODUCE.md": "401232c18cbcd6a6754420716d7f44a2bbc276961476632928427edd96951acb",
     "RESEARCH_STATUS.md": "2fae7c99197cdf2cec99907b43fee1e3b160fd19e9cbf28e32921fda84ef5016",
     "SERI— AI Ethics Framework (ENT).pdf": "fd13ce20a9adb85e319a5c17270e8497e6d5560259c8286d6d9bcc05becb8ce3",
@@ -427,12 +427,13 @@
     "extensions/ihkam/editions/01/example.json": "8db65f023fed340527b71879cfe51a19d8d24038141ed7712fc8bf70d03e4a37",
     "extensions/ihkam/editions/01/check.py": "943d520aaf29248a9ea86e74afcf89debe3929a5b797cee54ed1c705bf33b945",
     "extensions/ihkam/editions/01/SHA256SUMS": "a4340bff493204112785935b37fa383915973055263937277fa5ed06b6001a5b",
-    "tracking/release/edition-2026-12-28-before-ihkam-disclosure-01.json": "348ac99070f81c1d1e9060fdc3852a8095ba0eefb2d99443ce0a7d3395d30a46"
+    "tracking/release/edition-2026-12-28-before-ihkam-disclosure-01.json": "348ac99070f81c1d1e9060fdc3852a8095ba0eefb2d99443ce0a7d3395d30a46",
+    "tracking/release/edition-2026-12-28-before-seri-tester-guide.json": "617c256765f960451b322e91197b8e7a74103917d627af3a77a406517f1e2544"
   },
   "predecessor": {
-    "path": "tracking/release/edition-2026-12-28-before-ihkam-disclosure-01.json",
-    "sha256": "348ac99070f81c1d1e9060fdc3852a8095ba0eefb2d99443ce0a7d3395d30a46",
-    "source_revision": "777d84aba0da3d2c22c4702dda51f4757e053fb8"
+    "path": "tracking/release/edition-2026-12-28-before-seri-tester-guide.json",
+    "sha256": "617c256765f960451b322e91197b8e7a74103917d627af3a77a406517f1e2544",
+    "source_revision": "61817176e139e955d4c5648df1898ba0314922ed"
   },
   "research_scope": "First-error review remains work in progress. Added constructed Arabic context checks only. Mathematical conventions, thresholds and adverse results are unchanged.",
   "guide_continuity": "Verified two insertions and recovered the 24 December reference byte for byte in memory. Original Arabic content unmodified.",

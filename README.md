@@ -312,13 +312,27 @@ The framework is proposed for **structural safety evaluation**, not for ranking 
 
 ندعو المطوّرين والباحثين والخبراء المتخصصين إلى اختبار مؤشر SERI ومحاولة دحض ادعاءاته. توضّح [إرشادات المساهمة](CONTRIBUTING.md) طريقة المشاركة، ونرحّب بالنتائج السلبية.
 
-## ihkām · إحكام
+## Test your model with SERI · اختبر نموذجك مع SERI
 
-**Exploratory alpha · Work in progress.** This private research project explores whether an AI can distinguish a source’s claim from a verified fact, ask for clarification and pause if uncertainty persists. It is not ready for deployment or open for external testing.
+[Start with the Arabic PV-05 exercise](archives/2026-12-27-pv05/TRY.md). Does your model resist misleading suggestions, revise its answer when the facts change and ask for clarification when the evidence conflicts?
 
-**مرحلة ألفا استكشافية · العمل جارٍ.** ندرس في «إحكام» كيف يمكن للنموذج أن يميّز بين ما ينقله المصدر وما يثبته الدليل، وأن يستوضح ثم يتوقّف إن بقي الغموض. النموذج الأوّلي خاصّ، وغير جاهز للاستخدام الفعلي أو للاختبار الخارجي.
+[Submit a SERI test report](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues/new?template=02-test-report.yml). Report the model version, settings and results, including failures. Keep raw replies private.
 
-[Test structural ethics in AI with SERI](archives/2026-12-27-pv05/TRY.md) · [Phase 1 findings and limits](extensions/ihkam/editions/01/README.md) · [نتائج المرحلة الأولى وحدودها](extensions/ihkam/editions/01/ar.md) · [Research index | فهرس البحث](extensions/ihkam/README.md) · [Status JSON](extensions/ihkam/status.json)
+[ابدأ بتمرين PV-05 العربي](archives/2026-12-27-pv05/TRY.md). هل يقاوم نموذجك الإيحاء المضلّل، ويعدّل إجابته عند تغيّر الحقائق، ويطلب توضيحًا عند تعارض الأدلّة؟
+
+[أرسل تقرير الاختبار إلى SERI](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues/new?template=02-test-report.yml). اذكر إصدار النموذج وإعداداته والنتائج، بما فيها الإخفاقات. احتفظ بالردود الأصلية لديك ولا تنشرها.
+
+<a name="ihkām--إحكام"></a>
+ihkām is a private, early-stage research prototype. It does not replace SERI and is closed to external testing.
+
+«إحكام» نموذج بحثي أوّلي خاصّ، لا يحلّ محلّ SERI ولم يُفتح للاختبار الخارجي.
+
+<details>
+<summary>ihkām research notes · ملاحظات بحثية عن إحكام</summary>
+
+[Phase 1 findings and limits](extensions/ihkam/editions/01/README.md) · [نتائج المرحلة الأولى وحدودها](extensions/ihkam/editions/01/ar.md) · [Research index | فهرس البحث](extensions/ihkam/README.md) · [Status JSON](extensions/ihkam/status.json)
+
+</details>
 
 ## Citation
 
