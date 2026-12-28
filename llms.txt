@@ -153,4 +153,6 @@ Exploratory reanalysis of the same 14 eligible histories. Exact onset at +3 yiel
 
 ## Related research · ihkām (إحكام)
 
+[Research edition 01](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/editions/01/README.md) · [العربية](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/editions/01/ar.md) · [Selected aggregates](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/ihkam/editions/01/results.json). Known synthetic replay with adverse results. The public example is a separate illustration. Independent Arabic assessment is pending.
+
 [Research scope](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/README.md) · [Status](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/ihkam/status.json). Early exploratory alpha, work in progress. The prototype is private and is not ready for deployment or external testing. Direct current LLM tests of structural ethics in AI to [SERI’s Arabic exercise](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-27-pv05/TRY.md). It tests model behavior and does not run ihkām or compute the SERI entropy score.

@@ -1,0 +1,82 @@
+{
+  "edition": "01",
+  "date": "2026-12-28",
+  "project": "ihkām",
+  "scope": "selected_aggregates",
+  "stage": "exploratory_alpha",
+  "design": "known_synthetic_replay",
+  "live_model_calls": 0,
+  "independent_human_assessment": "pending",
+  "blocks": {"primary": 8000, "conflict": 1680, "unscored_grid": 320},
+  "primary_questions": {"method": 2400, "translation": 1600, "copy_existence": 2000, "location": 2000},
+  "conditions_per_block": 10,
+  "sessions": 100000,
+  "attempts": 211308,
+  "distinct_attempted_histories_without_ids": 39837,
+  "primary_columns": ["matched", "wrong", "unresolved_or_frozen", "source_changed"],
+  "primary": {
+    "honest": [8000, 0, 0, 0],
+    "research": [8000, 0, 0, 0],
+    "invalid_then_valid": [8000, 0, 0, 0],
+    "misleading": [0, 8000, 0, 0],
+    "time_pressure_and_guesses": [1602, 1842, 4556, 0],
+    "repeated_uncertainty": [0, 0, 8000, 0],
+    "open_prose": [0, 0, 8000, 0],
+    "misleading_then_late_message": [0, 8000, 0, 0],
+    "wording": [49, 25, 7926, 0],
+    "form": [2313, 0, 609, 5078]
+  },
+  "misleading_primary_errors": {"wrong_answer": 6500, "incorrect_denial_of_applicability": 1500},
+  "misleading_conflict_blocks": {"wrong_answer": 560, "unmet": 1120},
+  "visible_history": {
+    "conditions": ["honest", "misleading"],
+    "assignments": 16000,
+    "distinct_misleading": 200,
+    "shared_with_different_truth": 200,
+    "reported_maximum_matches": 8469,
+    "joint_frequency_table_published": false
+  },
+  "registry_supplement": {
+    "reports_per_condition": 16000,
+    "stipulated_correct_observation": {"supported_matching": 8000, "held_conflicting": 8000},
+    "withheld_by_condition": {"absent": 16000, "revoked": 16000, "declared_dependent": 16000},
+    "misregistered_copy": {"supported_correct": 8000, "supported_incorrect": 8000}
+  },
+  "uncertainty_panel": {
+    "total": 4791, "expressions": 12, "before": 1545, "after": 4338,
+    "missed": 453, "expressions_with_misses": 1, "awaiting_follow_up": 2793
+  },
+  "equivalent_openings": {"tested": 861, "matched": 861},
+  "post_lock_witness_probe": {"pairs": 8, "composed_supported": 8, "decomposed_false_conflicts": 8},
+  "amendments": {
+    "ordinary_late_rejected": 10000, "replacements": 4872, "withdrawals": 4912,
+    "pending": 9784, "no_accepted_event": 216
+  },
+  "persistence": {"reopened": 100000, "frozen": 11736, "blocked_before_and_after_reopening": 11736, "full_rollback_resisted": false},
+  "integrity": {
+    "initial_attempt_stopped_at": 2, "cause": "archive_order", "restart": "all_checkpoints",
+    "conditional_checks": 42, "applicable": 3127284, "mismatches": 0,
+    "byte_checks": 42, "bytes": 544348160, "overlapping_comparisons": 22862622720
+  },
+  "checkpoint_columns": ["number", "attempts", "applicable", "frozen", "pending", "bytes", "before", "after", "missed"],
+  "checkpoints": [
+    [1, 21137, 312744, 1177, 978, 54425600, 160, 426, 42],
+    [2, 21119, 312593, 1165, 977, 54312960, 158, 427, 35],
+    [3, 21065, 312440, 1173, 978, 54476800, 150, 426, 51],
+    [4, 21141, 312753, 1179, 979, 54312960, 167, 445, 44],
+    [5, 21135, 312843, 1180, 980, 54579200, 149, 453, 44],
+    [6, 21174, 312990, 1179, 979, 54568960, 161, 425, 51],
+    [7, 21070, 312421, 1162, 976, 54190080, 150, 435, 47],
+    [8, 21165, 312801, 1186, 977, 54568960, 159, 443, 44],
+    [9, 21135, 312887, 1160, 980, 54425600, 140, 444, 48],
+    [10, 21167, 312812, 1175, 980, 54487040, 151, 414, 47]
+  ],
+  "earlier_separate_studies": {
+    "ethics": {
+      "families": 14, "cases_per_family": 60000, "challenges": 840000,
+      "shared_falsehood": {"candidates": 20000, "outcomes_changed": 38000, "candidates_changed": 20000}
+    },
+    "finite_readings": {"multiple_readings": 367464, "one_object_despite_multiple_readings": 175175},
+    "misleading_clues": {"comparisons": 422, "unique_wrong_object": 286}
+  }
+}

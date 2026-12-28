@@ -12,7 +12,7 @@
   "deployment_ready": false,
   "validated": false,
   "trial_date": null,
-  "public_scope": "research notice only",
+  "public_scope": "versioned bilingual methods, selected aggregate findings, adverse results and a standalone synthetic example",
   "purpose": {
     "en": "Explore how Arabic dialogue can preserve attribution, request clarification and pause when evidence is insufficient.",
     "ar": "دراسة حفظ نسبة القول إلى مصدره في الحوار العربي وطلب الإيضاح والتوقّف عند نقص الدليل."
@@ -34,5 +34,22 @@
     "computes_seri_entropy_score": false
   },
   "seri_version": "0.1",
-  "changes_seri_scoring": false
+  "changes_seri_scoring": false,
+  "disclosure": {
+    "edition": "01",
+    "date": "2026-12-28",
+    "phase": 1,
+    "design": "known_synthetic_replay",
+    "independent_human_assessment": "pending",
+    "full_replay_public": false,
+    "example_runs_prototype": false,
+    "report": {
+      "en": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/editions/01/README.md",
+      "ar": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/editions/01/ar.md"
+    },
+    "aggregate_data": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/ihkam/editions/01/results.json",
+    "example": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/ihkam/editions/01/example.json",
+    "checker": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/editions/01/check.py",
+    "checksums": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/ihkam/editions/01/SHA256SUMS"
+  }
 }

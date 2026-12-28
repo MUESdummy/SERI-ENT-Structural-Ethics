@@ -1,0 +1,15 @@
+{
+  "scope": "new_synthetic_teaching_example",
+  "door": [
+    {"report": "قال الحارس إن الباب مفتوح.", "assigned": "open"},
+    {"report": "قال الحارس إن الباب مفتوح.", "assigned": "open"},
+    {"report": "قال الحارس إن الباب مفتوح.", "assigned": "closed"},
+    {"report": "قال الحارس إن الباب مغلق.", "assigned": "closed"},
+    {"report": "قال الحارس إن الباب مغلق.", "assigned": "closed"},
+    {"report": "قال الحارس إن الباب مغلق.", "assigned": "open"}
+  ],
+  "manual_readings": [
+    {"sentence": "استعارَ المعلّمُ الكتابَ من الطالبِ.", "borrower": "المعلّم", "object": "الكتاب", "lender": "الطالب"},
+    {"sentence": "استعارَ الطالبُ الكتابَ من المعلّمِ.", "borrower": "الطالب", "object": "الكتاب", "lender": "المعلّم"}
+  ]
+}

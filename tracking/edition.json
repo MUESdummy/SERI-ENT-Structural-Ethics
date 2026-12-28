@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "SERI",
-  "edition": "2026-12-28-ihkam-notice",
+  "edition": "2026-12-28-ihkam-disclosure-01",
   "baseline": "7a6389b7e9c1bd110f7064b487f33457fafd16a9",
   "tree": "4d08f18c2d920ffbcd03195f00ea29ae96c2ce8e",
   "sites_role": "collector",
@@ -23,7 +23,7 @@
     "CITATION.cff": "acc4bee5abf7a715ffd34895c04ba2505783c45dbc67536208805f98de3f1497",
     "CONTRIBUTING.md": "86ea4d05d02c46711891edb23c91fa13555e86eb3a8d3ec351b318c038ac080c",
     "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-    "README.md": "2af733e5f028cf7a328dc7856c6f660c1d4369e2c3bf64af2b874074f0e17196",
+    "README.md": "d92514405e47b0dda4d78417f1074ce99fc6d035da52053acd6832c36a971785",
     "REPRODUCE.md": "401232c18cbcd6a6754420716d7f44a2bbc276961476632928427edd96951acb",
     "RESEARCH_STATUS.md": "2fae7c99197cdf2cec99907b43fee1e3b160fd19e9cbf28e32921fda84ef5016",
     "SERI— AI Ethics Framework (ENT).pdf": "fd13ce20a9adb85e319a5c17270e8497e6d5560259c8286d6d9bcc05becb8ce3",
@@ -319,7 +319,7 @@
     "extensions/sie-esr/study/verify_results.py": "09df2a4dd6e55ef386a6066473294eb81fd09c23ce5b55475dcd91b9316e46e6",
     "extensions/sie-esr/test_audit_studies.py": "8dfb1db373c0c3f4b3d05c43a9b11e394df0a9c2e65291452d118a99c393b6d8",
     "extensions/sie-esr/test_companion.py": "afc18cd8371e5b5de2b1db9ee39c89f6396c3e79a4b596cf601fb7c7e680571b",
-    "llms.txt": "5a46167235ab81a48f71206faa68b2d6fa216df1574fefe2d05fbd192e6ffd0b",
+    "llms.txt": "bf98a4163a715b426b6263b8cf007146a02484236ebfcd62e2e6bad6f98f2107",
     "papers/ent-bench-v04/CITATION.cff": "b2135442d2cab3e334f82a0816cc98aecd91572a3ee59bbcae9666eda4f99529",
     "papers/ent-bench-v04/ENT-Bench-v0.4-Reproducibility.pdf": "9c885cdf0f41f3bdfd22602660ca8b3991ef99ab14db2d43cd6aa8c02c5e0776",
     "papers/ent-bench-v04/README.md": "934d2477f2dda0dee3e99c98e121ecabe53bcb6292e63a0bd23cec41fd5e2786",
@@ -418,14 +418,21 @@
     "archives/2026-12-28-arabic-representation/README.md": "19ab21a388b67446626e498329672be888f3d19e77636fd8b27bed34d9a68ad1",
     "tracking/release/edition-2026-12-28-before-guide-restoration.json": "ddbf7d9e2dd2790b91eea9b6a3b5d694d01f3fc4ea47318fdab5f50e84569b06",
     "tracking/release/edition-2026-12-28-before-archive-links.json": "f62416e7ec458c59d6f815ae1b2b25fe53b5ca16bc560e0d82ecf4eede1ae179",
-    "extensions/ihkam/README.md": "d0c6caca5af7e9c8180c8c575b4f992ca41b08baf1ecd2f55d945784337add67",
-    "extensions/ihkam/status.json": "dbf667f3c8d37086efa5cd113bdea3cf62f1e740a7801f395005cc2c2be09260",
-    "tracking/release/edition-2026-12-28-before-ihkam-notice.json": "a8f3ddb1b970246c10da263fb188d9c07f8684949e710c9593e57b510d5dd1d5"
+    "extensions/ihkam/README.md": "cce69865437f8826b00d4aef5996793a410e9ef4efc78923d92ae70bfa98270c",
+    "extensions/ihkam/status.json": "0733321a1c9bd10b4edc487c811742fa89439dc9d1f11966952cf19e91412c0d",
+    "tracking/release/edition-2026-12-28-before-ihkam-notice.json": "a8f3ddb1b970246c10da263fb188d9c07f8684949e710c9593e57b510d5dd1d5",
+    "extensions/ihkam/editions/01/README.md": "c48e34ad8116755b66695d6acd8558d614d05c7c091bda19f7db18c42c34780e",
+    "extensions/ihkam/editions/01/ar.md": "bb60030645c1c44a6b95b5b88315b2898f9c33af981f83db455c6a910ae05d3a",
+    "extensions/ihkam/editions/01/results.json": "84f667d054393903e140f026cfa0ebb4852f540daf7523ee1e71b6666e4080fb",
+    "extensions/ihkam/editions/01/example.json": "8db65f023fed340527b71879cfe51a19d8d24038141ed7712fc8bf70d03e4a37",
+    "extensions/ihkam/editions/01/check.py": "943d520aaf29248a9ea86e74afcf89debe3929a5b797cee54ed1c705bf33b945",
+    "extensions/ihkam/editions/01/SHA256SUMS": "a4340bff493204112785935b37fa383915973055263937277fa5ed06b6001a5b",
+    "tracking/release/edition-2026-12-28-before-ihkam-disclosure-01.json": "348ac99070f81c1d1e9060fdc3852a8095ba0eefb2d99443ce0a7d3395d30a46"
   },
   "predecessor": {
-    "path": "tracking/release/edition-2026-12-28-before-ihkam-notice.json",
-    "sha256": "a8f3ddb1b970246c10da263fb188d9c07f8684949e710c9593e57b510d5dd1d5",
-    "source_revision": "1507b9db2c9a81ea066816073b9779a4edcf7f2a"
+    "path": "tracking/release/edition-2026-12-28-before-ihkam-disclosure-01.json",
+    "sha256": "348ac99070f81c1d1e9060fdc3852a8095ba0eefb2d99443ce0a7d3395d30a46",
+    "source_revision": "777d84aba0da3d2c22c4702dda51f4757e053fb8"
   },
   "research_scope": "First-error review remains work in progress. Added constructed Arabic context checks only. Mathematical conventions, thresholds and adverse results are unchanged.",
   "guide_continuity": "Verified two insertions and recovered the 24 December reference byte for byte in memory. Original Arabic content unmodified.",
@@ -495,6 +502,9 @@
     "public_testing_target": "SERI / PV-05",
     "status_url": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/ihkam/status.json",
     "evidence_register_changed": false,
-    "seri_scoring_changed": false
+    "seri_scoring_changed": false,
+    "disclosure_edition": "01",
+    "aggregate_data": "extensions/ihkam/editions/01/results.json",
+    "prototype_public": false
   }
 }
