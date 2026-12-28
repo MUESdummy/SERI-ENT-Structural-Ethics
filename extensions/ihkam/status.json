@@ -1,9 +1,40 @@
 {
-  "name": "ihkām",
+  "name": "ihkām.SLL",
   "alternate_names": [
+    "ihkam.SLL",
     "إحكام",
+    "ihkām",
     "ihkam"
   ],
+  "title": {
+    "en": "ihkām.SLL — Semantically Layered Language",
+    "ar": "إحكام — لغة ذات طبقات دلالية"
+  },
+  "description": {
+    "en": "An experimental project on formal language design for Arabic dialogue. The research asks how context, speaker attribution and evidence affect ambiguity and the need for clarification.",
+    "ar": "مشروع بحثي لتصميم لغة صورية للحوار العربي. يدرس المشروع كيف يؤثّر السياق ونسبة القول إلى صاحبه والدليل المتاح في فهم العبارات الملتبسة والحاجة إلى الاستيضاح."
+  },
+  "keywords": [
+    "Arabic NLP",
+    "formal semantics",
+    "dialogue context",
+    "reference resolution",
+    "speaker attribution",
+    "ambiguity",
+    "clarification",
+    "معالجة اللغة العربية",
+    "علم الدلالة الصوري",
+    "سياق الحوار",
+    "الإحالة",
+    "نسبة القول",
+    "الالتباس",
+    "الاستيضاح"
+  ],
+  "documentation": {
+    "en": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/README.md",
+    "ar": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/README.md#العربية"
+  },
+  "documentation_feedback": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues/new?template=03-expert-review.yml",
   "as_of": "2026-12-28",
   "stage": "exploratory_alpha",
   "work_in_progress": true,

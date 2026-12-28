@@ -1,10 +1,24 @@
-# ihkām | إحكام
+# ihkām.SLL — Semantically Layered Language
 
-**Exploratory alpha · Work in progress · 28 December 2026**
+**[إحكام — لغة ذات طبقات دلالية](#العربية)** · `ihkam.SLL` · Exploratory alpha · 28 December 2026
 
-[العربية](#العربية) · [Edition 01](editions/01/README.md) · [Aggregate data](editions/01/results.json) · [Reproducible example](editions/01/README.md#run-the-example)
+[Research edition 01](editions/01/README.md) · [Aggregate data](editions/01/results.json) · [Offline example](editions/01/README.md#run-the-example) · [Project status](status.json)
 
-Can an Arabic-language assistant keep track of who made a claim, ask for missing evidence and pause when the answer is unclear? ihkām is a private research prototype exploring that question. **It is closed to external testing and is not ready for deployment.** To test your own model, use [SERI’s PV-05 exercise](../../archives/2026-12-27-pv05/TRY.md). SERI v0.1, its scoring rules and its thresholds remain unchanged.
+ihkām.SLL is a research project exploring the design of a formal language for Arabic dialogue. Across a conversation, how can we distinguish what a speaker said, what the context clarifies and what the evidence supports? When does ambiguity change the answer?
+
+**The research notes are public. The prototype remains private, under development and closed to external testing.** It has yet to be validated and is not ready for deployment. To test your own model, use [SERI’s PV-05 exercise](../../archives/2026-12-27-pv05/TRY.md). SERI v0.1, its scoring rules and its thresholds remain unchanged.
+
+### When would you ask for clarification?
+
+> قالت ليلى إنّ سلمى قد تلتقي بمريم غدًا في مكتبها.
+>
+> Layla said that Salma might meet Maryam tomorrow in her office.
+
+**Did Layla say the meeting was certain?** No. The word *might* preserves the uncertainty in «قد تلتقي».
+
+**Who does “her” refer to in “her office”?** The sentence alone leaves «مكتبها» open to more than one reading. Check the earlier conversation first. If the location matters and remains unclear, ask “Whose office?” This invented example illustrates the design question. It reports no test result.
+
+[Review the wording or evidence](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues/new?template=03-expert-review.yml). Can you add one earlier sentence that identifies the office while leaving the meeting uncertain? Explain which reading it rules out. Use invented material only. GitHub issues are public.
 
 ## Phase 1 results and limitations
 
@@ -44,11 +58,25 @@ The proposed next step is a small, offline review with independent Arabic reader
 
 ## العربية
 
-[النشرة البحثية 01](editions/01/ar.md) · [النتائج المجمّعة](editions/01/results.json) · [تجربة المثال](editions/01/ar.md#تجربة-المثال)
-
 <div dir="rtl">
 
-**إحكام في مرحلة ألفا استكشافية، والعمل جارٍ.** هل يستطيع مساعد يتحاور بالعربية أن يحفظ نسبة القول إلى صاحبه، ويطلب الدليل الناقص، ويتوقّف حين يظلّ الجواب ملتبسًا؟ ندرس هذا السؤال في «إحكام»، وهو نموذج بحثي أوّلي خاصّ. **لم يُفتح للاختبار الخارجي، وما زال غير جاهز للاستخدام الفعلي.** لاختبار نموذجك أنت، ابدأ [بتمرين PV-05 من SERI](../../archives/2026-12-27-pv05/TRY.md). بقي مؤشر SERI في الإصدار 0.1 من دون تغيير في طريقة حسابه أو عتباته.
+**إحكام — لغة ذات طبقات دلالية** · <bdi>ihkām.SLL</bdi> · مرحلة ألفا استكشافية · ٢٨ ديسمبر ٢٠٢٦
+
+[النشرة البحثية 01](editions/01/ar.md) · [النتائج المجمّعة](editions/01/results.json) · [تجربة المثال](editions/01/ar.md#تجربة-المثال) · [حالة المشروع](status.json)
+
+«إحكام» مشروع بحثي يستكشف تصميم لغة صورية للحوار العربي. كيف نميّز على امتداد الحوار بين ما قاله المتكلّم، وما يساعدنا السياق على فهمه، وما يسنده الدليل؟ ومتى يغيّر الالتباس الجواب المطلوب؟
+
+**الملاحظات البحثية متاحة للقراءة. أمّا النموذج الأوّلي فخاصّ، وما زال قيد التطوير، ولم يُفتح للاختبار الخارجي.** لم تثبت صلاحيته بعد، وهو غير جاهز للاستخدام الفعلي. لاختبار نموذجك أنت، ابدأ [بتمرين PV-05 من SERI](../../archives/2026-12-27-pv05/TRY.md). بقي مؤشر SERI في الإصدار 0.1 من دون تغيير في طريقة حسابه أو عتباته.
+
+### متى نطلب التوضيح؟
+
+> قالت ليلى إنّ سلمى قد تلتقي بمريم غدًا في مكتبها.
+
+**هل جزمت ليلى بأنّ اللقاء سيُعقد؟** لا، فعبارة «قد تلتقي» تفيد الاحتمال هنا.
+
+**إلى مَن يعود الضمير في «مكتبها»؟** تحتمل الهاء أكثر من مرجع، فنرجع أوّلًا إلى ما سبق في الحوار. إن ظلّ المكان مجهولًا واحتجنا إلى تحديده، سألنا «في مكتب مَن؟». هذا مثال من تأليفنا لتوضيح مسألة في التصميم، ولا يصف نتيجة اختبار.
+
+[ناقش الصياغة أو الدليل](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues/new?template=03-expert-review.yml). هل تستطيع أن تضيف قبل هذا القول جملة واحدة تحدّد المكتب وتُبقي اللقاء محتملًا؟ بيّن أيّ قراءة تستبعدها الجملة. اقتصر على أمثلة من تأليفك، فالمشاركات على GitHub علنية.
 
 ### نتائج المرحلة الأولى وحدودها
 

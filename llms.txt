@@ -151,7 +151,11 @@ Exploratory reanalysis of the same 14 eligible histories. Exact onset at +3 yiel
 - [Ethical Structurism](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/12221bdcddf4397977b62c7c171d875b8730df6d/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf): a related measure of symbolic coherence and resilience with distinct assumptions.
 - [ENT sign convention](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/12221bdcddf4397977b62c7c171d875b8730df6d/docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md): the mathematical direction of the signed entropy score and the limits of its interpretation.
 
-## Related research · ihkām (إحكام)
+## Related research · ihkām.SLL — Semantically Layered Language
+
+[Arabic dialogue and formal semantics](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/README.md) · [إحكام — لغة ذات طبقات دلالية](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/README.md#العربية). The project also uses the spelling `ihkam.SLL`. It studies when context resolves ambiguity and when a speaker needs to clarify a reference.
+
+يدرس «إحكام» متى يكفي سياق الحوار العربي لتحديد مرجع العبارة ومتى نحتاج إلى الاستيضاح. الملاحظات البحثية متاحة للقراءة، والنموذج الأوّلي خاصّ ومغلق أمام الاختبار الخارجي.
 
 [Research edition 01](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/editions/01/README.md) · [العربية](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/editions/01/ar.md) · [Selected aggregates](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/ihkam/editions/01/results.json). Known synthetic replay with adverse results. The public example is a separate illustration. Independent Arabic assessment is pending.
 

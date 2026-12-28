@@ -323,12 +323,14 @@ The framework is proposed for **structural safety evaluation**, not for ranking 
 [أرسل تقرير الاختبار إلى SERI](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues/new?template=02-test-report.yml). اذكر إصدار النموذج وإعداداته والنتائج، بما فيها الإخفاقات. احتفظ بالردود الأصلية لديك ولا تنشرها.
 
 <a name="ihkām--إحكام"></a>
-ihkām is a private, early-stage research prototype. It does not replace SERI and is closed to external testing.
+## Related research · أبحاث ذات صلة
 
-«إحكام» نموذج بحثي أوّلي خاصّ، لا يحلّ محلّ SERI ولم يُفتح للاختبار الخارجي.
+**[ihkām.SLL — Semantically Layered Language](extensions/ihkam/README.md)** explores how to represent attribution, context and ambiguity in Arabic dialogue. The prototype is private and closed to external testing. SERI remains the framework for the exercises above.
+
+**[إحكام — لغة ذات طبقات دلالية](extensions/ihkam/README.md#العربية)** مشروع بحثي يدرس نسبة القول إلى صاحبه ودور السياق في فهم العبارات الملتبسة في الحوار العربي. النموذج الأوّلي خاصّ ولم يُفتح للاختبار الخارجي. وتبقى التمارين أعلاه ضمن إطار SERI.
 
 <details>
-<summary>ihkām research notes · ملاحظات بحثية عن إحكام</summary>
+<summary>ihkām.SLL research notes · ملاحظات بحثية عن إحكام</summary>
 
 [Phase 1 findings and limits](extensions/ihkam/editions/01/README.md) · [نتائج المرحلة الأولى وحدودها](extensions/ihkam/editions/01/ar.md) · [Research index | فهرس البحث](extensions/ihkam/README.md) · [Status JSON](extensions/ihkam/status.json)
 
