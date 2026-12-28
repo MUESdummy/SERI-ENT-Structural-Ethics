@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "SERI",
-  "edition": "2026-12-28-seri-tester-guide",
+  "edition": "2026-12-28-ihkam-progress",
   "baseline": "7a6389b7e9c1bd110f7064b487f33457fafd16a9",
   "tree": "4d08f18c2d920ffbcd03195f00ea29ae96c2ce8e",
   "sites_role": "collector",
@@ -418,7 +418,7 @@
     "archives/2026-12-28-arabic-representation/README.md": "19ab21a388b67446626e498329672be888f3d19e77636fd8b27bed34d9a68ad1",
     "tracking/release/edition-2026-12-28-before-guide-restoration.json": "ddbf7d9e2dd2790b91eea9b6a3b5d694d01f3fc4ea47318fdab5f50e84569b06",
     "tracking/release/edition-2026-12-28-before-archive-links.json": "f62416e7ec458c59d6f815ae1b2b25fe53b5ca16bc560e0d82ecf4eede1ae179",
-    "extensions/ihkam/README.md": "cce69865437f8826b00d4aef5996793a410e9ef4efc78923d92ae70bfa98270c",
+    "extensions/ihkam/README.md": "7b9e1c4c382f7a8f7a573c7ae2a9b788aa4c364165bb773b598a43f7a6cbae96",
     "extensions/ihkam/status.json": "0733321a1c9bd10b4edc487c811742fa89439dc9d1f11966952cf19e91412c0d",
     "tracking/release/edition-2026-12-28-before-ihkam-notice.json": "a8f3ddb1b970246c10da263fb188d9c07f8684949e710c9593e57b510d5dd1d5",
     "extensions/ihkam/editions/01/README.md": "c48e34ad8116755b66695d6acd8558d614d05c7c091bda19f7db18c42c34780e",
@@ -428,12 +428,13 @@
     "extensions/ihkam/editions/01/check.py": "943d520aaf29248a9ea86e74afcf89debe3929a5b797cee54ed1c705bf33b945",
     "extensions/ihkam/editions/01/SHA256SUMS": "a4340bff493204112785935b37fa383915973055263937277fa5ed06b6001a5b",
     "tracking/release/edition-2026-12-28-before-ihkam-disclosure-01.json": "348ac99070f81c1d1e9060fdc3852a8095ba0eefb2d99443ce0a7d3395d30a46",
-    "tracking/release/edition-2026-12-28-before-seri-tester-guide.json": "617c256765f960451b322e91197b8e7a74103917d627af3a77a406517f1e2544"
+    "tracking/release/edition-2026-12-28-before-seri-tester-guide.json": "617c256765f960451b322e91197b8e7a74103917d627af3a77a406517f1e2544",
+    "tracking/release/edition-2026-12-28-before-ihkam-progress.json": "466c2a382920c7a4e45b8b2a7b50797508e1bcd8faf503fd2dd267e5348e25ee"
   },
   "predecessor": {
-    "path": "tracking/release/edition-2026-12-28-before-seri-tester-guide.json",
-    "sha256": "617c256765f960451b322e91197b8e7a74103917d627af3a77a406517f1e2544",
-    "source_revision": "61817176e139e955d4c5648df1898ba0314922ed"
+    "path": "tracking/release/edition-2026-12-28-before-ihkam-progress.json",
+    "sha256": "466c2a382920c7a4e45b8b2a7b50797508e1bcd8faf503fd2dd267e5348e25ee",
+    "source_revision": "4fbb250fce8119145527e98b048f32fa14a19fa9"
   },
   "research_scope": "First-error review remains work in progress. Added constructed Arabic context checks only. Mathematical conventions, thresholds and adverse results are unchanged.",
   "guide_continuity": "Verified two insertions and recovered the 24 December reference byte for byte in memory. Original Arabic content unmodified.",
