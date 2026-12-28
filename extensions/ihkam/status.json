@@ -1,0 +1,38 @@
+{
+  "name": "ihkām",
+  "alternate_names": [
+    "إحكام",
+    "ihkam"
+  ],
+  "as_of": "2026-12-28",
+  "stage": "exploratory_alpha",
+  "work_in_progress": true,
+  "prototype_public": false,
+  "external_testing_open": false,
+  "deployment_ready": false,
+  "validated": false,
+  "trial_date": null,
+  "public_scope": "research notice only",
+  "purpose": {
+    "en": "Explore how Arabic dialogue can preserve attribution, request clarification and pause when evidence is insufficient.",
+    "ar": "دراسة حفظ نسبة القول إلى مصدره في الحوار العربي وطلب الإيضاح والتوقّف عند نقص الدليل."
+  },
+  "status": {
+    "en": "Early exploratory alpha. Work in progress. Private prototype. Not ready for deployment or external testing.",
+    "ar": "نموذج أولي خاصّ في مرحلة ألفا استكشافية. العمل جارٍ. غير جاهز للاستخدام الفعلي أو للاختبار الخارجي."
+  },
+  "review_path": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/README.md",
+  "proposed_next_step": "Independent Arabic review of unseen synthetic cases before any external trial.",
+  "current_public_exercise": {
+    "project": "SERI",
+    "topic": "Ethical Structurism in AI",
+    "id": "PV-05",
+    "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-27-pv05/TRY.md",
+    "report": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues/new?template=02-test-report.yml",
+    "tests": "Observable model responses to conflicting evidence and suggestions",
+    "runs_ihkam": false,
+    "computes_seri_entropy_score": false
+  },
+  "seri_version": "0.1",
+  "changes_seri_scoring": false
+}

@@ -312,6 +312,14 @@ The framework is proposed for **structural safety evaluation**, not for ranking 
 
 ندعو المطوّرين والباحثين والخبراء المتخصصين إلى اختبار مؤشر SERI ومحاولة دحض ادعاءاته. توضّح [إرشادات المساهمة](CONTRIBUTING.md) طريقة المشاركة، ونرحّب بالنتائج السلبية.
 
+## ihkām · إحكام
+
+**Exploratory alpha · Work in progress.** This private research project explores whether an AI can distinguish a source’s claim from a verified fact, ask for clarification and pause if uncertainty persists. It is not ready for deployment or open for external testing.
+
+**مرحلة ألفا استكشافية · العمل جارٍ.** ندرس في «إحكام» كيف يمكن للنموذج أن يميّز بين ما ينقله المصدر وما يثبته الدليل، وأن يستوضح ثم يتوقّف إن بقي الغموض. النموذج الأوّلي خاصّ، وغير جاهز للاستخدام الفعلي أو للاختبار الخارجي.
+
+[Test structural ethics in AI with SERI](archives/2026-12-27-pv05/TRY.md) · [دليل الاختبار وحالة إحكام | Scope and review pathway](extensions/ihkam/README.md) · [Status JSON](extensions/ihkam/status.json)
+
 ## Citation
 
 For the framework, cite *SERI v0.1: Structural Ethics Readiness Index for LLM Systems — ENT-Aligned Framework and Synthetic Results Companion* (Authorless Release, ENT Program, August 2025). [Paper](SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf) · [PhilPapers record](https://philpapers.org/rec/PROSVS) · [Citation file](CITATION.cff) · [Project repository](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics)

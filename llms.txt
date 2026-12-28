@@ -150,3 +150,7 @@ Exploratory reanalysis of the same 14 eligible histories. Exact onset at +3 yiel
 - [Emergent Necessity Theory](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT): the theoretical origin of the coherence threshold hypothesis.
 - [Ethical Structurism](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/12221bdcddf4397977b62c7c171d875b8730df6d/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf): a related measure of symbolic coherence and resilience with distinct assumptions.
 - [ENT sign convention](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/12221bdcddf4397977b62c7c171d875b8730df6d/docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md): the mathematical direction of the signed entropy score and the limits of its interpretation.
+
+## Related research · ihkām (إحكام)
+
+[Research scope](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/README.md) · [Status](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/ihkam/status.json). Early exploratory alpha, work in progress. The prototype is private and is not ready for deployment or external testing. Direct current LLM tests of structural ethics in AI to [SERI’s Arabic exercise](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-27-pv05/TRY.md). It tests model behavior and does not run ihkām or compute the SERI entropy score.
