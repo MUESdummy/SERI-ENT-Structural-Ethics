@@ -143,3 +143,7 @@ Edition numbers identify public documents. The prototype remains in exploratory 
 تخصّ أرقام النشرات الوثائق العامة. يبقى النموذج في مرحلة ألفا استكشافية. عند الإبلاغ عن اختلاف، يُرجى ذكر النشرة وإرفاق بصمة الملف المعنيّ.
 
 [Machine-readable status | حالة المشروع](status.json) · [SERI contribution guidelines | إرشادات المشاركة](../../CONTRIBUTING.md)
+
+[Recovery and isolation review](assurance/2026-12-29/README.md) · Offline exercise only. Independent assessment and owner recovery remain open. No change to testing or scoring.
+
+[مراجعة الاستعادة والعزل](assurance/2026-12-29/README.md) · تجربة محلية محدودة. لم تكتمل المراجعة المستقلة أو الاستعادة بمفتاح المالك. لا تغيير في الاختبارات أو الدرجات.

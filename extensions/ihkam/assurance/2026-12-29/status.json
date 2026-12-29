@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "as_of": "2026-12-29",
+  "state": "hold",
+  "scope": "offline_cpu_only",
+  "archive_trial": {
+    "disposable_backup": true,
+    "restored": 4,
+    "zip_members": 277,
+    "hash_entries": 273,
+    "permanent_owner_recovery": "unverified"
+  },
+  "network": {
+    "earlier_attempt": "failed",
+    "alternative_checks_passed": 8,
+    "unchanged_namespace_refusals": 2,
+    "actual_deployment": "untested"
+  },
+  "outside_assessment": "pending",
+  "model_calls": 0,
+  "participants": 0,
+  "protected_comparisons_pending": 8,
+  "prediction": "separate_extension",
+  "external_testing_open": false,
+  "launch_authorized": false,
+  "automatic_adoption": false,
+  "public_export_from_restricted_sources": false,
+  "paired_public_evidence": {
+    "results.json": "7f5b307c3cc4e0ec0ad004227d79396d515e720c",
+    "metadata.jsonld": "7a101a9f41493c00f67e24f4566f23ff8114de97"
+  }
+}
