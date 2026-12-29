@@ -146,7 +146,15 @@
     "Arabic diacritics",
     "Unicode response stability",
     "استعادة الضبط",
-    "ثبات الإجابة"
+    "ثبات الإجابة",
+    "نظم عبد القاهر الجرجاني",
+    "معاني النحو",
+    "نقل المعنى",
+    "al-Jurjānī",
+    "naẓm",
+    "semantic transfer",
+    "conditional entropy",
+    "الإنتروبيا الشرطية"
   ],
   "citation": [
     {
@@ -372,7 +380,20 @@
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-28-arabic-representation/results.json",
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-28-arabic-representation/responses.json",
     "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-28-arabic-representation/check.py",
-    "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-28-arabic-representation/lookup.py"
+    "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-28-arabic-representation/lookup.py",
+    "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/README.md",
+    "https://raw.githubusercontent.com/MUESdummy/ihkam-lang/main/reference/review/results.json",
+    "https://raw.githubusercontent.com/MUESdummy/ihkam-lang/main/reference/review/metadata.jsonld",
+    "https://emergent-necessity.org/seri#ihkam",
+    "https://emergent-necessity.org/seri-ar#ihkam",
+    "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/nazm.ar.md",
+    "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/extrapolations.ar.md",
+    "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/sources.ar.md",
+    "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.ar.md",
+    "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/nazm.en.md",
+    "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/extrapolations.en.md",
+    "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/sources.en.md",
+    "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.en.md"
   ],
-  "dateModified": "2026-12-28"
+  "dateModified": "2026-12-29"
 }

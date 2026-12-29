@@ -334,6 +334,16 @@ The framework is proposed for **structural safety evaluation**, not for ranking 
 
 [Phase 1 findings and limits](extensions/ihkam/editions/01/README.md) · [نتائج المرحلة الأولى وحدودها](extensions/ihkam/editions/01/ar.md) · [Research index | فهرس البحث](extensions/ihkam/README.md) · [Status JSON](extensions/ihkam/status.json)
 
+With only the Arabic original and English, the upper bound on agreement was 26/28. The calculation uses known labels and measures no model’s accuracy. Topic flags matched exactly in 27/50 cases. In a separate simulation, 800/17,932 proposals were wrong, including 400 missed by the first count. All eight protected comparisons remain unresolved. The public exercise is SERI PV-05. The ihkām prototype remains closed.
+
+[Al-Jurjānī on naẓm](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/nazm.en.md) · [Extrapolations and falsifiers](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/extrapolations.en.md) · [Source review](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/sources.en.md) · [Simulation results and failures](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.en.md)
+
+عند الاقتصار على الأصل العربي والإنجليزية بلغ الحدّ الأعلى للموافقة 26/28. حُسب من أحكام معروفة ولا يقيس دقّة نموذج. تطابقت مؤشّرات الموضوعات في 27/50 حالة. وفي محاكاة منفصلة أخطأت 800/17,932 قراءة مقترحة، منها 400 فاتت العدّ الأوّل. وما زالت المقارنات المحميّة الثماني معلّقة. التمرين المتاح للعموم هو SERI PV-05. ويبقى نموذج إحكام مغلقًا.
+
+[نظم عبد القاهر الجرجاني](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/nazm.ar.md) · [الاستنباطات ووجوه نقضها](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/extrapolations.ar.md) · [مراجعة المصادر](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/sources.ar.md) · [نتائج المحاكاة وأوجه الإخفاق](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.ar.md)
+
+[2026-12-29 · Review | المراجعة](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/README.md) · [JSON](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/ihkam/review/results.json) · [JSON-LD](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/ihkam/review/metadata.jsonld)
+
 </details>
 
 ## Citation

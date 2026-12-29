@@ -28,14 +28,22 @@
     "الإحالة",
     "نسبة القول",
     "الالتباس",
-    "الاستيضاح"
+    "الاستيضاح",
+    "نظم عبد القاهر الجرجاني",
+    "معاني النحو",
+    "نقل المعنى",
+    "al-Jurjānī",
+    "naẓm",
+    "semantic transfer",
+    "conditional entropy",
+    "الإنتروبيا الشرطية"
   ],
   "documentation": {
     "en": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/README.md",
     "ar": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/README.md#العربية"
   },
   "documentation_feedback": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues/new?template=03-expert-review.yml",
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "stage": "exploratory_alpha",
   "work_in_progress": true,
   "prototype_public": false,
@@ -82,5 +90,41 @@
     "example": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/ihkam/editions/01/example.json",
     "checker": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/editions/01/check.py",
     "checksums": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/ihkam/editions/01/SHA256SUMS"
+  },
+  "review": {
+    "publication": {
+      "verified_draft_commit": "266006258a7c2f43986250f6b63d63173cb3f5ec",
+      "reference_version": "1.1",
+      "formal_draft": "0.1.0",
+      "supplement": "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/README.md",
+      "results": "https://raw.githubusercontent.com/MUESdummy/ihkam-lang/main/reference/review/results.json",
+      "metadata": "https://raw.githubusercontent.com/MUESdummy/ihkam-lang/main/reference/review/metadata.jsonld",
+      "results_sha256": "294cf207e07e78367e8925c0cc1c3cf72e1d287b5435f139450472082e3bf2d8",
+      "metadata_sha256": "6055dd3712cc388959ba7d1c4cb4b3fe5ce7e87bc82b900f1a9d2fbefbbdf7ff",
+      "protected_comparisons_held": 8,
+      "independent_validation": false
+    },
+    "summary": {
+      "en": "With only the Arabic original and English, the upper bound on agreement was 26/28. The calculation uses known labels and measures no model’s accuracy. Topic flags matched exactly in 27/50 cases. In a separate simulation, 800/17,932 proposals were wrong, including 400 missed by the first count. All eight protected comparisons remain unresolved.",
+      "ar": "عند الاقتصار على الأصل العربي والإنجليزية بلغ الحدّ الأعلى للموافقة 26/28. حُسب من أحكام معروفة ولا يقيس دقّة نموذج. تطابقت مؤشّرات الموضوعات في 27/50 حالة. وفي محاكاة منفصلة أخطأت 800/17,932 قراءة مقترحة، منها 400 فاتت العدّ الأوّل. وما زالت المقارنات المحميّة الثماني معلّقة."
+    },
+    "pages": {
+      "ar": [
+        "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/nazm.ar.md",
+        "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/extrapolations.ar.md",
+        "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/sources.ar.md",
+        "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.ar.md"
+      ],
+      "en": [
+        "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/nazm.en.md",
+        "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/extrapolations.en.md",
+        "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/sources.en.md",
+        "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.en.md"
+      ]
+    },
+    "site": {
+      "ar": "https://emergent-necessity.org/seri-ar#ihkam",
+      "en": "https://emergent-necessity.org/seri#ihkam"
+    }
   }
 }

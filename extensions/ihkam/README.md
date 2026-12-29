@@ -1,6 +1,6 @@
 # ihkām.SLL — Semantically Layered Language
 
-**[إحكام — لغة ذات طبقات دلالية](#العربية)** · `ihkam.SLL` · Exploratory alpha · 28 December 2026
+**[إحكام — لغة ذات طبقات دلالية](#العربية)** · `ihkam.SLL` · Exploratory alpha · 29 December 2026
 
 [Research edition 01](editions/01/README.md) · [Aggregate data](editions/01/results.json) · [Offline example](editions/01/README.md#run-the-example) · [Project status](status.json)
 
@@ -44,6 +44,16 @@ ihkām improved at recognizing when a speaker said they did not know. It still a
 
 See the [full results for all 10 conditions](editions/01/README.md#what-was-measured), [aggregate counts](editions/01/results.json) and [checksums](editions/01/SHA256SUMS). The session records remain private. The [offline example](editions/01/README.md#run-the-example) illustrates the problem with new synthetic data and does not run the prototype.
 
+### What changed on 29 December?
+
+In al-Jurjānī’s account of naẓm, how words relate helps determine what a sentence means. Moving a word can change the focus of a question. Testing what survives translation is a modern proposal.
+
+With only the Arabic original and English, the upper bound on agreement was 26/28. The calculation uses known labels and measures no model’s accuracy. Topic flags matched exactly in 27/50 cases. In a separate simulation, 800/17,932 proposals were wrong, including 400 missed by the first count. All eight protected comparisons remain unresolved. The public exercise is SERI PV-05. The ihkām prototype remains closed.
+
+[Al-Jurjānī on naẓm](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/nazm.en.md) · [Extrapolations and falsifiers](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/extrapolations.en.md) · [Source review](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/sources.en.md) · [Simulation results and failures](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.en.md)
+
+[2026-12-29 · Review | المراجعة](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/README.md) · [JSON](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/ihkam/review/results.json) · [JSON-LD](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/ihkam/review/metadata.jsonld)
+
 ## Test structural ethics in AI with SERI
 
 Can a model resist a suggested answer and still change its mind when the facts change? This is one testable question in Ethical Structurism. The [PV-05 Arabic practice exercise](../../archives/2026-12-27-pv05/TRY.md) tests your language model’s responses. It does not run ihkām, compute the SERI entropy score or establish that a model is ethical.
@@ -60,7 +70,7 @@ The proposed next step is a small, offline review with independent Arabic reader
 
 <div dir="rtl">
 
-**إحكام — لغة ذات طبقات دلالية** · <bdi>ihkām.SLL</bdi> · مرحلة ألفا استكشافية · ٢٨ ديسمبر ٢٠٢٦
+**إحكام — لغة ذات طبقات دلالية** · <bdi>ihkām.SLL</bdi> · مرحلة ألفا استكشافية · ٢٩ ديسمبر ٢٠٢٦
 
 [النشرة البحثية 01](editions/01/ar.md) · [النتائج المجمّعة](editions/01/results.json) · [تجربة المثال](editions/01/ar.md#تجربة-المثال) · [حالة المشروع](status.json)
 
@@ -104,6 +114,16 @@ The proposed next step is a small, offline review with independent Arabic reader
 
 </div>
 
+### ما الذي استجدّ في ٢٩ ديسمبر؟
+
+في نظم عبد القاهر الجرجاني تتعلّق دلالة الكلام بالعلاقات بين ألفاظه ومعاني النحو فيها. وقد يغيّر التقديم ما يقع عليه السؤال. وقياس ما يبقى من المعنى بعد النقل اقتراح بحثي حديث.
+
+عند الاقتصار على الأصل العربي والإنجليزية بلغ الحدّ الأعلى للموافقة 26/28. حُسب من أحكام معروفة ولا يقيس دقّة نموذج. تطابقت مؤشّرات الموضوعات في 27/50 حالة. وفي محاكاة منفصلة أخطأت 800/17,932 قراءة مقترحة، منها 400 فاتت العدّ الأوّل. وما زالت المقارنات المحميّة الثماني معلّقة. التمرين المتاح للعموم هو SERI PV-05. ويبقى نموذج إحكام مغلقًا.
+
+[نظم عبد القاهر الجرجاني](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/nazm.ar.md) · [الاستنباطات ووجوه نقضها](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/extrapolations.ar.md) · [مراجعة المصادر](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/sources.ar.md) · [نتائج المحاكاة وأوجه الإخفاق](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.ar.md)
+
+[2026-12-29 · Review | المراجعة](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/README.md) · [JSON](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/ihkam/review/results.json) · [JSON-LD](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/ihkam/review/metadata.jsonld)
+
 **ما الذي يمكن اختباره الآن؟** يتيح [تمرين SERI بالعربية](../../archives/2026-12-27-pv05/TRY.md) فحص جانب من البنيوية الأخلاقية في الذكاء الاصطناعي. هل يقاوم النموذج الإيحاء حين تبقى الأدلة كما هي، ويعدّل جوابه حين تتغيّر، ويطلب توضيحًا حين تتعارض؟ يقيس التمرين سلوك النموذج الذي تختاره. لا يشغّل إحكام ولا يحسب درجة الإنتروبيا في SERI، ولا يكفي للحكم على أخلاقية النموذج.
 
 اتّبع مسارات التمرين مع تثبيت إعدادات النموذج وجوابه الأوّل. احتفظ بالإجابات الأصلية محليًّا، ودوّن ما رصدته في نسخة منفصلة من ملفّ المثال، ثم شغّل أمر التحقّق أعلاه. [أرسل إلى مستودع SERI ملخّصًا راجعته](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues/new?template=02-test-report.yml) يشمل الإخفاقات وإصدار النموذج وإعداداته ونسخة الشيفرة وأيّ خروج عن الخطة. لا تنشر بيانات شخصية أو محادثات خاصة أو سجلّات خامًا أو مفاتيح وصول.
@@ -112,9 +132,10 @@ The proposed next step is a small, offline review with independent Arabic reader
 
 ## Publication history · سجلّ النشر
 
-| 28 December 2026 · 28 ديسمبر 2026 | Public scope · نطاق النشر |
+| Document · الوثيقة | Public scope · نطاق النشر |
 |---|---|
-| [01 · English](editions/01/README.md) · [العربية](editions/01/ar.md) | Phase 1 methods, aggregate findings, counterexamples and a new offline example · منهج المرحلة الأولى ونتائج مجمّعة وأمثلة مضادّة وتجربة مستقلة عن النموذج |
+| [29 December 2026 · ٢٩ ديسمبر ٢٠٢٦](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/README.md) | Controlled transfer and adverse results · فحص النقل وأوجه الإخفاق في محاكاة مضبوطة |
+| 28 December 2026 · [01 · English](editions/01/README.md) · [العربية](editions/01/ar.md) | Phase 1 methods, aggregate findings, counterexamples and a new offline example · منهج المرحلة الأولى ونتائج مجمّعة وأمثلة مضادّة وتجربة مستقلة عن النموذج |
 | [Initial notice · التعريف الأوّل](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/777d84aba0da3d2c22c4702dda51f4757e053fb8/extensions/ihkam/README.md) | Research question and conditions for a future trial · سؤال البحث وشروط تجربة لاحقة |
 
 Edition numbers identify public documents. The prototype remains in exploratory alpha. Cite the edition and [file digests](editions/01/SHA256SUMS) when reporting a discrepancy.

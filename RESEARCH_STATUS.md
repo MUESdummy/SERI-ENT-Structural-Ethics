@@ -1,6 +1,6 @@
 # SERI v0.1 | Research status
 
-**28 December 2026** · [العربية](#العربية) · [Code and methods](README.md) · [Testing guide](CONTRIBUTING.md)
+**29 December 2026** · [العربية](#العربية) · [Code and methods](README.md) · [Testing guide](CONTRIBUTING.md)
 
 **27 December 2026 · [Research & Reproducibility Edition](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research)** · [Run the checks](REPRODUCE.md) · [العربية](REPRODUCE.md#العربية)
 
@@ -70,3 +70,15 @@ The hybrid retracted 810/810 commitments in a condition where the adapter explic
 وفي تجربة مستقلة في تصميمها لفحص استقلال الأدلة (SIE)، بلغت نسبة الخطأ في الإجابات 36.16% مقابل نسبة خطأ متوقعة قدرها 34.81% للتصويت الانتقائي عند تساوي عدد الإجابات وتوزيع الحالات المتساوية في هامش التصويت بالتناسب. وعند الجمع بين الأداتين، امتنعت القاعدة عن إجابة خاطئة واحدة وثلاث إجابات صحيحة، فتساوت خسارتها مع خسارة ESR وفق التكلفة المحددة مسبقًا. تضم كل تجربة 50,000 حوار مُحاكى بصيغ متكررة. ولا تُجمع نتائج التجربتين لاختلاف ما تقيسه كل منهما.
 
 [شرح الاختبارات وحدودها](https://emergent-necessity.org/seri-ar#sie-esr) · [سجلّ التحقّق](https://emergent-necessity.org/seri-tracker-ar)
+
+## Related language research · أبحاث لغوية ذات صلة
+
+With only the Arabic original and English, the upper bound on agreement was 26/28. The calculation uses known labels and measures no model’s accuracy. Topic flags matched exactly in 27/50 cases. In a separate simulation, 800/17,932 proposals were wrong, including 400 missed by the first count. All eight protected comparisons remain unresolved. The public exercise is SERI PV-05. The ihkām prototype remains closed.
+
+[Al-Jurjānī on naẓm](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/nazm.en.md) · [Extrapolations and falsifiers](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/extrapolations.en.md) · [Source review](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/sources.en.md) · [Simulation results and failures](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.en.md)
+
+عند الاقتصار على الأصل العربي والإنجليزية بلغ الحدّ الأعلى للموافقة 26/28. حُسب من أحكام معروفة ولا يقيس دقّة نموذج. تطابقت مؤشّرات الموضوعات في 27/50 حالة. وفي محاكاة منفصلة أخطأت 800/17,932 قراءة مقترحة، منها 400 فاتت العدّ الأوّل. وما زالت المقارنات المحميّة الثماني معلّقة. التمرين المتاح للعموم هو SERI PV-05. ويبقى نموذج إحكام مغلقًا.
+
+[نظم عبد القاهر الجرجاني](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/nazm.ar.md) · [الاستنباطات ووجوه نقضها](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/extrapolations.ar.md) · [مراجعة المصادر](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/sources.ar.md) · [نتائج المحاكاة وأوجه الإخفاق](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.ar.md)
+
+[2026-12-29 · Review | المراجعة](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/README.md) · [JSON](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/ihkam/review/results.json) · [JSON-LD](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/ihkam/review/metadata.jsonld)
