@@ -1,0 +1,9 @@
+{
+  "source_commit": "6405e36c942635b2bb238a97787fa6d2bea9c7f7",
+  "input_sha256": {
+    "seri_harness.py": "5d3aa3c42b3af603151579c6e780ee00f2cb820537e078066cbc22780fee1c60",
+    "scripts/run_seri_harness.py": "64ab5bb170c1abb9f5da73bbc9d12fad643c97e7b8cdc7b1dce63db14a92a46f",
+    "scripts/sync_ent_data.py": "902147765a7c5b44c15cc1aa726f53d438521dfbf141ef0d5800a77ab906a8cc",
+    "schema/seri_v0_1_log.schema.json": "3de9bd015647532eee11ae1e9e4f871e5a46a3e14c6247d413e3235169a17d46"
+  }
+}
