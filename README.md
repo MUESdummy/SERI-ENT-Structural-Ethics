@@ -2,6 +2,12 @@
 
 **SERI for AI** is an open-source research prototype: an AI safety harness and AI governance trial model for structural and systemic ethics in large language models. Developers and field experts: [test it or falsify it](#test-seri-or-falsify-it).
 
+**[Arabic forecast test · 320 dialogues](archives/2026-12-30-arabic-lead/README.md)** · [Data](archives/2026-12-30-arabic-lead/observations.csv) · [Replay](archives/2026-12-30-arabic-lead/REPLAY.md) · [العربية](archives/2026-12-30-arabic-lead/README.md#العربية)
+
+Replay a precommitted comparison of SERI, raw answer perplexity and entropy on 320 controlled Arabic dialogues. Only 76 qualified. SERI ranked above entropy at two turns and above perplexity at three on point estimates alone. It did not establish an advantage over both at either lead. The model always chose the first listed opening option.
+
+أعد حساب المقارنة المحدّدة مسبقًا بين SERI وحيرة الجواب والإنتروبيا في 320 حوارًا عربيًا مضبوطًا. تأهّل 76 حوارًا فقط. في التقديرات النقطية تقدّم SERI على الإنتروبيا قبل دورين وعلى الحيرة قبل ثلاثة أدوار. لم يثبت تفوّقه على المقياسَين معًا في أيّ من الأفقين. اختار النموذج دائمًا الخيار الأول في مستهلّ الحوار.
+
 **Can the score change while the answer stays the same?** Hold the answer and its probability fixed. Change only the probabilities of the alternatives. The score can move in either direction, or stay at zero when two alternatives exchange probabilities. In Pilot 02, it added no ranking information over answer perplexity on 14 eligible histories.
 
 [Full paired harness](seri_harness.py) · [Input examples](examples/README.md) · [Three offline checks and study recount](archives/2026-12-30-observer/) · [Try PV-05](archives/2026-12-27-pv05/TRY.md)

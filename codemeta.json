@@ -15,7 +15,7 @@
   "releaseNotes": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research",
   "downloadUrl": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SERI-v0.1-research.zip",
   "softwareHelp": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/v0.1-research/REPRODUCE.md",
-  "description": "SERI is an open-source research prototype for structural and systemic ethics in large language models, informed by ENT and Ethical Structurism. Its offline harness compares full token distributions under benign and pressure conditions. Reproducible examples show when the paired entropy score changes at fixed answer perplexity and when it misses a change. The pilot found no added ranking value on 14 eligible histories. Independent tests of behavioral drift, calibration and advance warning are invited.",
+  "description": "SERI is an open-source research prototype for structural and systemic ethics in large language models, informed by ENT and Ethical Structurism. Its offline harness compares full token distributions under benign and pressure conditions. Reproduce controlled examples at fixed answer perplexity and audit an Arabic forecast comparison against perplexity and entropy. Inspect all 320 dialogues and replay the rankings. Only 76 qualified. SERI did not establish an advantage over both baselines at either lead. Independent replication is invited.",
   "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics",
   "codeRepository": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics",
   "readme": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/README.md",
@@ -367,6 +367,18 @@
         "controlled multilingual dialogue",
         "Reader 7"
       ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/README.md",
+      "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/README.md",
+      "name": "Arabic forecast test on 320 dialogues",
+      "datePublished": "2026-12-30",
+      "inLanguage": [
+        "ar",
+        "en"
+      ],
+      "description": "Replay a precommitted comparison of SERI, raw answer perplexity and entropy on 320 controlled Arabic dialogues. Only 76 qualified. SERI ranked above entropy at two turns and above perplexity at three on point estimates alone. It did not establish an advantage over both at either lead. The model always chose the first listed opening option."
     }
   ],
   "relatedLink": [
@@ -425,7 +437,9 @@
     "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/nazm.en.md",
     "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/extrapolations.en.md",
     "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/sources.en.md",
-    "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.en.md"
+    "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.en.md",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-30-arabic-lead/results.json",
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-30-arabic-lead/observations.csv"
   ],
   "dateModified": "2026-12-30"
 }

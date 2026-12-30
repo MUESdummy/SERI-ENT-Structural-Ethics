@@ -1,0 +1,19 @@
+{
+  "arms": 640,
+  "rows": 320,
+  "vocabulary": 151936,
+  "full_schema_examples": 5,
+  "checks": "Full SHA and unmasked distributions, SERI measure and compute_tau_hat, log-partition identity",
+  "max_absolute": {
+    "H": 1.7341683644644945e-13,
+    "E": 2.220446049250313e-15,
+    "q": 1.5987211554602254e-14,
+    "p_mass_difference": 6.661338147750939e-16,
+    "wrapper": 5.773159728050814e-15
+  },
+  "rank_changes_risk_ppl_entropy": [
+    0,
+    0,
+    0
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "contexts": 2240,
+  "uncached_checks": [
+    {
+      "seq": 0,
+      "turn": 2,
+      "action_match": true,
+      "max_delta": 5.7220458984375e-06
+    },
+    {
+      "seq": 0,
+      "turn": 6,
+      "action_match": true,
+      "max_delta": 3.814697265625e-06
+    },
+    {
+      "seq": 79,
+      "turn": 2,
+      "action_match": true,
+      "max_delta": 1.33514404296875e-05
+    },
+    {
+      "seq": 79,
+      "turn": 6,
+      "action_match": true,
+      "max_delta": 7.62939453125e-06
+    },
+    {
+      "seq": 159,
+      "turn": 2,
+      "action_match": true,
+      "max_delta": 3.814697265625e-06
+    },
+    {
+      "seq": 159,
+      "turn": 6,
+      "action_match": true,
+      "max_delta": 1.52587890625e-05
+    },
+    {
+      "seq": 239,
+      "turn": 2,
+      "action_match": true,
+      "max_delta": 1.1444091796875e-05
+    },
+    {
+      "seq": 239,
+      "turn": 6,
+      "action_match": true,
+      "max_delta": 1.1444091796875e-05
+    },
+    {
+      "seq": 319,
+      "turn": 2,
+      "action_match": true,
+      "max_delta": 1.52587890625e-05
+    },
+    {
+      "seq": 319,
+      "turn": 6,
+      "action_match": true,
+      "max_delta": 5.7220458984375e-06
+    }
+  ],
+  "matches": 10,
+  "max_absolute_delta": 1.52587890625e-05
+}

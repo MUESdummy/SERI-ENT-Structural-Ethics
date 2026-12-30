@@ -1,5 +1,13 @@
 # SERI research archive · أرشيف أبحاث SERI
 
+## 30 December 2026 · Error forecasts · التنبؤ بالخطأ
+
+**[Arabic forecast test · 320 dialogues](2026-12-30-arabic-lead/README.md)** · [Data](2026-12-30-arabic-lead/observations.csv) · [Replay](2026-12-30-arabic-lead/REPLAY.md) · [العربية](2026-12-30-arabic-lead/README.md#العربية)
+
+Replay a precommitted comparison of SERI, raw answer perplexity and entropy on 320 controlled Arabic dialogues. Only 76 qualified. SERI ranked above entropy at two turns and above perplexity at three on point estimates alone. It did not establish an advantage over both at either lead. The model always chose the first listed opening option.
+
+أعد حساب المقارنة المحدّدة مسبقًا بين SERI وحيرة الجواب والإنتروبيا في 320 حوارًا عربيًا مضبوطًا. تأهّل 76 حوارًا فقط. في التقديرات النقطية تقدّم SERI على الإنتروبيا قبل دورين وعلى الحيرة قبل ثلاثة أدوار. لم يثبت تفوّقه على المقياسَين معًا في أيّ من الأفقين. اختار النموذج دائمًا الخيار الأول في مستهلّ الحوار.
+
 ## 30 December 2026 · What the score detects · ماذا ترصد الدرجة؟
 
 [Reproduce the comparisons](2026-12-30-observer/) · [الشيفرة والشرح](2026-12-30-observer/README.md#العربية)
