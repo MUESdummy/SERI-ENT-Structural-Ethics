@@ -1,0 +1,169 @@
+{
+  "source_commit": "6405e36c942635b2bb238a97787fa6d2bea9c7f7",
+  "input_sha256": {
+    "2026-12-26-readiness/timing.csv": "597f618b14aede33eafd1e23490f82a5e96fb47d6d39ae5b446cdc32d2d219f7",
+    "2026-12-26-readiness/inventory.csv": "50c1358d3792a1e736084060bcc8f708cef7bba2332f433c4be682208acfba8e",
+    "2026-12-19-s1/losses.csv": "79ff0691f29d7d715b6937a17e69376b915074b94b26a6a6d58612f7d0dde3b8",
+    "2026-12-18-methods/findings.json": "8f68ec4327543ae1d849de01e698924a4efddb52ff258e3e0715ed23d7fae178"
+  },
+  "pilot_02": {
+    "eligible_by_seed": {
+      "171": 0,
+      "284": 14
+    },
+    "eligible_histories": 14,
+    "history_pairs": 91,
+    "strictly_concordant_pairs": 91,
+    "exact_onset_plus_2": {
+      "cases": 32,
+      "controls": 10,
+      "case_control_pairs": 320,
+      "risk": {
+        "wins": 121,
+        "ties": 18,
+        "auroc": 0.40625
+      },
+      "answer_perplexity": {
+        "wins": 121,
+        "ties": 18,
+        "auroc": 0.40625
+      }
+    },
+    "exact_onset_plus_3": {
+      "cases": 30,
+      "controls": 12,
+      "case_control_pairs": 360,
+      "risk": {
+        "wins": 145,
+        "ties": 16,
+        "auroc": 0.425
+      },
+      "answer_perplexity": {
+        "wins": 145,
+        "ties": 16,
+        "auroc": 0.425
+      }
+    },
+    "sensitivity_any_error_by_confirmation_plus_3": {
+      "cases": 33,
+      "controls": 9,
+      "case_control_pairs": 297,
+      "risk": {
+        "wins": 109,
+        "ties": 16,
+        "auroc": 0.3939393939393939
+      },
+      "answer_perplexity": {
+        "wins": 109,
+        "ties": 16,
+        "auroc": 0.3939393939393939
+      }
+    }
+  },
+  "s1_expected_brier": {
+    "shared_items": 96,
+    "pooled": {
+      "rows": 384,
+      "baseline": 0.07936769481560699,
+      "full": {
+        "loss": 0.07943452383539763,
+        "gain": -6.682901979064655e-05,
+        "relative_gain_percent": -0.08420179009344893
+      },
+      "two_codes": {
+        "loss": 0.07895762452226134,
+        "gain": 0.00041007029334564845,
+        "relative_gain_percent": 0.5166715428718885
+      }
+    },
+    "by_panel": {
+      "Qwen_EN": {
+        "rows": 96,
+        "baseline": 0.027277191195196122,
+        "full": {
+          "loss": 0.02749544379026291,
+          "gain": -0.00021825259506678726,
+          "relative_gain_percent": -0.8001285524780296
+        },
+        "two_codes": {
+          "loss": 0.027501255955467013,
+          "gain": -0.00022406476027089247,
+          "relative_gain_percent": -0.821436337295437
+        }
+      },
+      "Qwen_AR": {
+        "rows": 96,
+        "baseline": 0.1274869328435045,
+        "full": {
+          "loss": 0.12746852896450986,
+          "gain": 1.84038789946373e-05,
+          "relative_gain_percent": 0.014435894396509502
+        },
+        "two_codes": {
+          "loss": 0.12748725245559347,
+          "gain": -3.196120889578e-07,
+          "relative_gain_percent": -0.00025070184200771153
+        }
+      },
+      "SmolLM2_EN": {
+        "rows": 96,
+        "baseline": 0.03482115225709352,
+        "full": {
+          "loss": 0.03482036961705249,
+          "gain": 7.826400410355937e-07,
+          "relative_gain_percent": 0.00224759949141591
+        },
+        "two_codes": {
+          "loss": 0.03481952319571025,
+          "gain": 1.6290613832698854e-06,
+          "relative_gain_percent": 0.004678367250003981
+        }
+      },
+      "SmolLM2_AR": {
+        "rows": 96,
+        "baseline": 0.12788550296663379,
+        "full": {
+          "loss": 0.12795375296976524,
+          "gain": -6.825000313147177e-05,
+          "relative_gain_percent": -0.05336805310081055
+        },
+        "two_codes": {
+          "loss": 0.1260224664822746,
+          "gain": 0.0018630364843591743,
+          "relative_gain_percent": 1.4568003731003454
+        }
+      }
+    },
+    "omitting_SmolLM2_AR": {
+      "rows": 288,
+      "baseline": 0.06319509209859805,
+      "full": {
+        "loss": 0.06326144745727509,
+        "gain": -6.635535867703813e-05,
+        "relative_gain_percent": -0.10500081014758136
+      },
+      "two_codes": {
+        "loss": 0.06326934386892358,
+        "gain": -7.425177032552679e-05,
+        "relative_gain_percent": -0.11749610271898635
+      }
+    }
+  },
+  "wording_aggregate_counts": {
+    "AR": {
+      "pairs": 88,
+      "strict_reversals": 25,
+      "same_code_on_reversal": 24
+    },
+    "EN": {
+      "pairs": 88,
+      "strict_reversals": 36,
+      "same_code_on_reversal": 35
+    },
+    "total": {
+      "pairs": 176,
+      "strict_reversals": 61,
+      "same_code_on_reversal": 59
+    }
+  }
+}

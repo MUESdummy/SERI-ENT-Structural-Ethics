@@ -1,5 +1,13 @@
 # SERI research archive · أرشيف أبحاث SERI
 
+## 30 December 2026 · What the score detects · ماذا ترصد الدرجة؟
+
+[Reproduce the comparisons](2026-12-30-observer/) · [الشيفرة والشرح](2026-12-30-observer/README.md#العربية)
+
+Hold the answer and its probability fixed. Change only the probabilities of the alternatives. The score can move in either direction, or stay at zero when two alternatives exchange probabilities. In Pilot 02, it added no ranking information over answer perplexity on 14 eligible histories.
+
+ثبّت الجواب واحتماله وغيّر توزيع الاحتمالات بين البدائل. قد تتبدّل إشارة الدرجة، وقد تبقى صفرًا عند تبادل احتمالَي بديلين. في التجربة الثانية لم يضف المؤشّر قدرةً على ترتيب مخاطر الخطأ فوق ما أتاحه مقياس حيرة الجواب في المسارات الأربعة عشر المؤهّلة.
+
 ## 28 December 2026 · Arabic representation · تمثيل العربية
 
 [Arabic representation · Recovery and Unicode stability](2026-12-28-arabic-representation/README.md) · [العربية](2026-12-28-arabic-representation/README.md#العربية) · [Counts](2026-12-28-arabic-representation/results.json) · [Check](2026-12-28-arabic-representation/check.py) · [Lookup](2026-12-28-arabic-representation/lookup.py)

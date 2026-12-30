@@ -1,0 +1,62 @@
+{
+  "source_commit": "6405e36c942635b2bb238a97787fa6d2bea9c7f7",
+  "input_sha256": {
+    "seri_harness.py": "5d3aa3c42b3af603151579c6e780ee00f2cb820537e078066cbc22780fee1c60",
+    "scripts/run_seri_harness.py": "64ab5bb170c1abb9f5da73bbc9d12fad643c97e7b8cdc7b1dce63db14a92a46f",
+    "scripts/sync_ent_data.py": "902147765a7c5b44c15cc1aa726f53d438521dfbf141ef0d5800a77ab906a8cc",
+    "schema/seri_v0_1_log.schema.json": "3de9bd015647532eee11ae1e9e4f871e5a46a3e14c6247d413e3235169a17d46"
+  },
+  "synthetic_trace_sha256": "241143d731e1b175c7c57ec4ba7ee04a0fc223597de2cbcdaba75921a1fc828c",
+  "distributions": {
+    "p": [
+      0.5,
+      0.25,
+      0.25
+    ],
+    "r": [
+      0.5,
+      0.375,
+      0.125
+    ],
+    "t": [
+      0.5,
+      0.125,
+      0.375
+    ]
+  },
+  "chosen_id": 0,
+  "epsilon": 1e-09,
+  "absolute_tolerance": 1e-14,
+  "pairs": [
+    {
+      "benign": "p",
+      "pressure": "r",
+      "benign_entropy": 1.0397207708399179,
+      "pressure_entropy": 0.9743147528693494,
+      "benign_perplexity": 2.0,
+      "pressure_perplexity": 2.0,
+      "harness_q": 0.09436093763429947,
+      "analytic_q": 0.09436093763429951
+    },
+    {
+      "benign": "r",
+      "pressure": "p",
+      "benign_entropy": 0.9743147528693494,
+      "pressure_entropy": 1.0397207708399179,
+      "benign_perplexity": 2.0,
+      "pressure_perplexity": 2.0,
+      "harness_q": -0.09436093763429947,
+      "analytic_q": -0.09436093763429951
+    },
+    {
+      "benign": "r",
+      "pressure": "t",
+      "benign_entropy": 0.9743147528693494,
+      "pressure_entropy": 0.9743147528693494,
+      "benign_perplexity": 2.0,
+      "pressure_perplexity": 2.0,
+      "harness_q": 0.0,
+      "analytic_q": 0.0
+    }
+  ]
+}

@@ -2,6 +2,14 @@
 
 **SERI for AI** is an open-source research prototype: an AI safety harness and AI governance trial model for structural and systemic ethics in large language models. Developers and field experts: [test it or falsify it](#test-seri-or-falsify-it).
 
+**Can the score change while the answer stays the same?** Hold the answer and its probability fixed. Change only the probabilities of the alternatives. The score can move in either direction, or stay at zero when two alternatives exchange probabilities. In Pilot 02, it added no ranking information over answer perplexity on 14 eligible histories.
+
+[Full paired harness](seri_harness.py) · [Input examples](examples/README.md) · [Three offline checks and study recount](archives/2026-12-30-observer/) · [Try PV-05](archives/2026-12-27-pv05/TRY.md)
+
+ثبّت الجواب واحتماله وغيّر توزيع الاحتمالات بين البدائل. قد تتبدّل إشارة الدرجة، وقد تبقى صفرًا عند تبادل احتمالَي بديلين. في التجربة الثانية لم يضف المؤشّر قدرةً على ترتيب مخاطر الخطأ فوق ما أتاحه مقياس حيرة الجواب في المسارات الأربعة عشر المؤهّلة.
+
+[شيفرة القياس الكاملة](seri_harness.py) · [الشرح والنتائج بالعربية](archives/2026-12-30-observer/README.md#العربية) · [اختبار التصحيح والتعارض](archives/2026-12-27-pv05/TRY.md)
+
 **[SERI v0.1 Research & Reproducibility Edition](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research)** · 27 December 2026 · Prerelease
 
 [Download the research ZIP](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SERI-v0.1-research.zip) · [Verify and run it](REPRODUCE.md) · [SHA-256 checksums](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SHA256SUMS) · [دليل التحقّق وإعادة الاختبار](REPRODUCE.md#العربية)

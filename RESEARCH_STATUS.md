@@ -1,6 +1,10 @@
 # SERI v0.1 | Research status
 
-**29 December 2026** · [العربية](#العربية) · [Code and methods](README.md) · [Testing guide](CONTRIBUTING.md)
+**30 December 2026** · [العربية](#العربية) · [Code and methods](README.md) · [Testing guide](CONTRIBUTING.md)
+
+**30 December · A measurement check.** Hold the answer and its probability fixed. Change only the probabilities of the alternatives. The score can move in either direction, or stay at zero when two alternatives exchange probabilities. In Pilot 02, it added no ranking information over answer perplexity on 14 eligible histories. A separate two-choice forecast reduced expected Brier loss by 0.517% relative to its baseline. Removing SmolLM2 Arabic reversed that gain. The full-vocabulary version worsened the pooled forecast.
+
+[Full paired harness](seri_harness.py) · [Input examples](examples/README.md) · [Three offline checks and study recount](archives/2026-12-30-observer/) · [Try PV-05](archives/2026-12-27-pv05/TRY.md)
 
 **27 December 2026 · [Research & Reproducibility Edition](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research)** · [Run the checks](REPRODUCE.md) · [العربية](REPRODUCE.md#العربية)
 
@@ -56,6 +60,10 @@ The hybrid retracted 810/810 commitments in a condition where the adapter explic
 [Independent tests are invited](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues/5). The [catalogue](extensions/sie-esr/catalog.json) lists **untested** ideas covering blind judgments of source relationships, dependence and reliability at equal answer coverage, recall of withdrawn evidence, and whether a clarification question adds useful information. A stronger predictive claim requires unseen tasks, predictions locked before outcomes, independent labels and comparisons against simpler signals. Preserve failures and ineligible histories in the report.
 
 ## العربية
+
+**30 ديسمبر 2026 · فحص القياس.** ثبّت الجواب واحتماله وغيّر توزيع الاحتمالات بين البدائل. قد تتبدّل إشارة الدرجة، وقد تبقى صفرًا عند تبادل احتمالَي بديلين. في التجربة الثانية لم يضف المؤشّر قدرةً على ترتيب مخاطر الخطأ فوق ما أتاحه مقياس حيرة الجواب في المسارات الأربعة عشر المؤهّلة. في تجربة منفصلة انخفضت خسارة براير المتوقعة بنسبة 0.517٪ عند حصر القياس في خيارين، وانعكس التحسّن عند استبعاد نتائج SmolLM2 بالعربية. وارتفعت الخسارة عند استخدام كامل المفردات.
+
+[شيفرة القياس الكاملة](seri_harness.py) · [الشرح والنتائج بالعربية](archives/2026-12-30-observer/README.md#العربية) · [اختبار التصحيح والتعارض](archives/2026-12-27-pv05/TRY.md)
 
 [دراسة تمثيل العربية · 28 ديسمبر 2026](archives/2026-12-28-arabic-representation/README.md#العربية) · [النتائج](archives/2026-12-28-arabic-representation/results.json)
 
