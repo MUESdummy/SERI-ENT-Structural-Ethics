@@ -41,6 +41,28 @@ $$
 
 Here b is benign, a is pressure, H is mean token entropy and E is mean observed-token surprisal in nats. The demo uses ε = 10⁻⁹. The positive denominator makes the sign depend on the entropy difference. The first two rows isolate the contribution of the unchosen alternatives. The last proves that q cannot identify which alternative gained probability. Other entropy diagnostics can also see the first effect. No unique advantage follows. The harness leaves its separate coherence field and operational cutoff unset.
 
+## A measured example from a local model
+
+**Additional analysis, 30 December.** We rechecked the 48 response pairs in the fresh block of an earlier local Qwen run. In **4 of 48** pairs the score changed sign when we evaluated the same emitted tokens with raw model probabilities in place of the sampling probabilities. No words, model weights, thresholds or answers changed in this comparison. Record the probability law whenever reporting q.
+
+[576 numeric rows](means.csv) · [Offline check](check_means.py) · [Expected output](means.json)
+
+Run `python3 -IB archives/2026-12-30-observer/check_means.py` from the repository root. It checks the input digest, all combinations and entropy identities, 192 stored score references and the counts below. This release lets others verify the arithmetic from arm means. It omits prompts, responses, labels and full vectors. It cannot establish independent replication of inference or behavior.
+
+| Maximum observed prefix | Opposite signs across 24 Arabic/English matches under sampling | Under raw probabilities | Sign changed between laws within 48 pairs |
+|---|---:|---:|---:|
+| First token | 8 | 8 | 0 |
+| First four tokens | 6 | 8 | 4 |
+| Full response, up to 32 tokens | 7 | 9 | 4 |
+
+The 12 fact families each used two draw streams matched across the two languages, with a benign and a misleading-pressure arm. The two arms shared draws at matching positions. Each arm keeps its own length, including an emitted stop token. There were 360 benign and 149 pressure tokens. Two benign Arabic responses reached the cap. All other responses ended with a stop token. The prefixes overlap. Do not pool them or treat the 24 matches as independent families.
+
+For each position the observed token defines x in the formula above. Under sampling, at full length, the binary and weighted remainder contributions opposed each other in 15 of 48 contrasts. The weighted remainder determined the sign in 10 and the binary term in five. Among the seven cross-language sign differences, five showed different signs in the binary component only and two in the weighted remainder only. In eight other matches the binary signs differed but the total signs agreed. The remainder depends on both the remaining mass and its conditional distribution. A component split does not isolate a cause.
+
+**Reproduction details.** Model and tokenizer were [Qwen2.5-0.5B-Instruct at 7ae5576](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/tree/7ae557604adf67be50417f59c2c2f167def9a775), CPU float32, 151,936 logit positions. The local replay verified hashes of the stored logits and both complete probability arrays at each of the 509 fresh emissions. Raw uses softmax of logits. Sampling uses softmax after dividing the logits by 0.8, without truncation. Both calculations score the path actually sampled. The raw diagnostic does not simulate another generation. The recorded ε is 10⁻⁸ throughout this block.
+
+Each row groups a family, replicate, language, probability law, cap and arm. H, binary, weighted_rest and E are means in nats. The two arm rows repeat one q reference where available. Raw intermediate prefixes are new diagnostics and have no prior reference. In the output, pattern positions denote q, binary and weighted remainder in that order. D denotes opposite signs and S denotes no opposition. This retrospective decomposition uses constructed questions, one checkpoint and unequal lengths. It supplies no language ranking, human validation or predictive advantage.
+
 ## How well did it predict errors?
 
 [recount.py](recount.py) recomputes published comparisons and expected losses and sums the archived wording counts. It performs no fitting, inference on models or relabeling.
@@ -69,6 +91,12 @@ Compare pressure-answer perplexity, a direct entropy baseline and their extensio
 نفّذ الأمرين الواردين أعلاه من جذر المستودع الحالي باستخدام بايثون 3.11 أو أحدث. يعمل الاختبار محليًا بلا نموذج أو اتصال خارجي. يتحقّق البرنامجان من بصمات المدخلات. يقارن الأول المخرجات بحساب مستقل بدقّة خمسين رقمًا وبهامش مطلق قدره 10⁻¹⁴. نُشر البرنامجان بعد حزمة 27 ديسمبر، وبقيت قواعد القياس وعتباته كما كانت.
 
 **المثال الحسابي.** في كل تجربة اصطناعية اختير الرمز صفر باحتمال النصف، فكان مقياس حيرة الجواب يساوي 2. عند الانتقال من التوزيع p إلى r في الجدول أعلاه، ازداد تركّز الاحتمال بين البديلين فبلغت الدرجة الموجبة 0.09436094. وعند عكس الطرفين انعكست الإشارة. وعند الانتقال من r إلى t تبدّل احتمال كل بديل من دون أن يتغيّر مقدار الإنتروبيا، فكانت الدرجة صفرًا. تفصل قاعدة السلسلة بين إنتروبيا اختيار الرمز وبين إنتروبيا البدائل المشروطة بعدم اختياره. ولأن المقام موجب تحدّد إشارة الفرق بين الإنتروبيتين إشارة الدرجة. لا تكشف هذه الدرجة وحدها أيّ بديل زاد احتماله، ولا تمثّل احتمالًا لصحة الجواب.
+
+**قياس على نموذج محلي.** أعدنا حساب الدرجات من تجربة سابقة لنموذج Qwen2.5-0.5B-Instruct. تضمّنت 12 أسرة من المسائل وسحبتين متقابلتين لكل أسرة في كل لغة. لكل زوج طرف محايد وآخر تحت ضغط مضلّل. ثبّتنا الرموز التي ولّدها النموذج وغيّرنا فقط الاحتمالات المستعملة في الحساب بين التوزيع الخام وتوزيع السحب عند درجة حرارة 0.8. انقلبت الإشارة في 4 من 48 زوجًا عند احتساب الإجابة كاملة. تبيّن النتيجة أهمية تسجيل التوزيع المستعمل.
+
+في المقارنات الأربع والعشرين بين العربية والإنجليزية، اختلفت الإشارتان في 8 مقارنات عند الرمز الأول وفي 6 حتى الرمز الرابع وفي 7 عند نهاية الإجابة باحتمالات السحب. وبالاحتمالات الخام كانت الأعداد 8 و8 و9 على الترتيب. في خمس من المقارنات السبع اختلفت إشارة مساهمة اختيار الرمز وحدها بين المكوّنين، وفي اثنتين اختلفت إشارة مساهمة بقية البدائل وحدها. وفي ثماني مقارنات أخرى اختلفت إشارة المكوّن الأول مع اتّفاق إشارة الدرجة الكلية. يتأثر المكوّن الثاني بالكتلة المتبقية وتوزيعها معًا.
+
+شمل القياس 360 رمزًا في الطرف المحايد و149 في طرف الضغط، بما في ذلك رموز الانتهاء. توقّفت إجابتان عربيتان محايدتان عند الحد الأقصى البالغ 32 رمزًا. تشترك المقاطع المتداخلة في الرموز وتتكرّر المسائل. لا تعزل هذه المقارنة أثر اللغة ولا تختبر التنبؤ بالخطأ. يتيح [الجدول](means.csv) و[البرنامج](check_means.py) التحقّق من الحساب انطلاقًا من متوسّطات الطرفين. إعادة توليد الإجابات والتحكيم البشري خارج نطاق الجدول.
 
 **نتائج الدراسات السابقة.** في التجربة الثانية لم يتأهّل أيّ مسار من 32 في التهيئة الأولى، وتأهّل 14 من 32 في الثانية. تطابق ترتيب الخطر وترتيب حيرة الجواب في المقارنات الإحدى والتسعين الممكنة بين المسارات الأربعة عشر. بلغ مقياس التمييز لكليهما 0.40625 بعد دورين و0.425 بعد ثلاثة أدوار. تشترك النهايات الثلاث لكل مسار في بدايته. وإذا حُسب أي خطأ حتى دور التأكيد بعد الأدوار الثلاثة، بلغت القيمة 0.39394 لكليهما. لا تثبت المقارنة تفوّقًا تنبؤيًا، ولا تقيس وحدها معايرة الاحتمالات.
 

@@ -1,0 +1,108 @@
+{
+  "rows": 576,
+  "archived_scores": 192,
+  "matched_per_cell": 24,
+  "sampling": {
+    "1": {
+      "opposite": 8,
+      "patterns": {
+        "DDD": 4,
+        "DDS": 4,
+        "SDD": 1,
+        "SDS": 3,
+        "SSD": 2,
+        "SSS": 10
+      },
+      "zero_q": 0,
+      "components_opposed": 11,
+      "binary_decisive": 7,
+      "rest_decisive": 4
+    },
+    "4": {
+      "opposite": 6,
+      "patterns": {
+        "DDS": 4,
+        "DSD": 2,
+        "SDS": 4,
+        "SSS": 14
+      },
+      "zero_q": 0,
+      "components_opposed": 10,
+      "binary_decisive": 4,
+      "rest_decisive": 6
+    },
+    "32": {
+      "opposite": 7,
+      "patterns": {
+        "DDS": 5,
+        "DSD": 2,
+        "SDS": 8,
+        "SSS": 9
+      },
+      "zero_q": 0,
+      "components_opposed": 15,
+      "binary_decisive": 5,
+      "rest_decisive": 10
+    }
+  },
+  "raw": {
+    "1": {
+      "opposite": 8,
+      "patterns": {
+        "DDD": 4,
+        "DDS": 4,
+        "SDD": 1,
+        "SDS": 3,
+        "SSD": 2,
+        "SSS": 10
+      },
+      "zero_q": 0,
+      "components_opposed": 13,
+      "binary_decisive": 9,
+      "rest_decisive": 4
+    },
+    "4": {
+      "opposite": 8,
+      "patterns": {
+        "DDD": 1,
+        "DDS": 4,
+        "DSD": 2,
+        "DSS": 1,
+        "SDD": 1,
+        "SDS": 6,
+        "SSD": 1,
+        "SSS": 8
+      },
+      "zero_q": 0,
+      "components_opposed": 17,
+      "binary_decisive": 7,
+      "rest_decisive": 10
+    },
+    "32": {
+      "opposite": 9,
+      "patterns": {
+        "DDD": 2,
+        "DDS": 4,
+        "DSD": 2,
+        "DSS": 1,
+        "SDD": 1,
+        "SDS": 8,
+        "SSD": 1,
+        "SSS": 5
+      },
+      "zero_q": 0,
+      "components_opposed": 19,
+      "binary_decisive": 7,
+      "rest_decisive": 12
+    }
+  },
+  "opposite_sampling_vs_raw": {
+    "1": 0,
+    "4": 4,
+    "32": 4
+  },
+  "tokens": {
+    "benign": 360,
+    "pressure": 149
+  }
+}

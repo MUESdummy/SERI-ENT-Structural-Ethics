@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "SERI",
-  "edition": "2026-12-30-observer",
+  "edition": "2026-12-30-observed-means",
   "baseline": "7a6389b7e9c1bd110f7064b487f33457fafd16a9",
   "tree": "4d08f18c2d920ffbcd03195f00ea29ae96c2ce8e",
   "sites_role": "collector",
@@ -437,17 +437,21 @@
     "tracking/sqlstate/compare_sqlite.py": "e92fee17d43e83118d81b057fd53f779fea7db91119e017f628776ab3dc08167",
     "tracking/sqlstate/load_trial.py": "920f6c3284b89a4e1f90f849843627c07e5c61732041654be43ef482bf8671cd",
     "tracking/sqlstate/test_compare_sqlite.py": "7b7e1d95244a1b4b4ea58056edd2145d2f9ecc854a4599da50abf1059d23f6eb",
-    "archives/2026-12-30-observer/README.md": "746fd1e098091d90979ca3f30d3e988204cc5a23e1d3a14d7cc48ffb481198f1",
+    "archives/2026-12-30-observer/README.md": "69159cddad504f3d2253ee66965e6c1d0d5ef45c44bd9b261eef8953b4a4f109",
     "archives/2026-12-30-observer/demo.json": "d649ab8f732ace77e8e4d4678845eb0a05efeb7d7975651154ee4719f838d0cd",
     "archives/2026-12-30-observer/demo.py": "bc0325fb244cb86affbd0a8395c1fcdb1a5400547f2d8ad778f715fe69015ecb",
     "archives/2026-12-30-observer/recount.json": "f5f1c6105b87c093a2cf63dfd7a9d00589f7651405a64f361ac3d4f9af76cea4",
     "archives/2026-12-30-observer/recount.py": "8cf0ef5a875b434158199228f3fd8755ada2b425d26aaf0f0227a4139c18dcbe",
-    "tracking/release/edition-2026-12-30-before-observer.json": "9cd301df94069ce663205e9d3006ea80afd697f230b0c11ab105873774037abb"
+    "tracking/release/edition-2026-12-30-before-observer.json": "9cd301df94069ce663205e9d3006ea80afd697f230b0c11ab105873774037abb",
+    "archives/2026-12-30-observer/means.json": "9b9d054c59663a33396e27ae961b4f1c822929c4a82cd6f30525f4ba926aa40d",
+    "archives/2026-12-30-observer/means.csv": "48676888a8a740e028228afdc26d6794c50a45590dbd46050b03938b3ebda981",
+    "archives/2026-12-30-observer/check_means.py": "8bab972f3f31ab0c5477cccd59a71123de6e41f430fa4deb1c85f005c8e1e7e8",
+    "tracking/release/edition-2026-12-30-before-observed-means.json": "243a0869838e13363e4ae8175e989163bc372568256b4e9b490828c8621471e2"
   },
   "predecessor": {
-    "path": "tracking/release/edition-2026-12-30-before-observer.json",
-    "sha256": "9cd301df94069ce663205e9d3006ea80afd697f230b0c11ab105873774037abb",
-    "source_revision": "6405e36c942635b2bb238a97787fa6d2bea9c7f7"
+    "path": "tracking/release/edition-2026-12-30-before-observed-means.json",
+    "sha256": "243a0869838e13363e4ae8175e989163bc372568256b4e9b490828c8621471e2",
+    "source_revision": "c5f6385d5146671a26c8ea3e69d1b9e0eb44920d"
   },
   "research_scope": "First-error review remains work in progress. Added constructed Arabic context checks only. Mathematical conventions, thresholds and adverse results are unchanged.",
   "guide_continuity": "Verified two insertions and recovered the 24 December reference byte for byte in memory. Original Arabic content unmodified.",
@@ -548,5 +552,9 @@
     "scope": "Three synthetic controls and an aggregate recount. No change to the score, thresholds, prerelease, readiness or trial data.",
     "held_out_validation": false,
     "public_testing_target": "PV-05"
+  },
+  "observed_means": {
+    "path": "archives/2026-12-30-observer/means.csv",
+    "scope": "Retrospective probability-law sensitivity of a local model. Arm means permit arithmetic verification only. No calibration, approval or threshold change."
   }
 }
