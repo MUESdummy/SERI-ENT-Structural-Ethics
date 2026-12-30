@@ -154,7 +154,16 @@
     "naẓm",
     "semantic transfer",
     "conditional entropy",
-    "الإنتروبيا الشرطية"
+    "الإنتروبيا الشرطية",
+    "ihkām.SLL",
+    "ihkam.SLL",
+    "إحكام",
+    "Arabic semantic scope",
+    "الحصر والاستثناء",
+    "speaker attribution",
+    "الإسناد",
+    "controlled multilingual dialogue",
+    "Reader 7"
   ],
   "citation": [
     {
@@ -335,6 +344,29 @@
         "ar"
       ],
       "description": "A lookup using adjacent words when available restored 1,197 of 2,517 exact Arabic forms, up from 1,139 at the same coverage. It still missed or withheld 1,320. A separate Unicode test found yes/no reversals in 1 of 24 question groups for Qwen and 2 of 24 for Gemma. These internal tests measure spelling and response stability. They establish no early warning advantage. SERI remains at v0.1. عند الاستعانة بالكلمتين المجاورتين متى أمكن، ارتفع عدد الصيغ العربية المستعادة بدقة من 1,139 إلى 1,197 من أصل 2,517، مع ثبات عدد الإجابات. بقي 1,320 موضعًا بين خطأ وامتناع. وفي اختبار منفصل لترميز يونيكود انعكست الإجابة بين «نعم» و«لا» في مجموعة واحدة من 24 لدى كوين ومجموعتين من 24 لدى جيمّا. يقيس الاختباران الرسم وثبات الإجابة، ولا يثبتان ميزة في الإنذار المبكر. بقي الإصدار SERI v0.1."
+    },
+    {
+      "@type": "Dataset",
+      "name": "ihkām.SLL · Study 18 · الحصر والاستثناء",
+      "url": "https://github.com/MUESdummy/ihkam-lang/blob/d675536df04c541ad3bec364098d282b1a78f91a/research/reader-18/counts.json",
+      "inLanguage": [
+        "ar",
+        "en"
+      ],
+      "description": "On 144 synthetic Arabic dialogues, Reader 7 made all four decisions correctly in 72, up from 46 for Reader 6. With its two restriction rules disabled and then enabled, Reader 7 interpreted both variants correctly at the changed turn in 1/24 and 18/24 Arabic pairs. Only 12/24 passed both complete dialogues strictly with the rules enabled. Across all three formats, unsupported answers rose from 71 to 74 out of 672 cases requiring restraint. Human review is pending. No Arabic advantage over English or added benefit with SERI has been established.",
+      "datePublished": "2026-12-30",
+      "citation": "https://github.com/MUESdummy/ihkam-lang/blob/d675536df04c541ad3bec364098d282b1a78f91a/research/reader-18/README.md",
+      "keywords": [
+        "ihkām.SLL",
+        "ihkam.SLL",
+        "إحكام",
+        "Arabic semantic scope",
+        "الحصر والاستثناء",
+        "speaker attribution",
+        "الإسناد",
+        "controlled multilingual dialogue",
+        "Reader 7"
+      ]
     }
   ],
   "relatedLink": [
@@ -395,5 +427,5 @@
     "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/sources.en.md",
     "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.en.md"
   ],
-  "dateModified": "2026-12-29"
+  "dateModified": "2026-12-30"
 }

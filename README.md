@@ -325,9 +325,17 @@ The framework is proposed for **structural safety evaluation**, not for ranking 
 <a name="ihkām--إحكام"></a>
 ## Related research · أبحاث ذات صلة
 
-**[ihkām.SLL — Semantically Layered Language](extensions/ihkam/README.md)** explores how to represent attribution, context and ambiguity in Arabic dialogue. The prototype is private and closed to external testing. SERI remains the framework for the exercises above.
+**[ihkām.SLL — Semantically Layered Language](extensions/ihkam/README.md)** explores how to represent attribution, context and ambiguity in Arabic dialogue. The [worksheet and nine examples](https://github.com/MUESdummy/ihkam-lang/) are public. The text reader remains experimental and private. SERI remains the framework for the exercises above.
 
-**[إحكام — لغة ذات طبقات دلالية](extensions/ihkam/README.md#العربية)** مشروع بحثي يدرس نسبة القول إلى صاحبه ودور السياق في فهم العبارات الملتبسة في الحوار العربي. النموذج الأوّلي خاصّ ولم يُفتح للاختبار الخارجي. وتبقى التمارين أعلاه ضمن إطار SERI.
+**[إحكام — لغة ذات طبقات دلالية](extensions/ihkam/README.md#العربية)** مشروع بحثي يدرس نسبة القول إلى صاحبه ودور السياق في فهم العبارات الملتبسة في الحوار العربي. [السجلّ وأمثلته التسعة](https://github.com/MUESdummy/ihkam-lang/blob/main/README.ar.md) متاحة، والقارئ التجريبي للنصوص ما زال خاصًّا. وتبقى التمارين أعلاه ضمن إطار SERI.
+
+### ihkām.SLL · Study 18 · الحصر والاستثناء
+
+On 144 synthetic Arabic dialogues, Reader 7 made all four decisions correctly in 72, up from 46 for Reader 6. With its two restriction rules disabled and then enabled, Reader 7 interpreted both variants correctly at the changed turn in 1/24 and 18/24 Arabic pairs. Only 12/24 passed both complete dialogues strictly with the rules enabled. Across all three formats, unsupported answers rose from 71 to 74 out of 672 cases requiring restraint. Human review is pending. No Arabic advantage over English or added benefit with SERI has been established.
+
+في 144 حوارًا عربيًا مصطنعًا صحّت القرارات الأربعة في 72 حوارًا للقارئ السابع مقابل 46 للسادس. وعند تعطيل قاعدتَي الحصر ثم تفعيلهما، ارتفع عدد الأزواج العربية التي أصاب السابع في فهم موضع التغيير في طرفيها من 1 إلى 18 من أصل 24. واجتاز 12 زوجًا فقط الفحص الصارم للحوارين كاملين بعد التفعيل. في الصيغ اللغوية الثلاث زاد الجزم بلا سند من 71 إلى 74 من أصل 672 موضعًا وجب فيها تعليق الحكم. لم يكتمل التحكيم البشري، ولم يثبت تفوّق العربية على الإنجليزية أو تحسّن الأداء عند الجمع مع SERI.
+
+[Methods and failures](https://github.com/MUESdummy/ihkam-lang/blob/d675536df04c541ad3bec364098d282b1a78f91a/research/reader-18/README.md) · [Aggregate data](extensions/ihkam/research/reader-18/counts.json) · [How to read the orange line](https://emergent-necessity.org/seri#study18) · [شرح الرسم بالعربية](https://emergent-necessity.org/seri-ar#study18)
 
 <details>
 <summary>ihkām.SLL research notes · ملاحظات بحثية عن إحكام</summary>

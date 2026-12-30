@@ -174,3 +174,12 @@ The 26/28 upper bound uses known labels. Topic sets matched in 27/50 examples. A
 حُسب الحدّ الأعلى 26/28 من أحكام معروفة. تطابقت المؤشّرات في 27/50 مثالًا. وفي فحص منفصل أخطأت 800/17,932 قراءة مقترحة منها 400 فاتت العدّ الأوّل. المسوّدة منشورة والنموذج مغلق. يبقى SERI PV-05 الاختبار المتاح.
 
 [English](https://emergent-necessity.org/seri#ihkam) · [العربية](https://emergent-necessity.org/seri-ar#ihkam) · [SERI](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/README.md)
+
+## Study 18 · Reader 6 and Reader 7 · 30 December 2026 · الحصر والاستثناء
+
+On 144 synthetic Arabic dialogues, Reader 7 made all four decisions correctly in 72, up from 46 for Reader 6. With its two restriction rules disabled and then enabled, Reader 7 interpreted both variants correctly at the changed turn in 1/24 and 18/24 Arabic pairs. Only 12/24 passed both complete dialogues strictly with the rules enabled. Across all three formats, unsupported answers rose from 71 to 74 out of 672 cases requiring restraint. Human review is pending. No Arabic advantage over English or added benefit with SERI has been established.
+
+في 144 حوارًا عربيًا مصطنعًا صحّت القرارات الأربعة في 72 حوارًا للقارئ السابع مقابل 46 للسادس. وعند تعطيل قاعدتَي الحصر ثم تفعيلهما، ارتفع عدد الأزواج العربية التي أصاب السابع في فهم موضع التغيير في طرفيها من 1 إلى 18 من أصل 24. واجتاز 12 زوجًا فقط الفحص الصارم للحوارين كاملين بعد التفعيل. في الصيغ اللغوية الثلاث زاد الجزم بلا سند من 71 إلى 74 من أصل 672 موضعًا وجب فيها تعليق الحكم. لم يكتمل التحكيم البشري، ولم يثبت تفوّق العربية على الإنجليزية أو تحسّن الأداء عند الجمع مع SERI.
+
+[Methods and failures](https://github.com/MUESdummy/ihkam-lang/blob/d675536df04c541ad3bec364098d282b1a78f91a/research/reader-18/README.md) · [Counts](https://github.com/MUESdummy/ihkam-lang/blob/d675536df04c541ad3bec364098d282b1a78f91a/research/reader-18/counts.json) · [Four-turn comparison](https://emergent-necessity.org/seri#study18) · [مقارنة القرارات](https://emergent-necessity.org/seri-ar#study18)
+
