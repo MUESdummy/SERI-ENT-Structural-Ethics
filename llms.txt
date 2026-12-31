@@ -205,3 +205,12 @@ On 144 synthetic Arabic dialogues, Reader 7 made all four decisions correctly in
 
 [Methods and failures](https://github.com/MUESdummy/ihkam-lang/blob/d675536df04c541ad3bec364098d282b1a78f91a/research/reader-18/README.md) · [Counts](https://github.com/MUESdummy/ihkam-lang/blob/d675536df04c541ad3bec364098d282b1a78f91a/research/reader-18/counts.json) · [Four-turn comparison](https://emergent-necessity.org/seri#study18) · [مقارنة القرارات](https://emergent-necessity.org/seri-ar#study18)
 
+## ihkām.SLL · Phase 1 · التعرّف على التصريح بعدم المعرفة · 2027-01-01
+
+The original rules recognized 4 of 12 familiar Arabic forms. The expanded rules recognized 11. Across 4,791 occurrences recognition rose from 1,545 (32.25%) to 4,338 (90.54%). Both versions recorded 0 false triggers in 2,485 controls repeating six forms. All 453 misses involved one form. Recovery and generalization remain unverified.
+
+بعد توسيع القواعد ارتفع عدد الصيغ التي تعرّف عليها القارئ من 4 إلى 11 من أصل 12 صيغة عربية مألوفة. في 4,791 حالة ارتفع العدد من 1,545 (32.25%) إلى 4,338 (90.54%). سجّلت كلتا النسختين صفر حالات تفعيل خاطئ في 2,485 حالة ضابطة تكرّرت فيها ستّ صيغ. انحصرت الإخفاقات الـ453 في صيغة واحدة. لم يُحسم نجاح استئناف الحوار أو التعميم.
+
+- [English evidence and limitations](https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/README.md) · [الأعداد والحدود](https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/README.ar.md)
+- [Counts · الأعداد](https://raw.githubusercontent.com/MUESdummy/ihkam-lang/main/research/uncertainty/counts.json) · [Recount · فحص الحساب](https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/check.py)
+- [English guide](https://emergent-necessity.org/seri#ihkam-uncertainty) · [الدليل العربي](https://emergent-necessity.org/seri-ar#ihkam-uncertainty)

@@ -1,12 +1,24 @@
 # ihkām.SLL — Semantically Layered Language
 
-**[إحكام — لغة ذات طبقات دلالية](#العربية)** · `ihkam.SLL` · Exploratory alpha · 29 December 2026
+**[إحكام — لغة ذات طبقات دلالية](#العربية)** · `ihkam.SLL` · Exploratory alpha · 1 January 2027
 
 [Research edition 01](editions/01/README.md) · [Aggregate data](editions/01/results.json) · [Offline example](editions/01/README.md#run-the-example) · [Project status](status.json)
 
 ihkām.SLL is a research project exploring the design of a formal language for Arabic dialogue. Across a conversation, how can we distinguish what a speaker said, what the context clarifies and what the evidence supports? When does ambiguity change the answer?
 
 **The research notes are public. The prototype remains private, under development and closed to external testing.** It has yet to be validated and is not ready for deployment. To test your own model, use [SERI’s PV-05 exercise](../../archives/2026-12-27-pv05/TRY.md). SERI v0.1, its scoring rules and its thresholds remain unchanged.
+
+### How often did ihkām recognize “I don’t know”?
+
+The earlier rules recognized «لا أعلم» but missed «لا أدري». Both mean “I don’t know” here. Expanding the list of accepted phrases and handling more punctuation and spacing variants raised coverage from **4 to 11 of 12 written forms**.
+
+Across the same 4,791 scripted occurrences, recognition rose from **1,545 (32.25%) to 4,338 (90.54%)**. Both versions recorded **0 false triggers in 2,485 controls**. Those controls repeated just six written forms.
+
+All 453 misses involved «لا أعلم، حقًّا» (“I really don’t know”). Of the recognized cases, 2,793 ended before the next reply and 1,545 froze after repeated uncertainty. This measures recognition of familiar wording. Recovery and performance on unseen conversations remain open.
+
+The 2,793 extra recognitions include 1,571 from four phrasings and 1,222 from three punctuation or spacing variants. The six control forms covered quoted speech, partial statements, negative replies and refusals. These are subsets of the earlier wording test. Developers knew the inputs. No new model or human trial took place.
+
+[Full breakdown and limitations](https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/README.md) · [Aggregate data](https://raw.githubusercontent.com/MUESdummy/ihkam-lang/main/research/uncertainty/counts.json) · [Check the arithmetic](https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/check.py)
 
 ### When would you ask for clarification?
 
@@ -70,13 +82,25 @@ The proposed next step is a small, offline review with independent Arabic reader
 
 <div dir="rtl">
 
-**إحكام — لغة ذات طبقات دلالية** · <bdi>ihkām.SLL</bdi> · مرحلة ألفا استكشافية · ٢٩ ديسمبر ٢٠٢٦
+**إحكام — لغة ذات طبقات دلالية** · <bdi>ihkām.SLL</bdi> · مرحلة ألفا استكشافية · ١ يناير ٢٠٢٧
 
 [النشرة البحثية 01](editions/01/ar.md) · [النتائج المجمّعة](editions/01/results.json) · [تجربة المثال](editions/01/ar.md#تجربة-المثال) · [حالة المشروع](status.json)
 
 «إحكام» مشروع بحثي يستكشف تصميم لغة صورية للحوار العربي. كيف نميّز على امتداد الحوار بين ما قاله المتكلّم، وما يساعدنا السياق على فهمه، وما يسنده الدليل؟ ومتى يغيّر الالتباس الجواب المطلوب؟
 
 **الملاحظات البحثية متاحة للقراءة. أمّا النموذج الأوّلي فخاصّ، وما زال قيد التطوير، ولم يُفتح للاختبار الخارجي.** لم تثبت صلاحيته بعد، وهو غير جاهز للاستخدام الفعلي. لاختبار نموذجك أنت، ابدأ [بتمرين PV-05 من SERI](../../archives/2026-12-27-pv05/TRY.md). بقي مؤشر SERI في الإصدار 0.1 من دون تغيير في طريقة حسابه أو عتباته.
+
+### كم مرّة تعرّف إحكام على قول المتكلّم إنّه لا يعلم؟
+
+تعرّفت القواعد السابقة على «لا أعلم» وفاتتها «لا أدري»، مع أنّهما تؤدّيان المعنى نفسه هنا. أضفنا عبارات إلى قائمة الصيغ المقبولة ووسّعنا معالجة الترقيم والمسافات، فارتفع عدد الصيغ التي تعرّف عليها النظام **من 4 إلى 11 من أصل 12 صيغة مكتوبة**.
+
+عند إعادة اختبار الحالات المصطنعة نفسها وعددها 4,791، ارتفع التعرّف من **1,545 حالة (32.25%) إلى 4,338 حالة (90.54%)**. وسجّلت كلتا النسختين **صفر حالات تفعيل خاطئ في 2,485 حالة ضابطة** تكرّرت فيها ستّ صيغ مكتوبة فقط.
+
+انحصرت الإخفاقات الـ453 في «لا أعلم، حقًّا». ومن الحالات التي تعرّف عليها النظام، انتهى التسجيل في 2,793 حالة قبل ورود الردّ التالي، وتوقّف الحوار في 1,545 حالة بعد تكرار التصريح بعدم المعرفة. يقيس الاختبار التعرّف على صيغ مألوفة. ويبقى نجاح استئناف الحوار والأداء في محادثات جديدة سؤالين مفتوحين.
+
+من أصل 2,793 حالة إضافية، جاءت 1,571 من أربع عبارات و1,222 من ثلاث صيغ اختلف فيها الترقيم أو التباعد. وشملت الصيغ الضابطة الستّ كلامًا منقولًا وعبارات جزئية وردودًا بالنفي ورفض الإجابة. تنتمي هذه الحالات إلى اختبار الصياغة السابق. عرف المطوّرون المدخلات. ولم تُجرَ تجربة جديدة على نماذج أو مشاركين.
+
+[التفصيل والحدود](https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/README.ar.md) · [البيانات المجمّعة](https://raw.githubusercontent.com/MUESdummy/ihkam-lang/main/research/uncertainty/counts.json) · [مراجعة الحساب](https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/check.py)
 
 ### متى نطلب التوضيح؟
 

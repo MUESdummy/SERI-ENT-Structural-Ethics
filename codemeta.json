@@ -376,6 +376,47 @@
         "en"
       ],
       "description": "Replay a precommitted comparison of SERI, raw answer perplexity and entropy on 320 controlled Arabic dialogues. Only 76 qualified. SERI ranked above entropy at two turns and above perplexity at three on point estimates alone. It did not establish an advantage over both at either lead. The model always chose the first listed opening option."
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/counts.json",
+      "url": "https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/counts.json",
+      "name": "ihkām.SLL · Arabic uncertainty recognition | رصد التصريح بعدم المعرفة",
+      "datePublished": "2027-01-01",
+      "inLanguage": [
+        "en",
+        "ar"
+      ],
+      "description": [
+        {
+          "@value": "The original rules recognized 4 of 12 familiar Arabic forms. The expanded rules recognized 11. Across 4,791 occurrences recognition rose from 1,545 (32.25%) to 4,338 (90.54%). Both versions recorded 0 false triggers in 2,485 controls repeating six forms. All 453 misses involved one form. Recovery and generalization remain unverified.",
+          "@language": "en"
+        },
+        {
+          "@value": "بعد توسيع القواعد ارتفع عدد الصيغ التي تعرّف عليها القارئ من 4 إلى 11 من أصل 12 صيغة عربية مألوفة. في 4,791 حالة ارتفع العدد من 1,545 (32.25%) إلى 4,338 (90.54%). سجّلت كلتا النسختين صفر حالات تفعيل خاطئ في 2,485 حالة ضابطة تكرّرت فيها ستّ صيغ. انحصرت الإخفاقات الـ453 في صيغة واحدة. لم يُحسم نجاح استئناف الحوار أو التعميم.",
+          "@language": "ar"
+        }
+      ],
+      "measurementTechnique": "Known synthetic replay, occurrence counts",
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://raw.githubusercontent.com/MUESdummy/ihkam-lang/main/research/uncertainty/counts.json"
+      },
+      "subjectOf": [
+        {
+          "@type": "TechArticle",
+          "url": "https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/README.md",
+          "inLanguage": "en",
+          "name": "ihkām.SLL · Recognizing “I don’t know” in a fixed Arabic replay"
+        },
+        {
+          "@type": "TechArticle",
+          "url": "https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/README.ar.md",
+          "inLanguage": "ar",
+          "name": "إحكام · التعرّف على التصريح بعدم المعرفة في محاكاة عربية ثابتة"
+        }
+      ]
     }
   ],
   "relatedLink": [
@@ -436,7 +477,12 @@
     "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/sources.en.md",
     "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.en.md",
     "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-30-arabic-lead/results.json",
-    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-30-arabic-lead/observations.csv"
+    "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-30-arabic-lead/observations.csv",
+    "https://raw.githubusercontent.com/MUESdummy/ihkam-lang/main/research/uncertainty/counts.json",
+    "https://emergent-necessity.org/seri#ihkam-uncertainty",
+    "https://emergent-necessity.org/seri-ar#ihkam-uncertainty",
+    "https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/README.md",
+    "https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/README.ar.md"
   ],
-  "dateModified": "2026-12-31"
+  "dateModified": "2027-01-01"
 }
