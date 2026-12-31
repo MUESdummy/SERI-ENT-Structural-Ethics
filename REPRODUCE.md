@@ -12,7 +12,7 @@ From the [release page](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/
 - [SERI-v0.1-research.manifest.json](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SERI-v0.1-research.manifest.json) identifies the source commit, sizes and SHA-256 values.
 - [SHA256SUMS](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SHA256SUMS) lists the two download hashes. Compare with the hashes displayed by GitHub. Checksums detect byte changes. They do not independently authenticate authorship.
 
-GitHub's automatic source archives contain the source tree without the generated inventory. Use the named ZIP for these instructions. The sealed TBoS collection stays in Git and is excluded from the export. These public checks require no archive key or model API.
+GitHub's automatic source archives contain the source tree without the generated inventory. Use the named ZIP for these instructions. Protected inputs are excluded from the release and are unnecessary for reproduction. These public checks require no archive key or model API.
 
 ## Check the files and recount two studies
 
@@ -68,7 +68,7 @@ Cite **ENT Program, Structural Ethics Readiness Index (SERI) v0.1, Research & Re
 
 **إصدار البحث وإعادة الاختبار من SERI v0.1 · 27 ديسمبر 2026.** ما زال الإنذار المبكر قبل مخالفة القاعدة سؤالًا بحثيًا مفتوحًا. يحفظ هذا الإصدار النتائج السابقة، بما فيها النتائج المخالفة للفرضية، من دون تغيير معادلات القياس أو عتباته.
 
-نزّل الملفات الثلاثة من [صفحة الإصدار](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research). اختر الملف المسمّى `SERI-v0.1-research.zip`، وتحقّق من بصمته قبل فكّ الضغط وفق الأوامر أعلاه. نفّذ الأمر `python3 -IB release/verify.py --recount` داخل المجلد الناتج لإعادة حساب النتائج من السجلات المحفوظة. ولإعادة التجربتين كاملتين، ثبّت المتطلبات في بيئة منفصلة ثم استخدم الخيار `--full`. يبقى الأرشيف المختوم في مستودع Git خارج حزمة التنزيل.
+نزّل الملفات الثلاثة من [صفحة الإصدار](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research). اختر الملف المسمّى `SERI-v0.1-research.zip`، وتحقّق من بصمته قبل فكّ الضغط وفق الأوامر أعلاه. نفّذ الأمر `python3 -IB release/verify.py --recount` داخل المجلد الناتج لإعادة حساب النتائج من السجلات المحفوظة. ولإعادة التجربتين كاملتين، ثبّت المتطلبات في بيئة منفصلة ثم استخدم الخيار `--full`. لا تشمل حزمة الإصدار المواد المحميّة، ولا تتطلّب إعادة الاختبار الاطّلاع عليها.
 
 تضمّ كل تجربة 50,000 حوار عربي مُحاكى بصيغ مترابطة. لا يصحّ جمع التجربتين في عيّنة واحدة. تعادل تعليق الحكم واستئنافه (ESR) مع قاعدتين أبسط منه. وفي فحص استقلال الأدلة (SIE)، بلغت نسبة الخطأ 36.16% مقابل 34.81% متوقعة للتصويت الانتقائي عند تساوي عدد الإجابات وتوزيع الحالات المتساوية في هامش التصويت بالتناسب. وتعادل الجمع بين الأداتين مع ESR في الخسارة المحددة مسبقًا. تطابق النتائج عند إعادة الاختبار يبيّن إمكان إعادة الحساب، وتبقى فعالية الإنذار المبكر بحاجة إلى اختبار مستقل.
 

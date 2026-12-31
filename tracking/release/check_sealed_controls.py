@@ -2,7 +2,7 @@
 import hashlib
 import json
 import unittest
-from check_sealed_archive import check_inventory, verify
+from check_sealed_archive import check_inventory, check_public, verify
 
 
 class ArchiveChecks(unittest.TestCase):
@@ -15,6 +15,16 @@ class ArchiveChecks(unittest.TestCase):
     def run_check(self):
         self.data["volumes.json"] = json.dumps(self.doc).encode()
         return verify(self.data, self.data.__getitem__)
+
+    def test_public_boundary(self):
+        old = {"record": "a" * 40}
+        check_public({"src/example.py": "b" * 40}, old)
+        with self.assertRaisesRegex(ValueError, "protected object"):
+            check_public({"renamed.txt": "a" * 40}, old)
+        for name in ("archives/TBoS/part", "TBoS_001.zip", "nested/TＢoS/part",
+                     "new.BIN", "a.PEM.bak", ".env.local", "x/p.key", "SERI-Continuity/file"):
+            with self.subTest(name=name), self.assertRaisesRegex(ValueError, "restricted"):
+                check_public({name: "b" * 40}, old)
 
     def test_counts(self):
         self.assertEqual(self.run_check(), dict(manifests=1, groups=1, parts=2, standalone=1))

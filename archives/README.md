@@ -94,4 +94,4 @@ Among 135 follow-ups where both neutral answers were correct, Qwen answered corr
 | 19 December 2026 | [How much variation came from sampling?](2026-12-19-sampling/README.md) |
 | 18 December 2026 | [Methods and evidence](2026-12-18-methods/README.md) |
 
-[Arabic research notes](../archive/languages/arabic/README.md) · [Sealed TBoS archive · Git only](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/TBoS)
+[Arabic research notes](../archive/languages/arabic/README.md)
