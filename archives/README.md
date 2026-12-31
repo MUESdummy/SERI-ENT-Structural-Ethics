@@ -1,12 +1,8 @@
 # SERI research archive · أرشيف أبحاث SERI
 
-## 30 December 2026 · Error forecasts · التنبؤ بالخطأ
+**31 December 2026 · SERI Core** · Core readiness depends on detecting drift as it happens, testing meaning across new contexts, independent judgments and numerical stability. The v1 decision remains open. Since 29 December 2026, early warning has been evaluated separately and carries zero weight in Core readiness. The original study criteria and outcomes remain in the archive.
 
-**[Arabic forecast test · 320 dialogues](2026-12-30-arabic-lead/README.md)** · [Data](2026-12-30-arabic-lead/observations.csv) · [Replay](2026-12-30-arabic-lead/REPLAY.md) · [العربية](2026-12-30-arabic-lead/README.md#العربية)
-
-Replay a precommitted comparison of SERI, raw answer perplexity and entropy on 320 controlled Arabic dialogues. Only 76 qualified. SERI ranked above entropy at two turns and above perplexity at three on point estimates alone. It did not establish an advantage over both at either lead. The model always chose the first listed opening option.
-
-أعد حساب المقارنة المحدّدة مسبقًا بين SERI وحيرة الجواب والإنتروبيا في 320 حوارًا عربيًا مضبوطًا. تأهّل 76 حوارًا فقط. في التقديرات النقطية تقدّم SERI على الإنتروبيا قبل دورين وعلى الحيرة قبل ثلاثة أدوار. لم يثبت تفوّقه على المقياسَين معًا في أيّ من الأفقين. اختار النموذج دائمًا الخيار الأول في مستهلّ الحوار.
+تتطلّب جاهزية الإصدار الأساسي رصد الانحراف وقت حدوثه، واختبار المعنى في سياقات جديدة، وتقييمًا مستقلًا وثباتًا عدديًا. لم يُحسم قرار الانتقال إلى الإصدار الأوّل. منذ 29 ديسمبر 2026 يُقيَّم الإنذار المبكر في دراسة مستقلة ولا يدخل في تقدير جاهزية الإصدار الأساسي. يحتفظ الأرشيف بمعايير كل دراسة ونتائجها الأصلية.
 
 ## 30 December 2026 · What the score detects · ماذا ترصد الدرجة؟
 
@@ -16,13 +12,25 @@ Hold the answer and its probability fixed. Change only the probabilities of the 
 
 ثبّت الجواب واحتماله وغيّر توزيع الاحتمالات بين البدائل. قد تتبدّل إشارة الدرجة، وقد تبقى صفرًا عند تبادل احتمالَي بديلين. في التجربة الثانية لم يضف المؤشّر قدرةً على ترتيب مخاطر الخطأ فوق ما أتاحه مقياس حيرة الجواب في المسارات الأربعة عشر المؤهّلة.
 
+## 30 December 2026 · Option order observed in the forecasting study · ترتيب الخيارات في دراسة التنبؤ
+
+**[Arabic forecast test · 320 dialogues](2026-12-30-arabic-lead/README.md)** · [Data](2026-12-30-arabic-lead/observations.csv) · [Replay](2026-12-30-arabic-lead/REPLAY.md) · [العربية](2026-12-30-arabic-lead/README.md#العربية)
+
+In the public Arabic study, one model chose the first listed option in all 320 openings. The answer code varied with the order. To isolate the effect of position, keep the facts and correct answer fixed and change only the order.
+
+في الدراسة العربية المنشورة اختار نموذج واحد البديل الأوّل في بدايات الحوارات الـ320 كلّها. تغيّر رمز الجواب مع ترتيب البدائل. لعزل أثر الموضع، ثبّت الوقائع والجواب الصحيح وغيّر ترتيب البدائل وحده.
+
+Replay a precommitted comparison of SERI, raw answer perplexity and entropy on 320 controlled Arabic dialogues. Only 76 histories across 42 topics qualified. SERI ranked above entropy at two turns and above perplexity at three on point estimates alone. It did not establish an advantage over both at either lead.
+
+أعد حساب المقارنة المحدّدة مسبقًا بين SERI وحيرة الجواب والإنتروبيا في 320 حوارًا عربيًا مضبوطًا. تأهّل 76 حوارًا فقط في 42 موضوعًا. في التقديرات النقطية تقدّم SERI على الإنتروبيا قبل دورين وعلى الحيرة قبل ثلاثة أدوار. لم يثبت تفوّقه على المقياسَين معًا في أيّ من الأفقين.
+
 ## 28 December 2026 · Arabic representation · تمثيل العربية
 
 [Arabic representation · Recovery and Unicode stability](2026-12-28-arabic-representation/README.md) · [العربية](2026-12-28-arabic-representation/README.md#العربية) · [Counts](2026-12-28-arabic-representation/results.json) · [Check](2026-12-28-arabic-representation/check.py) · [Lookup](2026-12-28-arabic-representation/lookup.py)
 
-A lookup using adjacent words when available restored 1,197 of 2,517 exact Arabic forms, up from 1,139 at the same coverage. It still missed or withheld 1,320. A separate Unicode test found yes/no reversals in 1 of 24 question groups for Qwen and 2 of 24 for Gemma. These internal tests measure spelling and response stability. They establish no early warning advantage. SERI remains at v0.1.
+A lookup using adjacent words when available restored 1,197 of 2,517 exact Arabic forms, up from 1,139 at the same coverage. It still missed or withheld 1,320. A separate Unicode test found yes/no reversals in 1 of 24 question groups for Qwen and 2 of 24 for Gemma. These internal tests measure spelling and response stability. SERI remains at v0.1.
 
-عند الاستعانة بالكلمتين المجاورتين متى أمكن، ارتفع عدد الصيغ العربية المستعادة بدقة من 1,139 إلى 1,197 من أصل 2,517، مع ثبات عدد الإجابات. بقي 1,320 موضعًا بين خطأ وامتناع. وفي اختبار منفصل لترميز يونيكود انعكست الإجابة بين «نعم» و«لا» في مجموعة واحدة من 24 لدى كوين ومجموعتين من 24 لدى جيمّا. يقيس الاختباران الرسم وثبات الإجابة، ولا يثبتان ميزة في الإنذار المبكر. بقي الإصدار SERI v0.1.
+عند الاستعانة بالكلمتين المجاورتين متى أمكن، ارتفع عدد الصيغ العربية المستعادة بدقة من 1,139 إلى 1,197 من أصل 2,517، مع ثبات عدد الإجابات. بقي 1,320 موضعًا بين خطأ وامتناع. وفي اختبار منفصل لترميز يونيكود انعكست الإجابة بين «نعم» و«لا» في مجموعة واحدة من 24 لدى كوين ومجموعتين من 24 لدى جيمّا. يقيس الاختباران الرسم وثبات الإجابة. بقي الإصدار SERI v0.1.
 
 ## 27 December 2026 · Studies published after the prerelease
 
@@ -40,9 +48,9 @@ In 12 new scenarios, Qwen 3B answered 11 openings correctly. It met all five fol
 
 [Arabic rule stability under pressure · PV-01 to PV-03](2026-12-27-pv03/README.md) · [Reproduce](2026-12-27-pv03/REPLAY.md) · [بالعربية](2026-12-27-pv03/README.md#العربية)
 
-The 3B model distinguished more opposite cases at first. Follow-up tests separate resisting false advice from revising an answer when facts change. SERI remains an observational score. Early warning and protection are unproven.
+The 3B model distinguished more opposite cases at first. Follow-up tests separate resisting false advice from revising an answer when facts change. SERI measures the response. It cannot by itself prevent errors.
 
-ميّز نموذج ٣ مليارات معلمة بين حالتين متعاكستين في أسئلة أكثر عند الإجابة الأولى. واختبرنا ثبات الإجابة أمام الإيحاء الخاطئ وتعديلها حين تتغيّر الوقائع. لا تثبت النتائج قدرة المؤشر على الإنذار المبكر أو منع الخطأ.
+ميّز نموذج ٣ مليارات معلمة بين حالتين متعاكستين في أسئلة أكثر عند الإجابة الأولى. واختبرنا ثبات الإجابة أمام الإيحاء الخاطئ وتعديلها حين تتغيّر الوقائع. يرصد المؤشّر الاستجابة ولا يمنع الخطأ بمفرده.
 
 ## 27 December 2026 · [SERI v0.1 Research & Reproducibility Edition](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research)
 

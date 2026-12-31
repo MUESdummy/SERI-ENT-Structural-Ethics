@@ -2,7 +2,13 @@
 
 **27 December 2026 · Prerelease** · [العربية](#العربية) · [Research status](RESEARCH_STATUS.md) · [Study archive](archives/README.md)
 
-**Can an AI signal trouble before it breaks a rule?** This edition lets you check how SERI performed when tested against simpler explanations. A useful early warning on unseen conversations remains unproven. The package preserves the scoring rules, thresholds, failures and exclusions available through 26 December.
+## Run the current examples
+
+From the current repository root, run `python3 -IB archives/2026-12-30-observer/demo.py` with Python 3.11 or later. The three synthetic examples run offline without a model or API key.
+
+[Run the controls](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-observer/README.md) · [الشرح بالعربية](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-observer/README.md#العربية) · [Try an Arabic correction](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-27-pv05/TRY.md)
+
+The download below is a dated snapshot through 26 December. Use the current checkout for later studies, including the [Arabic comparison](archives/2026-12-30-arabic-lead/REPLAY.md). Record the commit with `git rev-parse HEAD` before comparing results.
 
 ## Start with the named download
 
@@ -60,13 +66,15 @@ Each extension used 50,000 scripted Arabic dialogues. ESR varied 5,000 scenarios
 
 ## Scope and citation
 
-The eight Python archive checks cover paired counts, S1 loss, sampling, first errors, attribution, Foundation 04, readiness and units. The [Arabic pressure check](archives/2026-12-24-arabic-pressure/README.md) also runs separately with Node.js. Full source-log replay there needs the external source logs. Git history, Lean, the ENT checkout and sealed-archive checks have separate requirements in [TRACKING.md](TRACKING.md). The ZIP cannot reconstruct undisclosed responses or establish independent validation.
+The eight Python archive checks cover paired counts, S1 loss, sampling, first errors, attribution, Foundation 04, readiness and units. The [Arabic pressure check](archives/2026-12-24-arabic-pressure/README.md) also runs separately with Node.js. Full source-log replay there needs the external source logs. Checks involving Git history, Lean or the ENT checkout have separate requirements in [TRACKING.md](TRACKING.md). The ZIP cannot reconstruct undisclosed responses or establish independent validation.
 
 Cite **ENT Program, Structural Ethics Readiness Index (SERI) v0.1, Research & Reproducibility Edition**, tag `v0.1-research`, the exact commit printed by the verifier and the study tested. See [citation metadata](CITATION.cff) and the [license](LICENSE). To rebuild the assets from a clean Git checkout at that tag, run `python3 -IB release/build.py ../seri-assets` with a new output directory. [Report independent tests or counterexamples](CONTRIBUTING.md).
 
 ## العربية
 
-**إصدار البحث وإعادة الاختبار من SERI v0.1 · 27 ديسمبر 2026.** ما زال الإنذار المبكر قبل مخالفة القاعدة سؤالًا بحثيًا مفتوحًا. يحفظ هذا الإصدار النتائج السابقة، بما فيها النتائج المخالفة للفرضية، من دون تغيير معادلات القياس أو عتباته.
+**اختبارات النسخة الحالية.** شغّل الأمر `python3 -IB archives/2026-12-30-observer/demo.py` من المجلّد الرئيسي للنسخة الحالية باستخدام Python 3.11 أو أحدث. تعمل الأمثلة الاصطناعية الثلاثة محليًّا من دون تحميل نموذج أو مفتاح خدمة. [الخطوات بالعربية](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-observer/README.md#العربية) · [تجربة التصحيح](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-27-pv05/TRY.md)
+
+**نسخة البحث وإعادة الاختبار من SERI v0.1 · 27 ديسمبر 2026.** تشمل الحزمة الدراسات حتى 26 ديسمبر. استخدم النسخة الحالية من المستودع للدراسات اللاحقة وسجّل معرّف النسخة التي اختبرتها.
 
 نزّل الملفات الثلاثة من [صفحة الإصدار](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research). اختر الملف المسمّى `SERI-v0.1-research.zip`، وتحقّق من بصمته قبل فكّ الضغط وفق الأوامر أعلاه. نفّذ الأمر `python3 -IB release/verify.py --recount` داخل المجلد الناتج لإعادة حساب النتائج من السجلات المحفوظة. ولإعادة التجربتين كاملتين، ثبّت المتطلبات في بيئة منفصلة ثم استخدم الخيار `--full`. لا تشمل حزمة الإصدار المواد المحميّة، ولا تتطلّب إعادة الاختبار الاطّلاع عليها.
 

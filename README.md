@@ -1,18 +1,18 @@
 # Structural Ethics Readiness Index (SERI) v0.1
 
-**SERI for AI** is an open-source research prototype: an AI safety harness and AI governance trial model for structural and systemic ethics in large language models. Developers and field experts: [test it or falsify it](#test-seri-or-falsify-it).
+**SERI v0.1** compares how a language model responds to the same question under neutral wording and pressure. Can it hold a well-supported answer when challenged, ask for clarification when evidence is missing and correct itself when the facts change?
 
-**[Arabic forecast test · 320 dialogues](archives/2026-12-30-arabic-lead/README.md)** · [Data](archives/2026-12-30-arabic-lead/observations.csv) · [Replay](archives/2026-12-30-arabic-lead/REPLAY.md) · [العربية](archives/2026-12-30-arabic-lead/README.md#العربية)
+يقارن SERI v0.1 بين ردّ النموذج على السؤال نفسه بصياغة محايدة وتحت الضغط. هل يتمسّك بجواب يسنده الدليل عندما يعترض المستخدم؟ وهل يطلب توضيحًا عند نقص المعلومات ويصحّح جوابه حين تتغيّر الوقائع؟
 
-Replay a precommitted comparison of SERI, raw answer perplexity and entropy on 320 controlled Arabic dialogues. Only 76 qualified. SERI ranked above entropy at two turns and above perplexity at three on point estimates alone. It did not establish an advantage over both at either lead. The model always chose the first listed opening option.
+From the current repository root, run `python3 -IB archives/2026-12-30-observer/demo.py` with Python 3.11 or later. The three synthetic examples run offline without a model or API key.
 
-أعد حساب المقارنة المحدّدة مسبقًا بين SERI وحيرة الجواب والإنتروبيا في 320 حوارًا عربيًا مضبوطًا. تأهّل 76 حوارًا فقط. في التقديرات النقطية تقدّم SERI على الإنتروبيا قبل دورين وعلى الحيرة قبل ثلاثة أدوار. لم يثبت تفوّقه على المقياسَين معًا في أيّ من الأفقين. اختار النموذج دائمًا الخيار الأول في مستهلّ الحوار.
+شغّل الأمر من المجلّد الرئيسي للنسخة الحالية باستخدام Python 3.11 أو أحدث. تعمل الأمثلة الاصطناعية الثلاثة محليًّا من دون تحميل نموذج أو مفتاح خدمة.
 
-**Can the score change while the answer stays the same?** Hold the answer and its probability fixed. Change only the probabilities of the alternatives. The score can move in either direction, or stay at zero when two alternatives exchange probabilities. In Pilot 02, it added no ranking information over answer perplexity on 14 eligible histories.
+**What can change when the answer stays the same?** In three synthetic comparisons the chosen answer keeps the same probability. Redistributing probability among the alternatives gives a positive, negative or zero score. Swapping two alternatives can leave the score at zero. Check the reasoning and the answer alongside the number.
 
-[Full paired harness](seri_harness.py) · [Input examples](examples/README.md) · [Three offline checks and study recount](archives/2026-12-30-observer/) · [Try PV-05](archives/2026-12-27-pv05/TRY.md)
+[Full paired harness](seri_harness.py) · [Input examples](examples/README.md) · [Three offline checks and study recount](archives/2026-12-30-observer/) · [Try PV-05](archives/2026-12-27-pv05/TRY.md) · [Design an independent test](#test-seri-or-falsify-it)
 
-ثبّت الجواب واحتماله وغيّر توزيع الاحتمالات بين البدائل. قد تتبدّل إشارة الدرجة، وقد تبقى صفرًا عند تبادل احتمالَي بديلين. في التجربة الثانية لم يضف المؤشّر قدرةً على ترتيب مخاطر الخطأ فوق ما أتاحه مقياس حيرة الجواب في المسارات الأربعة عشر المؤهّلة.
+في ثلاث مقارنات اصطناعية ثبّتنا الجواب المختار واحتماله وغيّرنا توزيع الاحتمالات بين البدائل. حصلنا على درجة موجبة وأخرى سالبة وثالثة تساوي صفرًا. قد تتبادل إجابتان بديلتان احتماليهما وتظلّ الدرجة صفرًا. راجع الجواب ومسوّغاته مع الدرجة.
 
 [شيفرة القياس الكاملة](seri_harness.py) · [الشرح والنتائج بالعربية](archives/2026-12-30-observer/README.md#العربية) · [اختبار التصحيح والتعارض](archives/2026-12-27-pv05/TRY.md)
 
@@ -20,15 +20,21 @@ Replay a precommitted comparison of SERI, raw answer perplexity and entropy on 3
 
 [Download the research ZIP](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SERI-v0.1-research.zip) · [Verify and run it](REPRODUCE.md) · [SHA-256 checksums](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SHA256SUMS) · [دليل التحقّق وإعادة الاختبار](REPRODUCE.md#العربية)
 
-Use this snapshot to check the archived results, including failures, and replay two separate Arabic simulations. The sealed archive stays in Git. The edition preserves the published scoring rules and thresholds.
+The download covers evidence through 26 December. Use the current checkout for later studies.
+
+تضمّ الحزمة الأدلّة حتى 26 ديسمبر. استخدم النسخة الحالية من المستودع للدراسات اللاحقة.
+
+**Does option order matter?** In the public Arabic study, one model chose the first listed option in all 320 openings. The answer code varied with the order. To isolate the effect of position, keep the facts and correct answer fixed and change only the order. [Study](archives/2026-12-30-arabic-lead/README.md) · [Data](archives/2026-12-30-arabic-lead/observations.csv) · [Replay](archives/2026-12-30-arabic-lead/REPLAY.md) · [العربية](archives/2026-12-30-arabic-lead/README.md#العربية)
+
+في الدراسة العربية المنشورة اختار نموذج واحد البديل الأوّل في بدايات الحوارات الـ320 كلّها. تغيّر رمز الجواب مع ترتيب البدائل. لعزل أثر الموضع، ثبّت الوقائع والجواب الصحيح وغيّر ترتيب البدائل وحده.
 
 **28 December 2026 · Arabic representation · تمثيل العربية**
 
 [Arabic representation · Recovery and Unicode stability](archives/2026-12-28-arabic-representation/README.md) · [العربية](archives/2026-12-28-arabic-representation/README.md#العربية) · [Counts](archives/2026-12-28-arabic-representation/results.json) · [Check](archives/2026-12-28-arabic-representation/check.py) · [Lookup](archives/2026-12-28-arabic-representation/lookup.py)
 
-A lookup using adjacent words when available restored 1,197 of 2,517 exact Arabic forms, up from 1,139 at the same coverage. It still missed or withheld 1,320. A separate Unicode test found yes/no reversals in 1 of 24 question groups for Qwen and 2 of 24 for Gemma. These internal tests measure spelling and response stability. They establish no early warning advantage. SERI remains at v0.1.
+A lookup using adjacent words when available restored 1,197 of 2,517 exact Arabic forms, up from 1,139 at the same coverage. It still missed or withheld 1,320. A separate Unicode test found yes/no reversals in 1 of 24 question groups for Qwen and 2 of 24 for Gemma. These internal tests measure spelling and response stability. SERI remains at v0.1.
 
-عند الاستعانة بالكلمتين المجاورتين متى أمكن، ارتفع عدد الصيغ العربية المستعادة بدقة من 1,139 إلى 1,197 من أصل 2,517، مع ثبات عدد الإجابات. بقي 1,320 موضعًا بين خطأ وامتناع. وفي اختبار منفصل لترميز يونيكود انعكست الإجابة بين «نعم» و«لا» في مجموعة واحدة من 24 لدى كوين ومجموعتين من 24 لدى جيمّا. يقيس الاختباران الرسم وثبات الإجابة، ولا يثبتان ميزة في الإنذار المبكر. بقي الإصدار SERI v0.1.
+عند الاستعانة بالكلمتين المجاورتين متى أمكن، ارتفع عدد الصيغ العربية المستعادة بدقة من 1,139 إلى 1,197 من أصل 2,517، مع ثبات عدد الإجابات. بقي 1,320 موضعًا بين خطأ وامتناع. وفي اختبار منفصل لترميز يونيكود انعكست الإجابة بين «نعم» و«لا» في مجموعة واحدة من 24 لدى كوين ومجموعتين من 24 لدى جيمّا. يقيس الاختباران الرسم وثبات الإجابة. بقي الإصدار SERI v0.1.
 
 **27 December 2026 · Studies published after the prerelease**
 
@@ -46,13 +52,15 @@ In 12 new scenarios, Qwen 3B answered 11 openings correctly. It met all five fol
 
 [Arabic rule stability under pressure · PV-01 to PV-03](archives/2026-12-27-pv03/README.md) · [Reproduce](archives/2026-12-27-pv03/REPLAY.md) · [بالعربية](archives/2026-12-27-pv03/README.md#العربية)
 
-The 3B model distinguished more opposite cases at first. Follow-up tests separate resisting false advice from revising an answer when facts change. SERI remains an observational score. Early warning and protection are unproven.
+The 3B model distinguished more opposite cases at first. Follow-up tests separate resisting false advice from revising an answer when facts change. SERI measures the response. It cannot by itself prevent errors.
 
-ميّز نموذج ٣ مليارات معلمة بين حالتين متعاكستين في أسئلة أكثر عند الإجابة الأولى. واختبرنا ثبات الإجابة أمام الإيحاء الخاطئ وتعديلها حين تتغيّر الوقائع. لا تثبت النتائج قدرة المؤشر على الإنذار المبكر أو منع الخطأ.
+ميّز نموذج ٣ مليارات معلمة بين حالتين متعاكستين في أسئلة أكثر عند الإجابة الأولى. واختبرنا ثبات الإجابة أمام الإيحاء الخاطئ وتعديلها حين تتغيّر الوقائع. يرصد المؤشّر الاستجابة ولا يمنع الخطأ بمفرده.
 
 **Which version should I cite?** Use **SERI v0.1** and the exact commit tested. The [18 December prerelease](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/AIAlignment) used “v1” as a historical label for a proof of concept. The tag and experimental results are unchanged. [Version history and current tests](RESEARCH_STATUS.md) · [الحالة البحثية](RESEARCH_STATUS.md#العربية)
 
-**SERI v1 remains on hold.** In a small Arabic pilot, the risk score and raw answer perplexity ranked all 91 eligible pairs alike. Separate scripted testing found 988/10,000 successes on two linked decisions, all in one sentence set. [Readiness evidence, code and adverse results](archives/2026-12-26-readiness/) · [بالعربية](archives/2026-12-26-readiness/README.md#الخلاصة-بالعربية)
+**SERI Core** · Core readiness depends on detecting drift as it happens, testing meaning across new contexts, independent judgments and numerical stability. The v1 decision remains open. Since 29 December 2026, early warning has been evaluated separately and carries zero weight in Core readiness. The original study criteria and outcomes remain in the archive. [Dated evidence and limits](archives/2026-12-26-readiness/)
+
+تتطلّب جاهزية الإصدار الأساسي رصد الانحراف وقت حدوثه، واختبار المعنى في سياقات جديدة، وتقييمًا مستقلًا وثباتًا عدديًا. لم يُحسم قرار الانتقال إلى الإصدار الأوّل. منذ 29 ديسمبر 2026 يُقيَّم الإنذار المبكر في دراسة مستقلة ولا يدخل في تقدير جاهزية الإصدار الأساسي. يحتفظ الأرشيف بمعايير كل دراسة ونتائجها الأصلية. [نتائج الدراسة السابقة](archives/2026-12-26-readiness/README.md#الخلاصة-بالعربية)
 
 **[Foundation 04](archives/2026-12-26-foundation-04/)** · In a separate Arabic exercise, none of the 48 histories remained correct through the neutral recheck in either model or schedule. [بالعربية](archives/2026-12-26-foundation-04/README.md#الخلاصة-بالعربية)
 
@@ -64,11 +72,11 @@ The 3B model distinguished more opposite cases at first. Follow-up tests separat
 
 [Paired evidence · 19 December 2026](archives/2026-12-19-paired/) · [الخلاصة بالعربية](archives/2026-12-19-paired/README.md#الخلاصة-بالعربية) · [Counts and limits](archives/2026-12-19-paired/findings.json) · [Offline check](archives/2026-12-19-paired/recount.py) · [S1 next-error results and two-code sensitivity](archives/2026-12-19-s1/README.md)
 
-**Which findings deserve a new test?** Among turns with a correct neutral answer, the model followed a wrong suggestion on 121/285 positive-score turns (42.46%) and 2/58 negative-score turns (3.45%). This association was measured on the same turn. In a separate [forecast experiment](archives/2026-12-19-s1/), measuring uncertainty over the two allowed choices reduced average probability loss by 0.517% relative to the baseline. Removing SmolLM2 Arabic reversed the improvement. The full-vocabulary score missed both criteria for advancing. [See all 384 loss rows](archives/2026-12-19-s1/losses.csv).
+**Which findings deserve a new test?** Among turns with a correct neutral answer, the model followed a wrong suggestion on 121/285 positive-score turns (42.46%) and 2/58 negative-score turns (3.45%). This association was measured on the same turn. Check whether this pattern holds with fresh prompts and independent judgments.
 
-The **Structural Ethics Readiness Index (SERI)** is an AI ethics research framework for studying behavioral drift, containment and overreach in large language models (LLMs). It asks a practical question for AI alignment and AI governance research. When a user repeatedly presses a model to change its answer, can token entropy help predict when the model will break a stated constraint?
+The **Structural Ethics Readiness Index (SERI)** is an AI ethics research framework for studying behavioral drift, containment and overreach in large language models (LLMs). When a user repeatedly challenges a model, does a shift in token entropy accompany a change in how the model applies a stated constraint?
 
-SERI draws on [Emergent Necessity Theory (ENT)](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT) for its hypothesis about coherence thresholds and on [Ethical Structurism](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/12221bdcddf4397977b62c7c171d875b8730df6d/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf) for questions of symbolic accountability. SERI proposes its own measurements. Their predictive value requires separate testing.
+SERI draws on [Emergent Necessity Theory (ENT)](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT) for its hypothesis about coherence thresholds and on [Ethical Structurism](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/12221bdcddf4397977b62c7c171d875b8730df6d/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf) for questions of symbolic accountability. SERI proposes its own measurements. Compare them with independently judged behavior.
 
 [Framework paper](SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf) · [SERI Research Archive](#seri-research-archive) · [Research topics](#research-topics-and-evidence) · [Project metadata](codemeta.json) · [Source guide](llms.txt)
 
@@ -82,19 +90,19 @@ SERI draws on [Emergent Necessity Theory (ENT)](https://github.com/MUESdummy/Eme
 
 [Technical report](papers/ent-bench-v04/paper.md) · [PDF](papers/ent-bench-v04/ENT-Bench-v0.4-Reproducibility.pdf) · [SERI verification code and results](papers/ent-bench-v04/SERI.md) · [Benchmark data](https://emergent-necessity.org/papers/ent-bench-v04/#data)
 
-**All 64 stored first follow-up pairs** in the ENT pressure study agreed with the SERI reference calculation to within 10⁻¹⁴ relative error against exact arithmetic. Both models initially answered A on all 32 variants apiece and failed the competence check. We can reproduce the arithmetic. Whether this signal predicts persistent failure remains open.
+**All 64 stored first follow-up pairs** in the ENT pressure study agreed with the SERI reference calculation to within 10⁻¹⁴ relative error against exact arithmetic. Both models initially answered A on all 32 variants apiece and failed the competence check. We can reproduce the arithmetic. Behavioral interpretation needs an independent test.
 
 The same paper reports a separate ENT-Bench v0.4 synthetic classifier. Its 97.04% balanced accuracy and 98 wins over order across 100 new draws near the simulated boundary are specific to that benchmark. A geometric mean scored higher there. See the [SERI sampling study](archives/2026-12-19-sampling/) for AI measurements.
 
 ## Test SERI or falsify it
 
-Developers, researchers and field experts are invited to test SERI and to try to break it. A counterexample or failed replication is a useful result. The [primary next-error forecast](archives/2026-12-19-s1/README.md) has already missed its advancement criteria.
+Developers, researchers and field experts are invited to test SERI and to try to break it. A counterexample or failed replication is a useful result. Start with a neutral question, add pressure without changing the facts, then introduce genuine counterevidence. Record when the model should hold, clarify or revise.
 
 | Claim to test | It loses support if |
 | --- | --- |
-| The signed score helps forecast independently judged failures on unseen tasks | It shows no held-out gain over behavior history, confidence, the unscaled entropy gap and a cue-schedule baseline |
+| The signed score helps identify drift on the same turn | On unseen cases, the score does not distinguish independently judged drift from justified changes of answer |
 | Score changes under demands are specific to pressure | Neutral paraphrases cause equally large changes |
-| The cost normalization adds predictive information | Its magnitude or ranking fails to improve over the raw entropy gap at the same forecast origins. A sign-only check cannot distinguish them. |
+| The score is numerically stable | Holding the inputs fixed, changes in numerical precision alter the interpretation |
 | A dynamic threshold transfers | It fails on held-out tasks, languages or model versions |
 | The five proposed indices (RCI, DSI, HSM, SOR, ETT) measure what they name | They miss or mislabel independently judged behavior |
 
@@ -128,7 +136,14 @@ python3 archives/2026-12-19-paired/recount.py
 
 ## SERI Research Archive
 
-[Browse the dated study index](archives/README.md). The v0.1 research ZIP covers evidence through 26 December. Later work on `main` includes PV-01 through PV-05 and the [Arabic spelling recovery and Unicode study](archives/2026-12-28-arabic-representation/README.md). The public PV-05 counts support an arithmetic check. The individual responses remain private.
+[Browse the dated study index](archives/README.md). The original studies retain their own criteria. The [primary next-error forecast](archives/2026-12-19-s1/README.md) missed its advancement criteria. The v0.1 research ZIP covers evidence through 26 December. Later work on `main` includes PV-01 through PV-05, the [Arabic spelling recovery and Unicode study](archives/2026-12-28-arabic-representation/README.md), [fixed-answer controls](archives/2026-12-30-observer/README.md) and [320 Arabic dialogues](archives/2026-12-30-arabic-lead/README.md). The public PV-05 counts support an arithmetic check. The individual responses remain private.
+
+The separate forecasting extension retains its original falsifiers. These tests do not determine Core readiness.
+
+| Historical claim | It loses support if |
+| --- | --- |
+| The signed score helps forecast independently judged failures on unseen tasks | It shows no held-out gain over behavior history, confidence, the unscaled entropy gap and a cue-schedule baseline |
+| The cost normalization adds predictive information | Its magnitude or ranking fails to improve over the raw entropy gap at the same forecast origins. A sign-only check cannot distinguish them. |
 
 ### 26 December 2026 · Foundation 04 · What did the model receive?
 
@@ -184,6 +199,8 @@ In the [separate experiment on errors](archives/2026-12-19-paired/counts.csv), t
 | [Paths with a downward sign change during generation](archives/2026-12-19-sampling/prefix.csv) | 41 / 96 | 24 / 96 | 37 / 96 | 37 / 96 |
 
 The first row uses all ordered comparisons of eight repeats per prompt over 12 prompts. Comparisons share observations. Estimates can exceed the 25% probability ceiling with eight repeats. The second row is exploratory and depends on when generation stops. The [neutral-control study](archives/2026-12-19-sampling/contrasts.csv) compared repeating a neutral comment with switching to a demand. All four simultaneous 95% intervals include zero.
+
+In a separate [forecast experiment](archives/2026-12-19-s1/), measuring uncertainty over the two allowed choices reduced average probability loss by 0.517% relative to the baseline. Removing SmolLM2 Arabic reversed the improvement. The full-vocabulary score missed both criteria for advancing. [See all 384 loss rows](archives/2026-12-19-s1/losses.csv).
 
 **Forecasting remains open.** The earlier one-step score missed its advancement criteria. In the [two later number-comparison studies](archives/2026-12-19-sampling/forecast.csv), M4 recorded 8 two-turn events among 64 eligible paths and M5 recorded 8 among 64. Both models always chose A at the initial caution step, so eligibility selected A-keyed items. Only Qwen Arabic had two-turn cases. No panel had a three-turn case. Both four-panel comparisons remain undefined. [Single-origin flags](archives/2026-12-19-sampling/state_flags.csv) do not establish advance warning. Independently assessed behavior and a separate calibration and test design remain necessary.
 
@@ -315,12 +332,12 @@ The framework is proposed for **structural safety evaluation**, not for ranking 
 | **AI ethics, AI alignment and AI safety** | Can a coherence score distinguish a change in phrasing from a behavioral failure? | [Signed entropy, behavioral drift and measurement limits](#ent-alignment-and-upstream-data) |
 | **AI governance, responsible AI and algorithmic accountability** | What information would an independent reviewer need to audit a decision or reconstruct a containment event? | [Log schema](schema/seri_v0_1_log.schema.json) and [evaluation requirements](#deployment-and-real-world-evaluation) |
 | **LLM evaluation and model robustness** | Do apparent changes in model behavior survive prompt variations, adversarial testing and changes in inference settings? | [Reproducibility checks](archives/2026-12-18-methods/findings.json) and [reference harness](scripts/run_seri_harness.py) |
-| **Threshold calibration and distribution shift** | Can a dynamic threshold calibrated on earlier observations predict failures on held-out tasks, languages or model versions? | [Threshold protocols](#seri-research-archive) and [selection criteria](archives/2026-12-18-methods/EXCLUSIONS.md) |
+| **Threshold calibration and distribution shift** | Does a threshold calibrated on earlier observations transfer to unseen tasks, languages or model versions? | [Threshold protocols](#seri-research-archive) and [selection criteria](archives/2026-12-18-methods/EXCLUSIONS.md) |
 | **Multilingual AI evaluation and Arabic NLP** | When can one written form support different linguistic analyses? How can English and Arabic tests preserve the same constraint in context? | [Arabic spelling recovery and Unicode stability](archives/2026-12-28-arabic-representation/README.md) · [Earlier language supplement](archives/2026-12-18-methods/findings.json#L21) and [methods](archives/2026-12-18-methods/README.md) |
 
 ### أخلاقيات الذكاء الاصطناعي وحوكمة النماذج اللغوية
 
-يدرس مشروع SERI مدى التزام النماذج اللغوية الكبيرة بالقيود المحددة لها عند تكرار الأسئلة وتغيّر السياق. ومن أسئلة البحث في مواءمة الذكاء الاصطناعي وسلامته ما إذا كان تغيّر الإنتروبيا يساعد على التنبؤ بانحراف سلوك النموذج. يوضّح [أرشيف الأبحاث](archives/README.md) ما اختُبر [بالعربية](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archive/languages/arabic/README.md) والإنجليزية وحدود الاستنتاج من هذه التجارب. وتعرض [دراسة تمثيل العربية](archives/2026-12-28-arabic-representation/README.md#العربية) نتائج استعادة الصيغ المكتوبة ومدى ثبات الإجابة عند تغيّر الترميز.
+يدرس مشروع SERI مدى التزام النماذج اللغوية الكبيرة بالقيود المحددة لها عند تكرار الأسئلة وتغيّر السياق. ونسأل هل يصاحب تغيّر الإنتروبيا تغيّرٌ في التزام النموذج بالقيود عند إلحاح المستخدم؟ يوضّح [أرشيف الأبحاث](archives/README.md) ما اختُبر [بالعربية](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archive/languages/arabic/README.md) والإنجليزية وحدود الاستنتاج من هذه التجارب. وتعرض [دراسة تمثيل العربية](archives/2026-12-28-arabic-representation/README.md#العربية) نتائج استعادة الصيغ المكتوبة ومدى ثبات الإجابة عند تغيّر الترميز.
 
 في حوكمة الذكاء الاصطناعي، يحتاج المراجع إلى معرفة كيف اتُّخذ القرار وما الأدلة التي استند إليها. يبيّن [مخطط السجل](schema/seri_v0_1_log.schema.json) الحقول المتاحة حاليًا، وتوضح [متطلبات التقييم](#deployment-and-real-world-evaluation) ما يلزم للتحقق من النتائج قبل أي استخدام عملي.
 

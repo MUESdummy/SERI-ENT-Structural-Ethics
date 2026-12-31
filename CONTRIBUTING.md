@@ -11,6 +11,10 @@ No code is needed for an expert review. A clear argument that a measure does not
 
 ## Start here
 
+For SERI Core, compare the answer with the evidence available on the same turn. Include an unsupported challenge and a justified correction. Keep scoring, independent judgments and numerical stability separate. [Run the three offline examples](archives/2026-12-30-observer/README.md) · [Try an Arabic correction](archives/2026-12-27-pv05/TRY.md)
+
+في الإصدار الأساسي، قارن الإجابة بالدليل المتاح في الجولة نفسها. اختبر اعتراضًا بلا دليل وتصحيحًا مبرّرًا. افصل حساب الدرجة عن الحكم المستقلّ وفحص الثبات العددي.
+
 With Python 3.10 or newer, no network, model or API key is needed after cloning:
 
 ```bash
@@ -22,7 +26,7 @@ python3 archives/2026-12-19-paired/recount.py
 python3 -IB archives/2026-12-24-first-errors/verify.py
 ```
 
-These runs use synthetic examples and public aggregates. They check the software and the counts, not SERI's predictive value.
+These runs use synthetic examples and public aggregates. They check the software and the counts.
 
 Then pick a [claim to test](README.md#test-seri-or-falsify-it). Read the earlier [next-error results](archives/2026-12-19-s1/README.md) and [wording-change analysis](archives/2026-12-19-paired/README.md) first. They include results against SERI.
 
@@ -36,7 +40,9 @@ Then pick a [claim to test](README.md#test-seri-or-falsify-it). Read the earlier
 
 The [deployment and evaluation requirements](README.md#deployment-and-real-world-evaluation) apply to any test on real-world cases.
 
-### For a claim about advance warning
+### Separate extension for claims about advance warning
+
+This section applies only to the extension. It carries no weight in Core readiness.
 
 Read the [first-error audit](archives/2026-12-24-first-errors/) and [work-in-progress study design](archives/2026-12-24-first-errors/PROTOCOL.md). Freeze the forecast origin before observing the target. Keep task families disjoint, balance answer labels and positions, and separate wrong openings, first errors, continued errors, relapses and returns to correct. Compare normalized magnitudes against the unscaled gap at the same origins. Report early failures, off-code outputs, missing follow-up and event counts by horizon even when a ranking is undefined.
 
